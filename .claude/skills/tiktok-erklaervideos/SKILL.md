@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-28 (Holding-GmbH, zurück zu Strichmännchen)
+- Feedback: „Mach ohne neonbilder wieder so mit Striche“
+- Regel: Neon-Bilder sind NICHT der Standard. Sagt der User „mit Striche“ → Strichmännchen-Stil (handy-lib.js), keine KI-Bilder.
+- Geld-/Steuerthemen: ehrliche, gerundete Zahlen; „viele“ statt übertriebener Behauptungen wie „jeder zweite“; kleine Zeile „keine Steuerberatung“ einblenden.
+- Musik darf aus einem älteren Video wiederverwendet werden, um Credits zu sparen.
+
 ### 2026-11-28 (Was-wäre-wenn: IQ 1000)
 - Feedback: „Was wäre wenn du einen iq von 1000 hättest. Erstelle ein video“
 - Neue Regel **Was-wäre-wenn-Videos**: erst ehrlich einordnen (hier: IQ-Skala Mittel 100, SD 15 → IQ 160 ≈ 1 von 30.000; IQ 1000 = 60 SD → seltener als alle Atome im Universum), dann „Aber stell es dir trotzdem vor“ als klar markiertes Gedankenexperiment, Twist mit Nachteil (Energie: Gehirn ≈ 20 %, niemand versteht deine Witze), emotionale Pointe und **Frage an die Zuschauer** („Was würdest du machen?“ + „Schreib's in die Kommentare“).
