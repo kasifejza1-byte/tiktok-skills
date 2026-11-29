@@ -2,7 +2,7 @@
 import json
 SPEED=1.1
 d=json.load(open("transcript.json"));ws=[w for w in d["words"] if w.get("type","word")=="word"]
-rep={"drei.":"3","zehn.":"10","vierzig.":"40","vierundzwanzig":"24×"}
+rep={"vierundzwanzig":"24×"}
 out=[{"w":rep.get(w["text"].strip(".,:"),w["text"]),"s":round(w["start"]/SPEED,3),"e":round(w["end"]/SPEED,3)} for w in ws]
 for i in range(len(out)-1): out[i]["e"]=max(out[i]["e"],min(out[i+1]["s"],out[i]["e"]+0.35))
 out[-1]["e"]+=0.4

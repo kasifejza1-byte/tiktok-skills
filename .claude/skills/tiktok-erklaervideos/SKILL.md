@@ -85,12 +85,18 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-29 (Koks v2: anatomischer + Musik durchgehend)
+- Feedback: „Kannst du das ein bisschen anatomischer machen, dass man auch die Wege sieht, wo das reingeht und wo das hingeht und wie das die Wirkung ist und wie man sich fühlt? … Und man soll im Hintergrund andauernd eine Musik hören, die soll aber nicht stören.“
+- Neue Regel **Weg durch den Körper**: Bei Körper-/Stoff-Themen den Weg zeigen. Ein durchsichtiger Anatomie-Körper (Vorderansicht, KI-Bild) bekommt im Canvas eine leuchtende Spur mit Stationen-Pills (z. B. NASE → VENE → HERZ → LUNGE → HERZ PUMPT → HALSSCHLAGADER → GEHIRN), synchron zum Sprechtext. Danach Nahaufnahmen: Eintrittsort (Nasenschleimhaut mit Teilchen ins Blut), Wirkort (Gehirn-Längsschnitt mit pulsierendem Belohnungszentrum), Gefühl (realistisches Gesicht mit leuchtendem Gehirn), Nebenwirkung (anatomisches Herz). Prompt-Anfang: „Anatomical medical illustration, vertical 9:16, glowing holographic style: …“. Overlays in Bild-Koordinaten (720×1280 × 1,5), Bausteine `shot`, `glowDot`, `tag`, `ptAlong` in `videos/koks/scenes.js`.
+- Geänderte Regel **Musik**: Sie läuft **durchgehend** und bleibt hörbar, wird also beim Sprechen nicht fast stumm gedreht. Ein Musik-Prompt mit „constant, steady, no drops, no silence“ und der Mix aus `videos/koks/mix.sh` (Musik loudnorm −20, ×0,30, sanftes Ducking ratio 2) ergeben Musik ca. 15 dB unter der Stimme.
+- Video v2: `videos/koks/koks.mp4` (57 s). Die alte Version liegt unter `v1/`.
+
 ### 2026-11-29 (Drogen-Aufklärung: Koks)
 - Feedback: „Erstelle mir ein Video über Koks. Warum es so süchtig macht und wie gut man sich fühlt … am Anfang sofort dieses Gefühl zeigen, wie geil es ist“. Nach Hinweis von Claude Auswahl: „B“ (Zeitstrahl „Was passiert in der ersten Stunde nach Koks?“).
 - Neue Regel **Drogen-Themen**: nur als Aufklärung, nie als Werbung. Der Rausch darf kurz gezeigt werden (goldener Schimmer), aber nur als Falle, auf die sofort die Rechnung folgt (Herz, Absturz, Sucht). Kein Pulver, keine Konsumszenen, keine Anleitung. Kleine Zeilen „Aufklärung · keine Verharmlosung“ und am Ende eine Hilfe-Zeile (drugcom.de · Sucht & Drogen Hotline 01806 313031). Grund: Verherrlichung löscht TikTok, und der Account wäre in Gefahr.
 - Fakten: Durch die Nase wirkt Koks nach wenigen Minuten (deshalb „erste Stunde“ statt „60 Sekunden“). Dopamin-Wiederaufnahme wird blockiert. Herzinfarkt-Risiko in der 1. Stunde ca. 24× (Mittleman 1999). Weniger D2-Rezeptoren bei Dauerkonsum (Volkow).
 - Format **Zeitstrahl**: Stoppuhr-Pill oben („MINUTE 03 → 10 → 40“, zählt hoch, Farbe Cyan → Gold → Rot), Synapse im Canvas gezeichnet (Kugeln fallen/werden zurückgepumpt → rotes X → „STAU“), Andockstellen verschwinden („8/8 → 4/8“), Bild wird grau (`ctx.filter grayscale`).
-- Video: `videos/koks/` (48 s, 8 neue Bilder + `gehirn.png`). Titel: „Was passiert in deinem Gehirn in der ersten Stunde nach Koks? 🧠 #shorts“.
+- Video v1: `videos/koks/v1/` (48 s). Titel: „Was passiert in deinem Gehirn in der ersten Stunde nach Koks? 🧠 #shorts“.
 
 ### 2026-11-29 (Skills wiederhergestellt)
 - Feedback: „Wieso Leon? Wir haben doch Daniel?“ und „Mach meine skills wieder !!!!!“
