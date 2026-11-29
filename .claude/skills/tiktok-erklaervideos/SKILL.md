@@ -83,6 +83,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-29
+- Feedback: „Nein, du sollst ein Video machen … dass ich draußen bin 8 Stunden [mit meinem Freund im Auto] und dann komme ich zu Hause … wieso ist das so?“ Auswahl: „A“ (Warum Männer stundenlang mit Kumpels im Auto chillen).
+- Neue Regel: Wenn der User ein Thema aus seinem eigenen Leben vorgibt, wird es gemacht, auch außerhalb von Alltagstechnik (z. B. Alltags-Psychologie). Gleicher Stil, gleiche Länge, gleiche Untertitel. Kein eigenes Technik-Thema stattdessen wählen.
+- Neue Regel: Bei unklarem Thema kurz 3–4 Varianten (A/B/C/D) anbieten und den User wählen lassen.
+
 ### 2026-11-26
 - Feedback: „mach mir jetzt ein Video, dass 30 Sekunden ungefähr dauert … mit Untertitel … mach es so wie die Videos, die ich dir geschickt habe. So gut wie möglich animieren!“ (Vorlage: Skript „Dein Handy ist nicht wirklich aus“)
 - Neue Regel: Zielänge ca. 30 s statt 75 s.
