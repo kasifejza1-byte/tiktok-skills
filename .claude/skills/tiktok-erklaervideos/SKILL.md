@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-29 (Energy-Drinks, anatomisch)
+- Feedback: „Mach C. Animiere es anatomisch!“ (Auswahl aus Alkohol / Nikotin / Energy-Drinks / Schlafmangel)
+- Hinweis: Ein MDMA-Video wurde vorher von einem Sicherheitsfilter gestoppt und nicht fortgesetzt, auch nicht mit anderen Bildern. Bei Drogen-Themen lieber legale Alltags-Stoffe (Koffein, Zucker, Alkohol, Nikotin) im gleichen Format anbieten.
+- Umsetzung: Mythos-Hook („Energy-Drinks geben dir Energie.“ → Wort ENERGIE wird rot durchgestrichen), Stoppuhr-Pill (MINUTE 00 → STUNDE 5), Dose + 18 Zuckerwürfel im Canvas gezeichnet (keine Marke), Weg MUND → MAGEN → DARM → LEBER → HERZ → GEHIRN auf dem Anatomie-Körper (`koks/img/A.png` wiederverwendet), Blutzucker-Kurve steigt/fällt, Adenosin-Synapse (grau = Müdigkeit, Koffein blockiert), Balken „Koffein nach 5 h = 50 %“, Akku mit abgezogenem „100 %“-Klebeband als Pointe. Musik aus dem Koks-Video wiederverwendet.
+- Fakten: große Dose (500 ml) ca. 160 mg Koffein und ca. 55 g Zucker ≈ 18 Würfel (WHO-Empfehlung freier Zucker max. ca. 50 g/Tag). Koffein-Halbwertszeit ca. 5 h (EFSA). „Zucker-Crash“ vorsichtig formuliert („viele fühlen sich schlapp“).
+- Video: `videos/energy/energy.mp4` (56,5 s). Titel: „Energy-Drinks geben dir Energie? ❌ #shorts“.
+
 ### 2026-11-29 (Koks v2: anatomischer + Musik durchgehend)
 - Feedback: „Kannst du das ein bisschen anatomischer machen, dass man auch die Wege sieht, wo das reingeht und wo das hingeht und wie das die Wirkung ist und wie man sich fühlt? … Und man soll im Hintergrund andauernd eine Musik hören, die soll aber nicht stören.“
 - Neue Regel **Weg durch den Körper**: Bei Körper-/Stoff-Themen den Weg zeigen. Ein durchsichtiger Anatomie-Körper (Vorderansicht, KI-Bild) bekommt im Canvas eine leuchtende Spur mit Stationen-Pills (z. B. NASE → VENE → HERZ → LUNGE → HERZ PUMPT → HALSSCHLAGADER → GEHIRN), synchron zum Sprechtext. Danach Nahaufnahmen: Eintrittsort (Nasenschleimhaut mit Teilchen ins Blut), Wirkort (Gehirn-Längsschnitt mit pulsierendem Belohnungszentrum), Gefühl (realistisches Gesicht mit leuchtendem Gehirn), Nebenwirkung (anatomisches Herz). Prompt-Anfang: „Anatomical medical illustration, vertical 9:16, glowing holographic style: …“. Overlays in Bild-Koordinaten (720×1280 × 1,5), Bausteine `shot`, `glowDot`, `tag`, `ptAlong` in `videos/koks/scenes.js`.
