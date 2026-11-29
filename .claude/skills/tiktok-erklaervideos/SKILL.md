@@ -15,9 +15,9 @@ Dieses Regelwerk stammt aus der Analyse von drei Referenzvideos (Serie „Fünf 
 - Löse dich nie stillschweigend von einer Regel. Wenn eine Regel für eine Idee nicht passt, sag es und frag nach.
 
 ## 1. Format und Länge
-- **Länge: ca. 30 s** (geändert 2026-11-26, siehe Feedback), also ca. 70–80 Wörter Sprechtext und ca. 1 s Abspann. Der Ablauf aus Abschnitt 2 wird dafür gestaucht. Die Referenzen hatten 72–75 s.
+- **Länge: 30–40 s** (geändert 2026-11-28, siehe Feedback), also ca. 80–95 Wörter Sprechtext und ca. 1–2 s Abspann. Der Ablauf aus Abschnitt 2 wird dafür gestaucht. Die Referenzen hatten 72–75 s.
 - **Hochformat 9:16**, Sicherheitsabstand oben (Titelzeile) und rechts (TikTok-Buttons).
-- **Serienformat:** „Fünf Technik-Irrtümer“ (oder ein anderes Fünfer-Thema). Jedes Video ist **eine Folge x/5** und behandelt **genau einen** Irrtum.
+- **Keine Serie** (geändert 2026-11-28, siehe Feedback): Jedes Video ist ein **eigenständiges Einzelvideo**. Kein „Fünf …-Irrtümer“, kein „Teil x/5“, keine Serienkarte, kein Serien-Cliffhanger. Jedes Video behandelt **genau einen** Irrtum.
 - Eine Folge = eine Kernaussage. Keine Nebenthemen.
 
 ## 2. Dramaturgie: der feste Ablauf (Zeitstempel als Richtwert)
@@ -25,14 +25,14 @@ Dieses Regelwerk stammt aus der Analyse von drei Referenzvideos (Serie „Fünf 
 |---|---|---|
 | 0–3 s | **Mythos-Hook** | Der Irrtum wird als Satz in Großbuchstaben oben eingeblendet und gleichzeitig gesprochen. Die Figur spielt den Irrtum vor. Beispiel: „Handy über Nacht laden macht den Akku kaputt.“ |
 | 3–5 s | **Bruch** | „Das stimmt nicht.“ Der Hintergrund wird kurz **rot**, das Schlüsselwort im Bild wird **rot durchgestrichen**. |
-| 5–7 s | **Serienkarte** | Titel „Fünf Technik-Irrtümer“, 5 runde Icons mit Kurzlabels, das aktuelle Icon groß und gelb, dazu „x/5“. |
+| ~~5–7 s~~ | ~~**Serienkarte**~~ (entfällt, geändert 2026-11-28) | Titel „Fünf Technik-Irrtümer“, 5 runde Icons mit Kurzlabels, das aktuelle Icon groß und gelb, dazu „x/5“. |
 | 7–17 s | **Alltagsszene mit „du“** | Eine konkrete Situation aus dem Leben des Zuschauers: „Du steckst abends dein Handy ein und denkst: …“. Darin liegt die Wahrheit in einem Satz. |
 | 17–25 s | **Mechanismus** | Wie funktioniert es wirklich? Eine Lupe oder ein Kreis-Zoom ins Gerät mit einem einzigen Schlüsselbegriff. |
 | 25–50 s | **Beweis als Mini-Geschichte** | Test, Studie oder Messung: wer, wo, wie lange, wie viele, was gemessen. **Jede Zahl bekommt ein eigenes Bild** (hochzählen, Figurenreihen, Kalender, Flaggen). |
 | 50–60 s | **Ergebnis-Enthüllung** | Vergleich A gegen B. Erst leere Felder mit „?“, dann füllt sich zuerst A, danach B. Am Ende steht der Faktor („gut 10× so viel“). |
 | 60–68 s | **Praxis und Pointe** | Was der Zuschauer jetzt tun soll (Checkliste mit Häkchen) und eine **Metapher als Schlusspointe** („keine Kläranlage, sondern eine Klimaanlage“, „lebt in einer anderen Zeitzone“). |
 | 68–70 s | **Teilen-Aufruf (optional)** | „Schick das dem, der sagt: ‚…‘“, mit Sprechblase und typischem Spruch. |
-| 70–75 s | **Serien-Cliffhanger** | „Das war [x] von fünf. Und [5−x] davon glaubst du noch.“ Danach wieder die Serienkarte. |
+| ~~70–75 s~~ | ~~**Serien-Cliffhanger**~~ (entfällt, geändert 2026-11-28) | Stattdessen endet das Video mit der Pointe und einer kurzen Abschlusskarte (Kernsatz + „+ Folgen“). |
 | +3 s | Outro | Account-Name, Suchleiste. |
 
 ## 3. Hook-Regeln (die ersten 3 Sekunden)
@@ -57,23 +57,25 @@ Dieses Regelwerk stammt aus der Analyse von drei Referenzvideos (Serie „Fünf 
 - **Akzentfarbe Gelb/Orange** (ca. #F2B33D) für Hook-Text, Untertitel, Zahlen und hervorgehobene Labels.
 - **Signalfarben:** Rot = falsch, Gefahr oder Mythos (roter Hintergrund-Tint, rotes X, rote Balken). Grün oder Häkchen = richtig, Tipp.
 - **Untertitel:** **Wort für Wort**, gelb, fett, zentriert im unteren Drittel, synchron zur Stimme.
-- **Kopfzeile während der Erklärung:** kleiner grauer Serientitel („FÜNF TECHNIK-IRRTÜMER“) und darunter eine winzige Quellenzeile (Studie, Test, Hersteller). Das schafft Glaubwürdigkeit.
+- **Kopfzeile während der Erklärung:** kleiner grauer Thementitel (z. B. „TECHNIK-IRRTUM“, „PSYCHO-IRRTUM“, ohne „Fünf“; geändert 2026-11-28) und darunter eine winzige Quellenzeile (Studie, Test, Hersteller). Das schafft Glaubwürdigkeit.
 - **Wiederkehrende Elemente:** Pill-Labels (abgerundete Kästchen mit Stichwort), Lupen-Zoom-Kreis, Tafel mit Diagramm, Balkendiagramme, die von unten wachsen, Figurenreihen für Mengen, Vorher/Nachher nebeneinander.
 - Der Account-Name ist immer klein sichtbar. Bei KI-Animation kommt das Label „AI-generated“ dazu.
 
 ## 6. Spannung bis zum Ende halten
 1. **Offene Schleife ab Sekunde 0:** Der Mythos wird widerlegt, aber das Warum kommt erst später.
-2. **Seriennummer x/5:** Der Zuschauer weiß, dass es mehr gibt, und ordnet die Folge ein.
+2. ~~Seriennummer x/5~~ (entfällt, geändert 2026-11-28).
 3. **Direkte Ansprache:** „du denkst …“ stellt einen persönlichen Bezug her.
 4. **Zahlen tröpfchenweise:** nie alle auf einmal, jede Zahl ein eigener Mini-Moment.
 5. **„?“-Platzhalter:** Das Ergebnis wird angekündigt, bevor es gezeigt wird. Erst A, dann B, dann der Faktor.
 6. **Pointe zum Schluss:** Die stärkste Metapher kommt ganz am Ende und nicht in der Mitte.
-7. **Cliffhanger:** „Und [n] davon glaubst du noch.“ Das führt zu Folgen-Klicks oder Follows. Die Serienkarte am Ende greift den Anfang wieder auf (Loop-Gefühl).
+7. ~~Cliffhanger~~ (entfällt, geändert 2026-11-28). Die Abschlusskarte wiederholt die Pointe in einem Satz.
 
 ## 7. Skript-Vorlage (Ausgabeformat für Claude)
 Wenn der User ein Skript will, liefere eine Tabelle mit den Spalten **Zeit | Sprechtext | Bild/Animation | Einblendung**, nach Abschnitt 2 gegliedert, plus Wortzahl und geschätzte Länge (Wörter ÷ 2,3). Danach folgen 3 alternative Hooks.
 
 ## 8. Themenfilter (Alltagstechnik)
+- (geändert 2026-11-28, siehe Feedback) Auch Psychologie-Irrtümer sind erlaubt.
+- (geändert 2026-11-28, siehe Feedback) Auch Alltags-Tricks ohne Gerät sind erlaubt (z. B. morgens wacher werden), solange es einen belegbaren Mechanismus und einen konkreten Tipp gibt. Serie dann „Alltags-Tricks“ bzw. Kopfzeile passend zum Thema.
 Ein Thema eignet sich, wenn:
 - es ein **weit verbreiteter Irrtum oder Alltagsrat** ist (Akku, WLAN, Mikrowelle, Kühlschrank, Spülmaschine, Router, Ladegerät, Flugmodus, Standby, Bluetooth …),
 - es eine **konkrete Zahl oder einen Test** gibt, der ihn widerlegt oder bestätigt,
@@ -83,10 +85,126 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
-### 2026-11-29
+### 2026-11-29 (Skills wiederhergestellt)
+- Feedback: „Wieso Leon? Wir haben doch Daniel?“ und „Mach meine skills wieder !!!!!“
+- Ursache: Jede Sitzung hat ihren Skill auf einem eigenen Branch gespeichert, `main` war veraltet. Diese Sitzung startete mit der alten Version (Leon).
+- Neue Regel: Zu Beginn jeder Sitzung prüfen, ob es auf anderen Branches eine neuere Skill-Version gibt (`git fetch --all`, dann `git log --all -- .claude/skills`). Wenn ja, zuerst zusammenführen.
+- Zusammengeführt: alle Branches bis 2026-11-29. Ältere Regeln, die noch fehlten, stehen unten unter „Nachgetragen aus älteren Sitzungen“.
+- Bei Widerspruch gilt das Neuere: Stimme = Daniel – Podcast Host (nicht Mark, nicht Leon), Tempo `SPEED=1.1`.
+
+### 2026-11-29 (eigene Lebensthemen)
 - Feedback: „Nein, du sollst ein Video machen … dass ich draußen bin 8 Stunden [mit meinem Freund im Auto] und dann komme ich zu Hause … wieso ist das so?“ Auswahl: „A“ (Warum Männer stundenlang mit Kumpels im Auto chillen).
-- Neue Regel: Wenn der User ein Thema aus seinem eigenen Leben vorgibt, wird es gemacht, auch außerhalb von Alltagstechnik (z. B. Alltags-Psychologie). Gleicher Stil, gleiche Länge, gleiche Untertitel. Kein eigenes Technik-Thema stattdessen wählen.
+- Neue Regel: Wenn der User ein Thema aus seinem eigenen Leben vorgibt, wird genau dieses Video gemacht (z. B. Alltags-Psychologie). Kein eigenes Technik-Thema stattdessen wählen.
 - Neue Regel: Bei unklarem Thema kurz 3–4 Varianten (A/B/C/D) anbieten und den User wählen lassen.
+- Video: `videos/maenner-auto/` (37,5 s, noch mit Leon vertont, Strichmännchen-Stil).
+
+### 2026-11-28 (Holding-GmbH, zurück zu Strichmännchen)
+- Feedback: „Mach ohne neonbilder wieder so mit Striche“
+- Regel: Neon-Bilder sind NICHT der Standard. Sagt der User „mit Striche“ → Strichmännchen-Stil (handy-lib.js), keine KI-Bilder.
+- Geld-/Steuerthemen: ehrliche, gerundete Zahlen; „viele“ statt übertriebener Behauptungen wie „jeder zweite“; kleine Zeile „keine Steuerberatung“ einblenden.
+- Musik darf aus einem älteren Video wiederverwendet werden, um Credits zu sparen.
+
+### 2026-11-28 (Was-wäre-wenn: IQ 1000)
+- Feedback: „Was wäre wenn du einen iq von 1000 hättest. Erstelle ein video“
+- Neue Regel **Was-wäre-wenn-Videos**: erst ehrlich einordnen (hier: IQ-Skala Mittel 100, SD 15 → IQ 160 ≈ 1 von 30.000; IQ 1000 = 60 SD → seltener als alle Atome im Universum), dann „Aber stell es dir trotzdem vor“ als klar markiertes Gedankenexperiment, Twist mit Nachteil (Energie: Gehirn ≈ 20 %, niemand versteht deine Witze), emotionale Pointe und **Frage an die Zuschauer** („Was würdest du machen?“ + „Schreib's in die Kommentare“).
+- Grafik im Canvas: leuchtende Glockenkurve mit Markern, Kamera fährt nach rechts ins Leere bis „1000“.
+- Video: `videos/iq-1000/` (45,6 s, 10 neue Bilder + Gehirn-Bild wiederverwendet). Titel: „Was wäre, wenn du einen IQ von 1000 hättest? 🧠 #shorts“.
+
+### 2026-11-28 (Comedy-Sketch Polizeikontrolle)
+- Feedback: „Ich mache ein Spaßvideo, wie ich mit meinem Freund spaziere und einen Joint rauche … dann stoppt uns die Polizei … Die fragen uns Sachen und wir antworten komisch zurück, weil wir ja geraucht haben.“ Auswahl: nur angedeutet, Anime, echte Dialoge, Witze von Claude.
+- Neue Regel **Comedy-Sketch**: kein Mythos, keine Studie. Anime-Stil mit festen Figuren (Referenzbild zuerst: du = schwarze Haare, grauer Hoodie; Kumpel = braune Locken, rote Mütze, grüner Hoodie). **Echte Dialoge mit mehreren Stimmen** (`eleven_v4` mit Tags wie [giggles], [sighs], [long pause]): DU = Leon (`KJGvwDt0zADAAvDmMQEN`), KUMPEL = Kermin (`ucRSf046SQyHREQLH4JR`, verpeilt/lustig), POLIZIST = Bob (`uMnwQHEr5ahtueP0PPch`, tief/streng). Jede Zeile einzeln erzeugen, mit `build_audio.py` zusammensetzen (Stille kürzen, Tempo 1,12, Pausen vor Pointen länger) → `timeline.json`.
+- Untertitel: Sprecher-Chip in Farbe (DU cyan, KUMPEL grün, POLIZIST rot) + Satz Wort für Wort, aktuelles Wort farbig. Comic-Sticker („STOPP!“, „*GRILLEN ZIRPEN*“, „GENIE.“), Blaulicht-Flackern, Wackeln bei der Sirene (SFX `eleven_text_to_sound_v2`).
+- **Drogen nur andeuten** (Rauchwolken, rote Augen, Kichern; kein Joint im Bild/Text), sonst schränken TikTok/YouTube die Reichweite ein. Kleine Zeile „Satire · alle Figuren erfunden“.
+- Video: `videos/polizei-sketch/` (49 s, 8 Bilder). Titel: „Wenn die Polizei dich nach einem langen Spaziergang anhält 💀 #shorts“.
+
+### 2026-11-28 (Liebesfilm-Story)
+- Feedback: „Such dir die Story von einen liebesgfilm und mach ein Video daraus“. Auswahl des Users: Titanic, mit Psycho-Fakt am Ende.
+- Neue Regel **Film-Story-Videos**: Handlung eines bekannten Films **in eigenen Worten** kurz nacherzählen (ca. 20 s), dann Überleitung „Aber warum …? Die Psychologie hat eine Antwort.“ und ein echter Psycho-Fakt mit Studie (ca. 20 s). **Keine Schauspieler-Gesichter, keine Filmszenen nachbauen, keine Logos/Schiffsnamen im Bild**, sondern eigene Neon-Figuren (Aussehen bewusst anders als die Schauspieler). Quelle unten: „Story: Film „…“ (Jahr), frei nacherzählt · Studie: …“.
+- Psycho-Fakt hier: Hängebrücken-Experiment (Dutton & Aron 1974: wackelige Brücke 9 von 18 riefen an ≈ jeder Zweite, sichere Brücke 2 von 16 ≈ jeder Achte) → Fehlzuschreibung von Erregung: „Gefahr macht verliebt“.
+- Ende mit Mitmach-Aufruf „MARKIER DEINEN SCHATZ“.
+- Video: `videos/titanic/` (42,8 s, 14 Bilder). Titel: „Warum verliebten sich Jack & Rose so schnell? 🧠❤️ #shorts“.
+
+### 2026-11-28 (Geld ist nicht alles)
+- Feedback: „Mach mir ein Intersaantes video das geld nicht alles ist! Mach es psychologisch sehr spannend“
+- Neue Regel: „Psychologisch sehr spannend“ = Bogen in Stufen mit Twist: Mythos → echte Studie (Lottogewinner, Brickman 1978) → Mechanismus mit Namen (hedonische Tretmühle) → große Langzeitstudie (Harvard, 80+ Jahre) → **Twist** („Geld macht doch glücklich – wenn du es für andere ausgibst“, Dunn 2008) → Metapher als Pointe (Geld = Benzin, Glück = mit wem du fährst). Musik im Stil „Psycho-Thriller“, der am Ende warm wird.
+- Bei Geld/Glück ehrlich bleiben: nicht „Geld macht unglücklich“ behaupten, sondern „nicht für immer glücklich / gewöhnt sich“.
+- Video: `videos/geld/` (44,8 s, Neon-Stil, 13 Bilder). Titel: „Lottogewinn = für immer glücklich? ❌ #shorts“.
+
+### 2026-11-28 (Zeit vergeht bei Spaß)
+- Feedback: „Erzähl mir warum die zeit bei geilen sachen schnell vergeht und bei langweiligen nicht“, danach auf „Soll ich ein Video machen?“: „Ja“.
+- Neue Regel: Bei „Erzähl mir …“ zuerst kurz im Chat erklären und dann ein Video anbieten (nicht direkt Credits ausgeben).
+- Hinweis: Spracheingabe macht Fehler („Geilenkirchen Erlebnissen“ = „geilen Erlebnissen“). Bei komischen Wörtern kurz nachfragen.
+- Video: `videos/zeit-spass/` (42,6 s, Neon-Stil, 12 Bilder, Info-Boxen „TICK … TICK“, „KAUM TICKS“, „VIELE / KAUM ERINNERUNGEN“). Titel: „Die Zeit vergeht schneller, wenn du Spaß hast? Nur halb wahr ❌ #shorts“.
+
+### 2026-11-28 (Mathe)
+- Feedback: „Mach mir ein interessantes Mathematik Beispiel“
+- Neue Regel: Mathe-Themen sind erlaubt. Gewählt: Geburtstagsparadoxon (Mythos „man braucht über 180 Leute“ → 23 reichen für 50,7 %).
+- Neue Regel: Bei Mathe die Grafiken **selbst im Canvas zeichnen** (Neon-Look: leuchtende Punkte, Linien, Kurven, Zähler, die hochzählen), nur 2–4 KI-Bilder für Stimmung. Bilder aus früheren Videos wiederverwenden (z. B. rotes „Falsch“-Bild, Gehirn). Das ist genauer und spart Credits. Großes Wort steht dann **unten (y≈1530)**, damit die Grafik in der Mitte frei bleibt.
+- Zahlen vorher nachrechnen (hier: P(23)=50,7 %, P(30)=70,6 %, P(50)=97,0 %, P(70)=99,9 %, 23·22/2=253 Paare).
+- Video: `videos/geburtstag/` (38,2 s). Titel: „Du brauchst 180 Leute für den gleichen Geburtstag? ❌ #shorts“.
+
+### 2026-11-28 (Pyramiden, Wikipedia)
+- Feedback: „Erstell mir ein Video wie die Pyramiden gebaut wurden. Als die stärksten Vermutung. Nimm alles von Wikipedia“
+- Neue Regel: Bei „nimm alles von Wikipedia“ nur Fakten verwenden, die in Wikipedia stehen, und Vermutungen als Vermutung sprechen („Die stärkste Vermutung: …“). Kopfzeile/Quelle: „Quelle: Wikipedia (Artikelname)“.
+- Hinweis: Wikipedia ist in der Cloud-Umgebung gesperrt, der User hat die Freigabe abgelehnt und gesagt: aus Claudes Wissen über die Wikipedia-Artikel arbeiten. Nicht erneut nach der Freigabe fragen.
+- Neon-Stil wieder verwendet (16 Bilder, das rote „Falsch“-Bild aus `videos/gaehnen/img/03.png` wiederverwendet, spart Credits). Info-Boxen `BOXES` für Zahlen (2,3 Mio. Blöcke, 2,5 t, −50 % Kraft).
+- Video: `videos/pyramiden/` (43,8 s). Titel: „Sklaven haben die Pyramiden gebaut? ❌ #shorts“.
+
+### 2026-11-28 (Neon-Stil nach Beispielvideo)
+- Feedback: User schickt ein Beispielvideo (95 s, Querformat, Thema Langsamgeher/Gehirn): „und so solltest es du mir machen“. Antworten: Hochformat 9:16, neues Thema selbst wählen, ca. 18 Bilder okay.
+- Neue Regel **Neon-Stil** (Standard, wenn der User „so wie das Video“ will):
+  - **Bilder:** leuchtende Neon-Digital-Illustrationen (dunkles Marineblau/Schwarz, Cyan, Gold, Rot leuchtend, Partikel), KEINE feste Figur nötig. Prompt-Anfang: „Glowing neon digital illustration, vertical 9:16: …, dark navy background, cyan and gold neon glow, particles, cinematic, centered. No text, no letters.“ `gpt-image-2.5-sunburst`, 9:16, ohne Referenz (ca. 190 Credits/Bild).
+  - **Schnitt:** alle **1,5–3 s ein neues Bild**, passend zum gerade gesprochenen Wort/Satz; langsamer Zoom rein/raus, kurzer **Glitch-Übergang** (Streifen-Versatz + Blitz) bei jedem Wechsel, leichte **Scanlines, Filmkorn, Vignette**.
+  - **Untertitel:** **EIN großes Wort in der Bildmitte** (Schrift **Anton**, Großbuchstaben, 3D-Schatten, dunkle Kontur, Glow). Normale Wörter weiß-silber, Schlüsselwörter farbig (rot = falsch/warm, cyan = kühl/richtig, gelb = wichtig).
+  - Zahlen als große Leucht-Boxen (hochzählen), rotes X bei „Das stimmt nicht“.
+  - Stimme Daniel (Tempo 1,1), Musik leise (Synthwave/mysteriös), Ende mit Frage an den Zuschauer + „+ Folgen“.
+- Vorlage: `videos/gaehnen/` (`scenes.js` mit `CUTS`-Liste [Startzeit, Bild], `HOT`-Farbwörter, `bigWord`, `glitch`, `crt`, `stat`; Schrift `Anton.ttf`).
+- Video: `videos/gaehnen/` (46,4 s, 18 Bilder). Titel: „Du gähnst, weil dir Sauerstoff fehlt? ❌ #shorts“.
+
+### 2026-11-28 (Anime für Erwachsene, 40–50 s)
+- Feedback: „…warum es einen Menschen nervt, wenn der vor ihm langsamer geht. Anime ist so richtig gut, dass man wirklich die Neugier kriegt… Und macht die Hintergrundmusik, dass man sie hört, ein bisschen. Ganz leise sollte man sie hören, aber nicht, dass sie stört. Das Video kann ruhig 40-50 Sekunden dauern.“
+- Neue Regel: **Anime-Stil auch für normale (Erwachsenen-)Videos**, wenn der User es wünscht: ElevenLabs `gpt-image-2.5-sunburst` direkt im **Format 9:16** (Node mit `aspect_ratio: 9:16` anlegen, dann ausführen), eine feste Hauptfigur, erstes Bild als Referenz für alle weiteren. Stimme bleibt Daniel. Darüber Pills, Zahlen, Wort-für-Wort-Untertitel.
+- Geänderte Regel: Länge **40–50 s** ist erlaubt, wenn der User es sagt.
+- Musik: **ganz leise**, hörbar, aber nie störend (Musik-Faktor 0,12 statt 0,16 in `mix.sh`).
+- Video: `videos/langsamgeher/` (50,2 s, 5 Anime-Bilder: a Wunschtempo, b blockiert, c Frust, d selbst müde, e Auto). Titel: „Langsame Leute nerven dich? Du bist nicht ungeduldig ❌ #shorts“.
+- Kosten-Hinweis: Bild ohne Referenz ca. 190 Credits, mit Referenzbild ca. 433 Credits.
+
+### 2026-11-28 (Hintergrundmusik)
+- Feedback: „Diesmal will ich, dass du mir eine interessante Hintergrundmusik, die man ein bisschen nur hört, spielen lässt. … Leicht im Hintergrund. Mach es so spannend wie möglich.“
+- Neue Regel: Videos bekommen **leise Hintergrundmusik** (ElevenLabs `eleven_music_v2_5`, instrumental, spannend, ohne Gesang). Mischung: Musik ca. **−22 dB unter der Stimme**, mit Sidechain-Ducking (Musik wird leiser, wenn gesprochen wird), Ein-/Ausblenden. Die Stimme muss immer klar im Vordergrund sein.
+- Video: `videos/regen-rennen/` (39,6 s). Titel: „Im Regen rennen bringt nichts? ❌ #shorts“.
+
+### 2026-11-28 (keine Serie mehr)
+- Feedback: „Entferne mir das mit diesen 5 Teilen. Es soll immer ein Teil werden.“
+- Geänderte Regel: **Nie mehr Serien.** Jedes Video ist ein Einzelvideo: kein „Fünf …“, kein „Teil x/5“, keine Serienkarte, kein „Und vier davon glaubst du noch“. Ende = Pointe + Abschlusskarte (Kernsatz + „+ Folgen“). Gilt auch, wenn ältere Einträge unten etwas anderes sagen.
+- Umsetzung im Psycho-Video: Serien-Sätze aus der Stimme geschnitten (`voice_cut.mp3`), jetzt 32,4 s.
+
+### 2026-11-28 (Psycho-Serie)
+- Feedback: „Erstelle mir ein psylogisches video. Ich weis ich habe Technik in meinen skins aber egal mach das mit meine Regeln“
+- Neue Regel: Auch **Psychologie-Themen** sind erlaubt. Im normalen Strichmännchen-Stil (nicht fotorealistisch, das gilt nur für Körper-/Anatomie-Themen). Alle anderen Regeln gelten gleich (Mythos-Hook, Studie als Beweis, Daniel-Stimme, 30–40 s).
+- Video: `videos/psycho1-wut/` (32,4 s, Stimme mit Tempo 1,1). Titel: „Wut muss raus, sonst staut sie sich an? ❌ #shorts“.
+- Hinweis: Feedback aus früheren Sitzungen liegt teils auf anderen Branches (z. B. Tempo 1,1/1,15, YouTube-Titel, gepostete Folgen). Bei Gelegenheit alles in `main` zusammenführen.
+
+### 2026-11-28 (Serie „Fünf Handy-Irrtümer“)
+- Feedback: Google-Doc mit 368 Quellen zu „Salt Typhoon“ geschickt, dann: „Mach mir alle 5 Videos“.
+- Neue Regel: Schickt der User eine Quellenliste, daraus eine Fünfer-Serie (Teil x/5) machen; Fakten nur so stark formulieren, wie die Quellen sie tragen.
+- Umsetzung: `videos/handy1-anruf` … `videos/handy5-buerozeiten`, gemeinsame Bausteine in `videos/handy-lib.js` (Mast, Glasfaser, Kernnetz, Gebäude, Tür, Polizist, Hacker, Schloss, Brief/Postkarte, Einstellungs-Schalter, Serienkarte `seriesEnd`). Für neue Serien diese Datei wiederverwenden.
+
+### 2026-11-28 (Snus statt Snooze)
+- Feedback: „Ich meinte snus nicht snooz“
+- Neue Regel: Wenn ein Thema-Wort mehrdeutig klingt oder per Spracheingabe kommt (z. B. Snus/Snooze), vor der Produktion in einem Satz nachfragen, welches gemeint ist. Das Snooze-Video bleibt als Bonus in `videos/snooze/`.
+
+### 2026-11-28 (Snus-Video, zuerst falsch als Snooze verstanden)
+- Feedback: „Stelle es so dar, dass man es sieht, anatomisch, also richtig freundlich, so mit Gesicht und Haut und anatomisch halt menschlich und natürlich und echt.“
+- Neue Regel: Bei Körper-/Gesundheitsthemen statt Strichmännchen **fotorealistische, freundliche Bilder echter Menschen** (Gesicht, Haut, natürliches Licht) plus **anatomische Ansichten** (z. B. halbtransparenter Kopf mit Gehirn, Brustkorb mit Herz). Gleiche Person in allen Szenen (erstes Bild als Referenz). Darüber weiter Pills, Zahlen, Diagramme und Wort-für-Wort-Untertitel wie gewohnt. Umsetzung: ElevenLabs-Bilder + Kamerafahrten (Zoom/Schwenk) im Canvas, siehe `videos/snooze/`.
+
+### 2026-11-28
+- Feedback: „Nein wir haben gesagt daniel“ (Video war mit Leon vertont)
+- Feedback: „Ok dann speichere für die anderen Videos in Zukunft die Stimme“ (gemeint: die Daniel-Stimme der früheren Videos Herz/Internet)
+- Geänderte Regel: Stimme ist immer **„Daniel – Podcast Host“ (`gcLIEwSq4uMjxUh2VRdv`)**. „Daniel Ruhig und Freundlich“ war ein Irrtum.
+- Feedback: „Erstelle mir ein Video … wie man nicht so müde ist in der Früh … mit besserer Laune in den Tag aufsteht. Mach wieder zwischen 30-40 Sekunden.“
+- Geänderte Regel: Länge 30–40 s statt ca. 30 s.
+- Neue Regel: Themen dürfen auch Alltags-Tricks ohne Technik sein (Video „Morgens wach“ in `videos/morgens-wach/`).
 
 ### 2026-11-26
 - Feedback: „mach mir jetzt ein Video, dass 30 Sekunden ungefähr dauert … mit Untertitel … mach es so wie die Videos, die ich dir geschickt habe. So gut wie möglich animieren!“ (Vorlage: Skript „Dein Handy ist nicht wirklich aus“)
@@ -95,12 +213,75 @@ _Neueste Einträge oben._
 - Neue Regel: Wenn der User ein Skript mit Kamera-Aufnahmen vorgibt (z. B. „du hältst das Handy in die Kamera“), wird es trotzdem faceless als Strichmännchen-Animation im Referenzstil umgesetzt.
 - Neue Regel: Fakten im Skript des Users vor der Produktion prüfen und korrigieren, dann dem User sagen, was geändert wurde.
 
+
+### Nachgetragen aus älteren Sitzungen (2026-11-26 bis 11-28)
+_Diese Einträge lagen nur auf älteren Branches. Neuere Einträge oben haben Vorrang (z. B. Stimme Daniel statt Mark/Leon, Tempo 1,1)._
+
+#### 2026-11-28
+- Feedback: „Du musst noch ein bisschen schneller sprechen.“
+- Geänderte Regel: Sprechtempo +15 % (ca. 2,6–2,7 Wörter/s). Umsetzung: Stimme mit `atempo=1.15` beschleunigen, Animation läuft im gleichen Faktor mit (`node render.js full <dauer> 1.15`). Beim Skriptschreiben Länge mit Wörter ÷ 2,6 schätzen.
+- Feedback: Video zum Tresorraub Gelsenkirchen gewünscht, „alles, was du weißt“. Gewählt: ca. 60 s, Extra-Video im Story-Stil.
+- Neue Regel: Neben der Serie gibt es Extra-Videos (z. B. echte Kriminalfälle/News). Diese laufen ohne x/5 und ohne Mythos-Hook, erzählt wie ein Krimi, im gleichen Strichmännchen-Stil. Länge ca. 60 s erlaubt.
+- Neue Regel: Bei echten Fällen nur belegte Fakten verwenden, Schätzungen als Schätzungen kennzeichnen, keine Logos echter Firmen zeigen, keine Spekulation über Täter.
+- Feedback: „Ok Kassenbon. Ja so 30 bis 40 sek“ (Thema: Kassenbon / Thermopapier)
+- Geänderte Regel: Ziellänge 30–40 s statt ca. 30 s.
+- Feedback: „das mit dem Feuerzeug habe ich schon gepostet und mit dem Handy auch. Und das ist jetzt halt ein extra Video.“
+- Neue Regel: Gepostete Folgen festhalten, damit Nummer und Cliffhanger stimmen: 1/5 Handy nicht wirklich aus, 2/5 Feuerzeug, 3/5 Kassenbon (Thermopapier). Keine Themen doppelt.
+
+#### 2026-11-26 (YouTube Shorts)
+- Feedback: „Ich will die Videos auf Youtube shorts uploaden.“ und „Erstell mir ein Video mit: Den Irrtum als Titel nehmen, z. B. ‚Handy über Nacht laden macht den Akku kaputt‘“
+- Neue Regel: Videos werden auch auf **YouTube Shorts** hochgeladen. Zu jedem Video gehört ein **Titel = der Irrtum** plus „❌ #shorts“, z. B. „Handy über Nacht laden macht den Akku kaputt? ❌ #shorts“. Den Titel immer mitliefern.
+- Upload-Tipps: 1 Short pro Tag, Original-Datei ohne TikTok-Wasserzeichen, alle Folgen in eine Playlist „Fünf Technik-Irrtümer“.
+- Video: `videos/akku-nacht/` (38 s).
+
+#### 2026-11-26 (Flugzeug-Video)
+- Feedback: „mir wäre lieber bisschen langsamer sprechen. also mach das video auf 40 sekunden wieder. dann sehe ich mir das an und sage dir ob du die geschwindigkeit für immer beibehalten sollst“
+- Neue Regel (vorläufig): Stimme nicht beschleunigen, normales ElevenLabs-Tempo (Faktor 1,0). Nur die Pause am Anfang kürzen. Lieber ein längeres Video als schnelles Sprechen. Der User entscheidet noch, ob das dauerhaft gilt.
+
+#### 2026-11-26 (Kinder-Anime Oktopus)
+- Auftrag: „Kannst du mir ein anime Video machen? So ca 30 40 Sekunden. Für kinder mit einer freundlichen Stimme die wie echt klingt. Thema kannst du dir selbst aussuchen soll aber sehr interessant sein für kinder“
+- Neue Regel: Es gibt einen **Anime-Stil** für Kindervideos. Bilder kommen von ElevenLabs (`gpt-image-2.5-sunburst`, Ghibli-artiger Anime-Look, ein festes Maskottchen in jedem Prompt gleich beschreiben, „No text“). Die Bilder werden im Canvas bewegt (Zoom, Schwenk, Wackeln) und mit Comic-Texten, Leuchten, Herzschlag-Ringen, Glitzer und Blasen überlagert.
+- Neue Regel: Für Kinder eine **echt klingende, warme Stimme**: „Carlotta – Children's Stories“ (`hSzY2zmYNQPukJaIll7k`), Modell `eleven_v4` mit Tags wie [excited], [whispering], [warmly].
+- Hinweis: Die Bilder kommen als 16:9 (1280×720). Sie werden in der Mitte scharf gezeigt (oben/unten weich ausgeblendet), dahinter liegt eine unscharfe Kopie. Der Gratis-Plan erlaubt nur ca. 3 Bilder pro Tag, deshalb Bilder mehrfach mit anderem Zoom nutzen.
+- Vorlage: `videos/oktopus/` (33 s). Bausteine `shot`, `S`, `heart`, `pulseRings`, `ecg`, `coin`, `speech`, `qmark`. Rendern braucht `--allow-file-access-from-files` (steht in `render.js`).
+- Feedback: „Ja gut gefällt mir“ → **Anime-Stil mit Carlotta-Stimme ist bestätigt** und ist der Standard für Kindervideos.
+- Zweites Video: `videos/delfin/` (32,7 s, „Delfine schlafen mit einem offenen Auge“). Das Bildlimit erlaubte nur 1 Bild, der Rest ist im Canvas gezeichnet (Bausteine `brain`, `calendar`, `spray`, `dim`). Bei wenigen Bildern: 1 gutes Bild + gezeichnete Infografik-Elemente reicht.
+
+#### 2026-11-27
+- Feedback: „Erstelle mir ein Youtube short. Ich will sehen was passiert wenn man Alkohol trinkt und wie der Körper reagiert wenn man besoffen ist. 30 Sekunden video oder 40 ist egal“
+- Neue Regel: Auch Körper-/Gesundheitsthemen sind erlaubt, nicht nur Alltagstechnik. Serientitel dann „Körper-Geheimnisse“, gleicher Stil.
+- Neue Regel: Länge 30–40 s ist okay. Videos sind auch für YouTube Shorts (gleiches 9:16-Format).
+- Neue Regel: Fertige Videos samt Code unter `videos/<thema>/` im Repo ablegen.
+
+#### 2026-11-27 (Stimme)
+- Feedback: „Die Stimme gefällt mir nicht. Nimm die von Mark die deutsche weißt du“
+- Geänderte Regel: Neue Standardstimme ist **„Mark – Sprecher für Socialmedia (TikTok, Instagram), tiefe Stimme, junger Mann“** (`xj61lbryotizgwAuHImw`). Leon nicht mehr verwenden. Falls der User einen anderen „Mark“ meinte, hier korrigieren.
+
+#### 2026-11-27 (YouTube Short 10–15 s)
+- Feedback: „Erstelle mir ein Youtube short. Ca 10 15 Sekunden. Was denkst du für Thema wäre sehr interessant zu wissen in dieser zeit? Fang auch bei dem video dann an mit: halt stop scrollen nicht weiter.. oder so irgendwas das die nicht weiter scrollen“
+- Neue Regel: Es gibt eine **Kurz-Variante für YouTube Shorts: 10–15 s** (ca. 35 Wörter). Dafür entfallen Serienkarte, Beweis-Geschichte und Cliffhanger. Ablauf: Stopp-Hook → Mythos → „Falsch!“ → Mechanismus in einem Bild → 1–2 Zahlen → Pointe.
+- Neue Regel: Wenn der User es wünscht, beginnt das Video mit einem **Stopp-Hook** („Halt, stopp! Scroll nicht weiter!“) mit Stoppschild, rotem Pulsieren und Wackeln. Danach kommt sofort der Mythos (Abschnitt 3 gilt ab Satz 2).
+- Neue Regel: Themen passend zur **Jahreszeit** wählen (Ende November: Heizen).
+- Video: `videos/heizung-stufe5/` (14,6 s), Titel: „Heizung auf 5 wird schneller warm? ❌ #shorts“.
+
+#### 2026-11-27
+- Feedback: „Oke die Geschwindigkeit gefällt mir“
+- Bestätigt: `SPEED=1.1` ist das richtige Tempo.
+- Feedback: „Kannst du das ein bisschen schneller reden lassen? Ein bisschen nur schneller reden.“ (Feuerzeug-Video)
+- Neue Regel: Sprechtempo ca. 10 % schneller als die Rohaufnahme. Beim Rendern `SPEED=1.1 node render.js full <Dauer>` nutzen (ffmpeg `atempo`, Tonhöhe bleibt, Animation läuft mit).
+- Feedback: „Erstelle mir ein 30 Sekunden video bzw bis 50 Sekunden geht“
+- Geänderte Regel: Zielänge ca. 30 s, bis 50 s ist erlaubt, wenn der Inhalt es braucht.
+- Neue Regel: Der User kann Wikipedia-Texte oder -Links als Vorlage geben. Text in eigenen Worten neu schreiben, Quelle „Wikipedia“ in der Kopfzeile.
+- Feedback: „Ok speichere die Stimme“ (nach Hörprobe von „Daniel – Podcast Host“)
+- Geänderte Regel: Standardstimme ist jetzt „Daniel – Podcast Host“ (`gcLIEwSq4uMjxUh2VRdv`) statt Leon.
+
 ## 10. Produktions-Pipeline (bewährt)
-1. **Stimme:** ElevenLabs, Modell `eleven_multilingual_v2`, Stimme „Leon – Friendly German Creator“ (`KJGvwDt0zADAAvDmMQEN`). Download braucht den freigegebenen Host `elevenlabsusercontent.com`.
-2. **Wort-Timing:** Satzpausen mit `ffmpeg silencedetect` (−35 dB, 0,12 s) finden, Wörter je Abschnitt nach Buchstabenzahl verteilen.
+1. **Stimme:** ElevenLabs, Modell `eleven_multilingual_v2`, Stimme **„Daniel – Podcast Host“ (`gcLIEwSq4uMjxUh2VRdv`)** (geändert 2026-11-28, siehe Feedback). Nicht Leon, nicht „Daniel Ruhig und Freundlich“, nicht „Daniel – Steady Broadcaster“. Download braucht den freigegebenen Host `elevenlabsusercontent.com`.
+2. **Wort-Timing (besser):** Die Sprach-Node mit `creative_transcribe_audio` (Scribe) transkribieren → exakte Wort-Zeitstempel (kostet 0 Credits), siehe `videos/morgens-wach/words.py`. **Alternativ:** Satzpausen mit `ffmpeg silencedetect` (−35 dB, 0,12 s) finden, Wörter je Abschnitt nach Buchstabenzahl verteilen.
 3. **Animation:** HTML-Canvas mit `render(t)` (1080×1920, Schrift Inter 900), per Playwright Bild für Bild mit 30 fps an ffmpeg (H.264, CRF 18, AAC) übergeben.
 4. **Vorlage:** `vorlage/` enthält den Code des ersten Videos („Handy ist nicht wirklich aus“): `words.py` (Timing), `anim.html` (Szenen), `render.js` (`node render.js stills 1.0,5.0` für Vorschaubilder, `node render.js full 33.3` für das Video). Für ein neues Video die Szenen in `anim.html` ersetzen, Bausteine wie `stick`, `phone`, `pill`, `waves`, `mapCard` und `caption` wiederverwenden.
-5. **Prüfen:** Kontaktbogen mit 1 Bild pro Sekunde anschauen, ob Untertitel und Szenen zusammenpassen.
+5. **Musik (seit 2026-11-28):** `eleven_music_v2_5` instrumental (~45 s, Prompt: spannend, sparsam, Platz für Stimme). Mischen mit `videos/regen-rennen/mix.sh` (Stimme loudnorm −15 LUFS, Musik ×0,16, Sidechain-Ducking) → `mix.m4a`, in `render.js` als Tonspur. Nicht per Scribe auf Gesang prüfen (kostet ca. 250 Credits), stattdessen „Instrumental, no vocals“ in den Prompt.
+6. **Prüfen:** Kontaktbogen mit 1 Bild pro Sekunde anschauen, ob Untertitel und Szenen zusammenpassen.
 
 <!-- Format:
 ### JJJJ-MM-TT
