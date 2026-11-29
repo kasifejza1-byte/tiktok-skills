@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-29 (Was wäre wenn: 1 Woche ohne Schlaf)
+- Feedback: „Kannst du mir einen Clip erstellen mit Was wäre wenn?“ → Auswahl aus 4 Themen: „B“ (1 Woche nicht schlafen).
+- Umsetzung: anatomischer Neon-Stil mit Stoppuhr-Pill (STUNDE 17 → 24 → TAG 2/3/4 → TAG 11), Promille-Boxen (17 h ≈ 0,5 ‰, 24 h ≈ 1,0 ‰; Dawson & Reid 1997), Gehirn dunkelt per Filter ab, orange Müll-Partikel häufen sich (Glymph-System, Xie 2013), **Sekundenschlaf = Bild wird mehrmals kurz schwarz**, Halluzination = Farbversatz/Flackern, echter Fall Randy Gardner 1964 (264 h, danach 14 h Schlaf) nur als Silhouette ohne Gesicht, Pointe „Schlaf ist die Müllabfuhr fürs Gehirn“, Frage „Wie lange warst du schon mal wach?“. Musik aus dem Koks-Video wiederverwendet.
+- Regel: Bei echten Personen kein Gesicht/keine Ähnlichkeit erzeugen, nur Silhouette. Bei gefährlichen Selbstversuchen „Bitte nicht nachmachen“ in die Quellenzeile.
+- Video: `videos/ohne-schlaf/ohne-schlaf.mp4` (55,5 s). Titel: „Was wäre, wenn du 1 Woche nicht schläfst? 😵 #shorts“.
+
 ### 2026-11-29 (Dilemma-Video: Geld in der Kommode)
 - Feedback: User gibt eine Geschichte vor (Kommode für 40 € gekauft, dahinter 3.500 € und ein Ehering der verstorbenen Oma der Verkäuferin, Käufer pleite) und schreibt: „Erstelle mir dazu ein Video. Die Nutzer sollen dann kommentieren, was die machen würden.“
 - Neue Regel **Dilemma-/Kommentar-Videos**: Story mit „Stell dir vor: Du …“ (du-Perspektive), Spannung durch Fund und Zählerbox (0 → 3.500 €), persönlicher Druck (pleite), der falsche Gedanke („Gehört mir“) wird rot durchgestrichen, kurze ehrliche Rechtslage (Karten ✓ Kommode gekauft / ✗ Umschlag gehört den Erben, Box „§ 246 StGB Unterschlagung“), emotionaler Haken (Ring, 50 Jahre getragen), „Niemand weiß es. Nur du.“ und am Ende **zwei pulsierende Antwort-Buttons** („💰 BEHALTEN“ / „💍 ZURÜCKGEBEN“) + „Schreib's in die Kommentare 👇“. Kleine Zeile „Fiktive Geschichte · keine Rechtsberatung“.
