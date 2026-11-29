@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-29 (Was wäre wenn: alle Menschen springen gleichzeitig)
+- Feedback: „Mach mir C von vorher“ (alle Menschen springen gleichzeitig).
+- Umsetzung: Neon, Mythos-Bruch „ERDBEBEN?“ rot durchgestrichen, Boxen „2 × Berlin“, „500 Mio. t“, „12 Billionen ×“, Erde mit winzigem Punkt „Alle Menschen“ (Erde-Bild aus `mond-weg` wiederverwendet), großer Countdown 3-2-1 mit Blitz und Bild-Ruck beim „Sprung!“, Atom-Zeichnung mit Maßstab „Erde bewegt sich < 1/1000 Atom“, Tags „✗ Kein Erdbeben / ✗ Kein Tsunami“, Pointe „Jeder Schritt bewegt die Erde“. Musik aus `geburtstag` wiederverwendet.
+- Rechnung (in der Quellenzeile): 8,2 Mrd. × ca. 62 kg ≈ 5·10¹¹ kg; Erde 6·10²⁴ kg (≈ 12 Billionen ×); Sprung 0,5 m → Erde ≈ 4·10⁻¹⁴ m (Atom ≈ 10⁻¹⁰ m); 4 Menschen/m² → ≈ 2.000 km² ≈ 2× Berlin.
+- Video: `videos/alle-springen/alle-springen.mp4` (44,5 s). Titel: „Was wäre, wenn alle 8 Milliarden Menschen gleichzeitig springen? 🌍 #shorts“.
+
 ### 2026-11-29 (Was wäre wenn: Mond verschwindet)
 - Feedback: „Hast noch so ein Video was wäre wenn“ → Auswahl „A“ (Mond verschwindet).
 - Umsetzung: Neon-Weltraum, Zeit-Pill (JETZT → SEKUNDE 1 → NACHT 1 → TAG 1 → WOCHEN → MIO. JAHRE). Im Canvas gezeichnet: Mond zerfällt in Staub über der Erde (Erde = 1 KI-Bild 1:1, rund ausgeschnitten), Nacht-Bild per Helligkeitsfilter dunkel/hell („MIT MOND“ / „OHNE MOND“, Box „100 × heller“), Flutberg schrumpft auf 33 % mit Balken, Sonne zieht noch, Erdachse 23,4° stabil wie ein Kreisel, dann kippt sie wild (Gradzahl live). Musik aus `iq-1000` wiederverwendet.
