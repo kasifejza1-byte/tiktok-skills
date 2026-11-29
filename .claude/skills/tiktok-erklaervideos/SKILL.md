@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-29 (Dilemma-Video: Geld in der Kommode)
+- Feedback: User gibt eine Geschichte vor (Kommode für 40 € gekauft, dahinter 3.500 € und ein Ehering der verstorbenen Oma der Verkäuferin, Käufer pleite) und schreibt: „Erstelle mir dazu ein Video. Die Nutzer sollen dann kommentieren, was die machen würden.“
+- Neue Regel **Dilemma-/Kommentar-Videos**: Story mit „Stell dir vor: Du …“ (du-Perspektive), Spannung durch Fund und Zählerbox (0 → 3.500 €), persönlicher Druck (pleite), der falsche Gedanke („Gehört mir“) wird rot durchgestrichen, kurze ehrliche Rechtslage (Karten ✓ Kommode gekauft / ✗ Umschlag gehört den Erben, Box „§ 246 StGB Unterschlagung“), emotionaler Haken (Ring, 50 Jahre getragen), „Niemand weiß es. Nur du.“ und am Ende **zwei pulsierende Antwort-Buttons** („💰 BEHALTEN“ / „💍 ZURÜCKGEBEN“) + „Schreib's in die Kommentare 👇“. Kleine Zeile „Fiktive Geschichte · keine Rechtsberatung“.
+- Rechtliches immer prüfen und richtigstellen: Wer Möbel kauft, kauft nicht automatisch den versteckten Inhalt mit, der gehört den Erben.
+- Musik: warmes, leicht spannendes Piano (neu erzeugt).
+- Video: `videos/kommode/kommode.mp4` (48,5 s, 9 Neon-Bilder). Titel: „3.500 € in der gekauften Kommode gefunden – behalten oder zurückgeben? 🤔 #shorts“.
+
 ### 2026-11-29 (Energy-Drinks, anatomisch)
 - Feedback: „Mach C. Animiere es anatomisch!“ (Auswahl aus Alkohol / Nikotin / Energy-Drinks / Schlafmangel)
 - Hinweis: Ein MDMA-Video wurde vorher von einem Sicherheitsfilter gestoppt und nicht fortgesetzt, auch nicht mit anderen Bildern. Bei Drogen-Themen lieber legale Alltags-Stoffe (Koffein, Zucker, Alkohol, Nikotin) im gleichen Format anbieten.
