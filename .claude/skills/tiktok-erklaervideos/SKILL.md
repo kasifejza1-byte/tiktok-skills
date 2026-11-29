@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-29 (Was wäre wenn: Mond verschwindet)
+- Feedback: „Hast noch so ein Video was wäre wenn“ → Auswahl „A“ (Mond verschwindet).
+- Umsetzung: Neon-Weltraum, Zeit-Pill (JETZT → SEKUNDE 1 → NACHT 1 → TAG 1 → WOCHEN → MIO. JAHRE). Im Canvas gezeichnet: Mond zerfällt in Staub über der Erde (Erde = 1 KI-Bild 1:1, rund ausgeschnitten), Nacht-Bild per Helligkeitsfilter dunkel/hell („MIT MOND“ / „OHNE MOND“, Box „100 × heller“), Flutberg schrumpft auf 33 % mit Balken, Sonne zieht noch, Erdachse 23,4° stabil wie ein Kreisel, dann kippt sie wild (Gradzahl live). Musik aus `iq-1000` wiederverwendet.
+- Fakten: Sonnen-Gezeitenkraft ≈ 46 % der Mondkraft → Gezeiten etwa ein Drittel. Vollmond ≈ 100× heller als Sternenlicht. Korallen-Massenlaichen nach Mondzyklus. Achsen-Stabilisierung durch den Mond (Laskar 1993), als „könnte“ formuliert.
+- Video: `videos/mond-weg/mond-weg.mp4` (46,5 s). Titel: „Was wäre, wenn der Mond verschwindet? 🌙 #shorts“.
+
 ### 2026-11-29 (Was wäre wenn: 1 Woche ohne Schlaf)
 - Feedback: „Kannst du mir einen Clip erstellen mit Was wäre wenn?“ → Auswahl aus 4 Themen: „B“ (1 Woche nicht schlafen).
 - Umsetzung: anatomischer Neon-Stil mit Stoppuhr-Pill (STUNDE 17 → 24 → TAG 2/3/4 → TAG 11), Promille-Boxen (17 h ≈ 0,5 ‰, 24 h ≈ 1,0 ‰; Dawson & Reid 1997), Gehirn dunkelt per Filter ab, orange Müll-Partikel häufen sich (Glymph-System, Xie 2013), **Sekundenschlaf = Bild wird mehrmals kurz schwarz**, Halluzination = Farbversatz/Flackern, echter Fall Randy Gardner 1964 (264 h, danach 14 h Schlaf) nur als Silhouette ohne Gesicht, Pointe „Schlaf ist die Müllabfuhr fürs Gehirn“, Frage „Wie lange warst du schon mal wach?“. Musik aus dem Koks-Video wiederverwendet.
