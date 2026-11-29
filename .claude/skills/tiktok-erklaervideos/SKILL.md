@@ -85,6 +85,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-29 (Dilemma-Video: Trauzeuge weiß von der Affäre)
+- Feedback: User gibt wieder eine Dilemma-Geschichte vor (Trauzeuge erfährt beim JGA von einer einmaligen Affäre des Bräutigams, Hochzeit in 2 Wochen) mit Frage an die Community; dazu „mach wieder ein Video“.
+- Umsetzung nach der Dilemma-Regel (siehe Kommode): du-Perspektive, Zitate des Bräutigams als **weiße Sprechblasen**, Folgen-Karten pro Option („SAGEN? Hochzeit platzt + Freundschaft weg“, „SCHWEIGEN? Du lächelst – und weißt es“), dazu ein **dritter Weg** („⏳ Frist: Er sagt es ihr selbst … oder du tust es“). Ende: **drei** pulsierende Buttons (🗣️ SAGEN / 🤐 SCHWEIGEN / ⏳ FRIST). Drei Optionen bringen mehr Kommentare als zwei. Piano-Musik aus `kommode` wiederverwendet. Zeile „Fiktive Geschichte · alle Figuren erfunden“.
+- Video: `videos/trauzeuge/trauzeuge.mp4` (48,7 s). Titel: „Dein bester Freund hat seine Verlobte betrogen – sagst du es ihr? 💍 #shorts“.
+
 ### 2026-11-29 (Was wäre wenn: alle Menschen springen gleichzeitig)
 - Feedback: „Mach mir C von vorher“ (alle Menschen springen gleichzeitig).
 - Umsetzung: Neon, Mythos-Bruch „ERDBEBEN?“ rot durchgestrichen, Boxen „2 × Berlin“, „500 Mio. t“, „12 Billionen ×“, Erde mit winzigem Punkt „Alle Menschen“ (Erde-Bild aus `mond-weg` wiederverwendet), großer Countdown 3-2-1 mit Blitz und Bild-Ruck beim „Sprung!“, Atom-Zeichnung mit Maßstab „Erde bewegt sich < 1/1000 Atom“, Tags „✗ Kein Erdbeben / ✗ Kein Tsunami“, Pointe „Jeder Schritt bewegt die Erde“. Musik aus `geburtstag` wiederverwendet.
