@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-11-30 (Was wäre wenn: Internet 1 Woche weg)
+- Feedback: „So schlag mei ein Thema vor für das nächste video“ → 4 Vorschläge (A Nasse Haare/Erkältung, B Handy in Reis, C Internet 1 Woche weg, D Dilemma Paketbote) → Auswahl „C“.
+- Regel bestätigt: Bei „schlag ein Thema vor“ 3–4 Varianten (A–D) aus verschiedenen Formaten anbieten (Mythos, Was-wäre-wenn, Dilemma), mit Empfehlung. Was-wäre-wenn ist beim User gerade beliebt.
+- Umsetzung: Neon, ehrliche Einordnung zuerst („ganz ausfallen kann es kaum, unzählige Wege“ → im Canvas gezeichnetes Netz um die Erde, eine Leitung wird rot, Pulse nehmen Umweg), echtes Beispiel als Beweis (fehlerhaftes Update Juli 2024, ca. 8,5 Mio. Windows-Geräte, Flüge/OPs), dann 7 Kalender-Kacheln „TAG 1–7“ und Stoppuhr-Pill (JETZT → STUNDE 1 → TAG 1 → TAG 3 → TAG 7), warmer Twist (Nachbarn reden wieder), Pointe „Nervensystem der Welt“, am Ende 4 Antwort-Pills (Karte/Navi/Chats/TikTok) + „Schreib's in die Kommentare“. 10 neue Bilder, Erde aus `alle-springen`, Musik aus `ohne-schlaf` wiederverwendet.
+- Video: `videos/internet-weg/internet-weg.mp4` (51,6 s). Titel: „Was wäre, wenn das Internet 1 Woche weltweit ausfällt? 🌐 #shorts“.
+
 ### 2026-11-29 (Dilemma-Video: Trauzeuge weiß von der Affäre)
 - Feedback: User gibt wieder eine Dilemma-Geschichte vor (Trauzeuge erfährt beim JGA von einer einmaligen Affäre des Bräutigams, Hochzeit in 2 Wochen) mit Frage an die Community; dazu „mach wieder ein Video“.
 - Umsetzung nach der Dilemma-Regel (siehe Kommode): du-Perspektive, Zitate des Bräutigams als **weiße Sprechblasen**, Folgen-Karten pro Option („SAGEN? Hochzeit platzt + Freundschaft weg“, „SCHWEIGEN? Du lächelst – und weißt es“), dazu ein **dritter Weg** („⏳ Frist: Er sagt es ihr selbst … oder du tust es“). Ende: **drei** pulsierende Buttons (🗣️ SAGEN / 🤐 SCHWEIGEN / ⏳ FRIST). Drei Optionen bringen mehr Kommentare als zwei. Piano-Musik aus `kommode` wiederverwendet. Zeile „Fiktive Geschichte · alle Figuren erfunden“.
