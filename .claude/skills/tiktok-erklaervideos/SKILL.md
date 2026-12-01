@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-01 (News-Video: Spritpreisbremse Österreich)
+- Feedback: User schickt eine News-Meldung (Spritpreisbremse abgeschwächt, 12 → 1,5 Cent, Diesel in Klagenfurt über 2 €, 50 Liter ≈ 10 € mehr) und schreibt: „Kannst du mir ein Video dazu machen. Hol dir mehr Infos aus dem Internet, wenn du brauchst.“
+- Neue Regel **News-Videos**: Meldung im Internet prüfen und ergänzen (Quellen in der Quellenzeile mit Datum). Kein Mythos-Hook, sondern Betroffenheit („Seit Dienstag tankst du … teurer“), dann Warum (Mechanismus als Balken im Canvas), konkrete Zahl mit Beispiel (Preisschild zählt hoch), **praktischer Tipp** (was der Zuschauer jetzt tun kann), Metapher als Pointe, am Ende Frage + Antwort-Pills.
+- Fakten (Stand 1.12.2026): Okt./Nov. Entlastung ca. 12,2 Cent (MöSt −6,7 Cent + Margenkürzung 3,5 Cent, inkl. USt). Ab Dezember nur noch MöSt −1,5 Cent, Margenbegrenzung weg. Klagenfurt: Diesel 1,904 → 2,099 € an einem Tag (≈ +19,5 Cent, × 50 L ≈ 10 €). Österreich: Erhöhung nur 1× täglich um 12 Uhr, Senken jederzeit → Tipp „vormittags, kurz vor 12 tanken“.
+- Video: `videos/spritpreis/spritpreis.mp4` (44,5 s, 5 neue Neon-Bilder, Musik aus `internet-weg`). Titel: „Tanken in Österreich plötzlich 10 € teurer – warum? ⛽ #shorts“.
+
 ### 2026-12-01 (Tier-Experiment: Mäuse-Paradies „Universe 25“)
 - Feedback: „Kannst du mir ein experiment von Tier Wissenschaftler video machen?“ → 4 Vorschläge (A Universe 25, B Rat Park, C Harlow-Affen, D Schimpanse Ayumu) → Auswahl „A“.
 - Neue Regel **Tier-Experiment-Videos**: Hook mit Jahr + Schock („1968 … Paradies. Am Ende starben alle aus.“), Mythos „Wer alles hat, ist glücklich?“ rot durchgestrichen, dann Aufbau (Checkliste ✓ Futter/Wasser/Nester), Forscher nur als Silhouette, **Kurve im Canvas** (Zähler zählt hoch, Platz-Linie gestrichelt, Farbe Cyan → Orange → Rot bei „kippt“), Verhalten in Einzelbildern, Box „2.200 → 0“, Grund als Tags (FUTTER ✓ / AUFGABE ✗), ehrlich „Mäuse ≠ Menschen“, Ende mit Frage + JA/NEIN-Buttons.
