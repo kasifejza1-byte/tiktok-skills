@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-01 (Tier-Experiment: Mäuse-Paradies „Universe 25“)
+- Feedback: „Kannst du mir ein experiment von Tier Wissenschaftler video machen?“ → 4 Vorschläge (A Universe 25, B Rat Park, C Harlow-Affen, D Schimpanse Ayumu) → Auswahl „A“.
+- Neue Regel **Tier-Experiment-Videos**: Hook mit Jahr + Schock („1968 … Paradies. Am Ende starben alle aus.“), Mythos „Wer alles hat, ist glücklich?“ rot durchgestrichen, dann Aufbau (Checkliste ✓ Futter/Wasser/Nester), Forscher nur als Silhouette, **Kurve im Canvas** (Zähler zählt hoch, Platz-Linie gestrichelt, Farbe Cyan → Orange → Rot bei „kippt“), Verhalten in Einzelbildern, Box „2.200 → 0“, Grund als Tags (FUTTER ✓ / AUFGABE ✗), ehrlich „Mäuse ≠ Menschen“, Ende mit Frage + JA/NEIN-Buttons.
+- Hinweis: Bilder kamen wieder als 16:9. Lösung ohne neue Credits: scharfes Bild breit in der Mitte (y≈900), unscharfe Kopie als Hintergrund (`drawImg` in `videos/maeuse-paradies/scenes.js`).
+- Fakten: Calhoun, NIMH, Start 1968 mit 4 Pärchen, Verdopplung ca. alle 55 Tage, Höchststand ca. 2.200 (Tag ~560), Platz für 3.840, „die Schönen“ (beautiful ones), Kolonie starb aus. Kurve als „vereinfacht“ markiert. Musik aus `ohne-schlaf` wiederverwendet.
+- Video: `videos/maeuse-paradies/maeuse-paradies.mp4` (58 s). Titel: „Mäuse bekamen das perfekte Paradies – und starben aus 🐭 #shorts“.
+
 ### 2026-11-30 (Was wäre wenn: Internet 1 Woche weg)
 - Feedback: „So schlag mei ein Thema vor für das nächste video“ → 4 Vorschläge (A Nasse Haare/Erkältung, B Handy in Reis, C Internet 1 Woche weg, D Dilemma Paketbote) → Auswahl „C“.
 - Regel bestätigt: Bei „schlag ein Thema vor“ 3–4 Varianten (A–D) aus verschiedenen Formaten anbieten (Mythos, Was-wäre-wenn, Dilemma), mit Empfehlung. Was-wäre-wenn ist beim User gerade beliebt.
