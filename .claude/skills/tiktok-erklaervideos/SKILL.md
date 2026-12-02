@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-02 (Was wäre wenn: Loch durch die Erde)
+- Feedback: „Mach mir ein video mit was wäre wenn“ → 4 Vorschläge (A Loch durch die Erde, B Erde hört auf zu drehen, C Sonne geht aus, D 1 Woche nichts essen) → Auswahl „A“.
+- Regel bestätigt: Bei „was wäre wenn“ ohne Thema 4 neue Themen anbieten, die es noch nicht gibt (schon gemacht: IQ 1000, ohne Schlaf, Mond weg, alle springen, Internet weg, Loch durch die Erde).
+- Umsetzung: Neon, ehrlich zuerst („Das geht nicht“ → „MÖGLICH?“ rot durchgestrichen, Kola-Bohrung 12 km / 180 °C / < 0,1 % des Weges), dann „Gedankenexperiment“. **Erd-Querschnitt im Canvas** (Kruste/Mantel/Kern, Tunnel, Leuchtpunkt bewegt sich wie ein Pendel `y = −R·cos(π·u)`), Stoppuhr-Pill MINUTE 00 → 19 → 38, Boxen 30.000 km/h und 5.000 °C, Pfeile von allen Seiten = „Schwerkraft = 0“, Pointe „größtes Jojo der Welt“, Ende „Wohin springst du?“. 5 neue Bilder, Musik aus `mond-weg`.
+- Fakten: Fallzeit ≈ 38 min mit echter Dichte (Klotz 2015), Mitte nach ≈ 19 min, Höchsttempo ≈ 9–10 km/s (> 30.000 km/h), Kern ca. 5.000–6.000 °C, Antipode von Deutschland = Pazifik bei Neuseeland.
+- Video: `videos/loch-erde/loch-erde.mp4` (52,5 s). Titel: „Was wäre, wenn du durch ein Loch quer durch die Erde springst? 🌍 #shorts“.
+
 ### 2026-12-01 (News-Video: Spritpreisbremse Österreich)
 - Feedback: User schickt eine News-Meldung (Spritpreisbremse abgeschwächt, 12 → 1,5 Cent, Diesel in Klagenfurt über 2 €, 50 Liter ≈ 10 € mehr) und schreibt: „Kannst du mir ein Video dazu machen. Hol dir mehr Infos aus dem Internet, wenn du brauchst.“
 - Neue Regel **News-Videos**: Meldung im Internet prüfen und ergänzen (Quellen in der Quellenzeile mit Datum). Kein Mythos-Hook, sondern Betroffenheit („Seit Dienstag tankst du … teurer“), dann Warum (Mechanismus als Balken im Canvas), konkrete Zahl mit Beispiel (Preisschild zählt hoch), **praktischer Tipp** (was der Zuschauer jetzt tun kann), Metapher als Pointe, am Ende Frage + Antwort-Pills.
