@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-03 (Warum rauchen so viele trotzdem?)
+- Feedback: „Wenn rauchen so tödlich ist warum gibt es dann soviel menschen die trotzdem rauchen? Mach mir ein vidoe“
+- Umsetzung: Neon + anatomisch (wie Energy/Koks). Hook „Rauchen tötet“ + Box 127.000 Tote/Jahr, „Sind die alle dumm?“ → rot durchgestrichen → „Gehirn ausgetrickst“. Zigarette mit Glut im Canvas (ohne Marke), Weg LUNGE → BLUT → HERZ → GEHIRN auf `koks/img/A.png`, Stoppuhr SEKUNDE 00 → 10 → STUNDE 2, Balken „Nikotin halbiert nach 2 h“, Andockstellen 4 → 8 + „MEHR!“, **Stimmungs-Sägezahn** (sinkt = Entzug, Zigarette nur zurück auf NORMAL, nie darüber), Karten „10 SEK vs. 20–30 J.“, 9 von 10 Figuren „VOR 18“, 100 Punkte mit 5 grünen, „DUMM“ durchgestrichen → Gitter „GEFANGEN“, Pointe „Feuerwehrmann, der selbst das Feuer legt“, Ende 2 Buttons (ICH RAUCHE / 💪 GESCHAFFT) + Hilfe-Zeile Rauchfrei-Telefon 0800 8 31 31 31.
+- Hinweis: Das 🚬-Emoji wird im Canvas nicht dargestellt, nur Text verwenden. Musik aus `koks` per Crossfade auf 96 s verlängert (alle Musikstücke sind nur 58 s lang).
+- Fakten: DKFZ ca. 127.000 Tote/Jahr in DE, Nikotin nach ca. 10 s im Gehirn, Halbwertszeit ca. 2 h, mehr Nikotin-Rezeptoren bei Rauchern, CDC: fast 9 von 10 beginnen vor 18, ohne Hilfe ca. 3–5 % Erfolg pro Versuch.
+- Video: `videos/rauchen/rauchen.mp4` (65 s, 6 neue Bilder + 3 aus `koks`). Titel: „Rauchen tötet – warum rauchen trotzdem so viele? 🚬🧠 #shorts“.
+
 ### 2026-12-02 (Was wäre wenn: Loch durch die Erde)
 - Feedback: „Mach mir ein video mit was wäre wenn“ → 4 Vorschläge (A Loch durch die Erde, B Erde hört auf zu drehen, C Sonne geht aus, D 1 Woche nichts essen) → Auswahl „A“.
 - Regel bestätigt: Bei „was wäre wenn“ ohne Thema 4 neue Themen anbieten, die es noch nicht gibt (schon gemacht: IQ 1000, ohne Schlaf, Mond weg, alle springen, Internet weg, Loch durch die Erde).
