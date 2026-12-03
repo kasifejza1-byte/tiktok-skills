@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-03 (Rauchen: ohne Neonbilder)
+- Feedback: „Mach mir das Video ohne diesen Neonbildern.“ (zum Rauchen-Video im Neon-Stil)
+- Geänderte Regel: **Standard ist der Strichmännchen-Stil** (`handy-lib.js`, alles im Canvas gezeichnet, Wort-für-Wort-Untertitel gelb). Neon-/KI-Bilder nur noch, wenn der User es ausdrücklich will (z. B. „so wie das Beispielvideo“, „anatomisch“, „Anime“). Der User hat das jetzt zum zweiten Mal gesagt (siehe 2026-11-28 Holding).
+- Umsetzung: gleiche Stimme/Musik/Zeiten, nur `scenes.js` neu (0 Credits). Bausteine in `videos/rauchen/scenes.js`: `cig` (Zigarette mit Glut), `puff` (Rauch), `smoker`, `brain`, Körper-Umriss mit Lunge/Herz/Gehirn und gestrichelter Nikotin-Spur (`body`), `fire`, Feuerwehrmann mit Helm, Gitter „GEFANGEN“, Stimmungs-Sägezahn.
+- Video: `videos/rauchen/rauchen.mp4` (65 s, Strichmännchen). Neon-Version als Bonus in `videos/rauchen/neon/`.
+
 ### 2026-12-03 (Warum rauchen so viele trotzdem?)
 - Feedback: „Wenn rauchen so tödlich ist warum gibt es dann soviel menschen die trotzdem rauchen? Mach mir ein vidoe“
 - Umsetzung: Neon + anatomisch (wie Energy/Koks). Hook „Rauchen tötet“ + Box 127.000 Tote/Jahr, „Sind die alle dumm?“ → rot durchgestrichen → „Gehirn ausgetrickst“. Zigarette mit Glut im Canvas (ohne Marke), Weg LUNGE → BLUT → HERZ → GEHIRN auf `koks/img/A.png`, Stoppuhr SEKUNDE 00 → 10 → STUNDE 2, Balken „Nikotin halbiert nach 2 h“, Andockstellen 4 → 8 + „MEHR!“, **Stimmungs-Sägezahn** (sinkt = Entzug, Zigarette nur zurück auf NORMAL, nie darüber), Karten „10 SEK vs. 20–30 J.“, 9 von 10 Figuren „VOR 18“, 100 Punkte mit 5 grünen, „DUMM“ durchgestrichen → Gitter „GEFANGEN“, Pointe „Feuerwehrmann, der selbst das Feuer legt“, Ende 2 Buttons (ICH RAUCHE / 💪 GESCHAFFT) + Hilfe-Zeile Rauchfrei-Telefon 0800 8 31 31 31.
@@ -235,7 +241,7 @@ _Neueste Einträge oben._
 
 ### 2026-11-28 (Neon-Stil nach Beispielvideo)
 - Feedback: User schickt ein Beispielvideo (95 s, Querformat, Thema Langsamgeher/Gehirn): „und so solltest es du mir machen“. Antworten: Hochformat 9:16, neues Thema selbst wählen, ca. 18 Bilder okay.
-- Neue Regel **Neon-Stil** (Standard, wenn der User „so wie das Video“ will):
+- Neue Regel **Neon-Stil** (nur wenn der User „so wie das Video“ will; Standard ist Strichmännchen, geändert 2026-12-03, siehe Feedback):
   - **Bilder:** leuchtende Neon-Digital-Illustrationen (dunkles Marineblau/Schwarz, Cyan, Gold, Rot leuchtend, Partikel), KEINE feste Figur nötig. Prompt-Anfang: „Glowing neon digital illustration, vertical 9:16: …, dark navy background, cyan and gold neon glow, particles, cinematic, centered. No text, no letters.“ `gpt-image-2.5-sunburst`, 9:16, ohne Referenz (ca. 190 Credits/Bild).
   - **Schnitt:** alle **1,5–3 s ein neues Bild**, passend zum gerade gesprochenen Wort/Satz; langsamer Zoom rein/raus, kurzer **Glitch-Übergang** (Streifen-Versatz + Blitz) bei jedem Wechsel, leichte **Scanlines, Filmkorn, Vignette**.
   - **Untertitel:** **EIN großes Wort in der Bildmitte** (Schrift **Anton**, Großbuchstaben, 3D-Schatten, dunkle Kontur, Glow). Normale Wörter weiß-silber, Schlüsselwörter farbig (rot = falsch/warm, cyan = kühl/richtig, gelb = wichtig).
