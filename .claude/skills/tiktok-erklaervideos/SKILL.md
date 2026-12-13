@@ -89,6 +89,7 @@ _Neueste Einträge oben._
 - Feedback: „bitte ohne intro weil das hat mir vorhin nicht gefallen also der teaser“
 - Geänderte Regel: **Kein Cold Open / Teaser** mehr vor langen Videos (die Teaser-Regel unten gilt nicht mehr). Das Video startet sofort mit dem Hook-Satz von Kapitel 1.
 - Nächstes Video: „Was passiert, wenn alle Menschen auf einmal verschwinden?“ (`videos/ohne-menschen/`).
+- Umgesetzt: `videos/ohne-menschen/` (9:20, 10 Kapitel, 56 Szenen, Strichmännchen-Stil, Daniel, neue Ambient-Musik). Neu: **Zeitleiste oben in der Kopfzeile** (JETZT → 1 STD → … → ∞), Punkt wandert je Kapitel mit. Bausteine in `world.js` (Stadt/Hochhaus mit Licht/Bewuchs/Rost, Tiere `quad()` = Hund/Wolf/Kuh/Reh/Elch/Wildschwein/Pferd, Atomkraftwerk, Haus-Zerfall, Brücke, Pyramide, Mond, Raumsonde, Gesteinsschichten). Tipp: TTS-Ergebnis liefert teils schon Wort-Zeiten, sonst Scribe (0 Credits).
 
 ### 2026-12-13 (verrückte Ideen)
 - Feedback: „Nein, ich brauche so verrückte Ideen.“ (auf normale Themenvorschläge für 10-min-Videos)
