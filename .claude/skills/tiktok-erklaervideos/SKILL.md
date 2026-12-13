@@ -85,6 +85,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-13 (Thumbnail)
+- Feedback: „mach mir ein thumbnail ganz schnell was sehr verlockend ist anzu klicken“
+- Neue Regel **YouTube-Thumbnail**: im Canvas selbst zeichnen (0 Credits), 1280×720. Max. 2–3 Wörter: großes Angst-/Frage-Wort in Rot mit dicker dunkler Kontur („ABSTURZ?“) + grüne Antwort-Pille („FAST UNMÖGLICH“) = Spannung + Neugier. Figur mit starker Emotion (Schock, Schweiß) groß links, Hauptobjekt groß, Gewitter/Blitze, roter Schein hinter der Figur. Text nie am Rand abschneiden.
+- Vorlage: `videos/flugangst/teaser/thumb.js` + `thumb.html` → `thumbnail.jpg`.
+
 ### 2026-12-13 (Highlights an den Anfang / Cold Open)
 - Feedback: „ich habe bei vielen Videos jetzt gesehen, dass sie die Höhepunkte vom Video gleich am Anfang des Videos machen.“
 - Neue Regel für **lange YouTube-Videos**: Vor Kapitel 1 kommt ein **Teaser/Cold Open (ca. 20–30 s)** mit den 3–5 stärksten Momenten des Videos (schnelle Schnitte, Original-Stimme + Animation aus dem Video, Zahlen groß, dramatischer Musik-Akzent). Jeder Clip endet offen, das Ergebnis wird nicht verraten. Danach kurzer Titel-Knall und dann „von vorne“.
