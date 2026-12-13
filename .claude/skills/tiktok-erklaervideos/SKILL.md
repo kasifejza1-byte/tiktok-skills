@@ -85,6 +85,16 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-13 (YouTube-Langvideo: Flugangst, 10 min, 16:9)
+- Feedback: „Für YouTube, ja, aber mach mir 'n Video für Leute, die Flugangst haben … dass ein Flugzeug abstürzt [fast unmöglich ist]. Warum, wieso … animiere mir sehr gut mit fließenden Videos, Animationen.“ Credits wurden aufgeladen.
+- Neue Regel **YouTube-Langformat**: 16:9 (1920×1080), ca. 10 min, 10 Kapitel à ~150 Wörter. Stimme pro Kapitel einzeln erzeugen (je ~400–650 Credits, gesamt ca. 5.300), Scribe pro Kapitel (0 Credits), Kapitel mit 1,4 s Pause zusammensetzen (`videos/flugangst/words.py`). Kapitel-Banner + Flugzeug-Wischer zwischen Kapiteln, Kopfzeile „KAPITEL x · TITEL“ + Quelle oben links.
+- **Szenen an Stichwörtern statt Zeiten**: `SCENELIST=[['stichwort', szene], …]`, im Code `q('wörter')` → Startzeit des gesprochenen Worts. So kann die Animation vor der Stimme gebaut werden (vorläufiges Timing mit `est.py`) und passt danach automatisch.
+- Flüssig: jede Szene langsamer Zoom (1 → 1,035), 0,45 s Überblendung, alles bewegt sich dauernd (Wolken-Parallaxe, Globus dreht, Zähler, Kamerafahrt am Zeitstrahl).
+- Untertitel im Querformat: ganze Phrase (bis 8 Wörter) unten in dunkler Box, aktuelles Wort gelb.
+- Bei Angst-Themen: beruhigend, ehrlich („fast unmöglich“, nicht „unmöglich“), keine Absturzbilder, echte Fälle nur mit gutem Ausgang (Azoren 2001, Hudson 2009). Musik ruhig/warm (Piano, eigens erzeugt, ca. 450 Credits).
+- Rendern parallel in 4 Teilen (`node render.js part von bis datei`), ca. 6 min für 10 min Video.
+- Video: `videos/flugangst/` (9:56 min). Titel-Vorschlag: „Flugangst? Warum ein Absturz fast unmöglich ist ✈️ (einfach erklärt)“.
+
 ### 2026-12-13 (YouTube-Analyse Kerosin, Wunsch: 10-Minuten-Video)
 - Feedback: User schickt YouTube-Video „Warum fliegen Flugzeuge mit Kerosin und nicht mit Benzin?“ (14 min) zur Analyse, dann: „kannst du mir ein ähnliches video erstellen? gut animiert und interessant“ und danach „ich will ein 10 minuten video“.
 - Hinweis: YouTube blockt Cloud-Abrufe (Google-„Roboter“-Seite), auch mit Freigabe von www.youtube.com. Immer das Transkript vom User einfügen lassen.

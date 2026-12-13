@@ -1,1 +1,5 @@
 videos/*/prev/
+videos/*/parts/
+videos/*/voice.wav
+videos/*/music_long.wav
+__pycache__/
