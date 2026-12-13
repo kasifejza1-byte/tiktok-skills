@@ -85,6 +85,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-13 (Highlights an den Anfang / Cold Open)
+- Feedback: „ich habe bei vielen Videos jetzt gesehen, dass sie die Höhepunkte vom Video gleich am Anfang des Videos machen.“
+- Neue Regel für **lange YouTube-Videos**: Vor Kapitel 1 kommt ein **Teaser/Cold Open (ca. 20–30 s)** mit den 3–5 stärksten Momenten des Videos (schnelle Schnitte, Original-Stimme + Animation aus dem Video, Zahlen groß, dramatischer Musik-Akzent). Jeder Clip endet offen, das Ergebnis wird nicht verraten. Danach kurzer Titel-Knall und dann „von vorne“.
+- Umsetzung möglichst ohne neue Credits: Clips aus dem fertigen Video schneiden (Bild + Ton), nur bei Bedarf einen kurzen Überleitungssatz neu vertonen.
+
 ### 2026-12-13 (YouTube-Langvideo: Flugangst, 10 min, 16:9)
 - Feedback: „Für YouTube, ja, aber mach mir 'n Video für Leute, die Flugangst haben … dass ein Flugzeug abstürzt [fast unmöglich ist]. Warum, wieso … animiere mir sehr gut mit fließenden Videos, Animationen.“ Credits wurden aufgeladen.
 - Neue Regel **YouTube-Langformat**: 16:9 (1920×1080), ca. 10 min, 10 Kapitel à ~150 Wörter. Stimme pro Kapitel einzeln erzeugen (je ~400–650 Credits, gesamt ca. 5.300), Scribe pro Kapitel (0 Credits), Kapitel mit 1,4 s Pause zusammensetzen (`videos/flugangst/words.py`). Kapitel-Banner + Flugzeug-Wischer zwischen Kapiteln, Kopfzeile „KAPITEL x · TITEL“ + Quelle oben links.
