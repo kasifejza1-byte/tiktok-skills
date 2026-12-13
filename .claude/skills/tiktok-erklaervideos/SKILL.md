@@ -85,6 +85,10 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-13 (verrückte Ideen)
+- Feedback: „Nein, ich brauche so verrückte Ideen.“ (auf normale Themenvorschläge für 10-min-Videos)
+- Neue Regel: Bei Ideen für lange YouTube-Videos **verrückte, absurde Was-wäre-wenn- und Extrem-Themen** vorschlagen (z. B. „Was wäre, wenn die Erde aufhört sich zu drehen?“), nicht brave Alltagsthemen. Trotzdem mit echter Wissenschaft erklärt und ehrlich eingeordnet.
+
 ### 2026-12-13 (Zeitstempel / Kapitel)
 - Frage: „wie macht man timelabs auf youtube videos“ (= Zeitstempel/Kapitel)
 - Neue Regel: Zu jedem langen YouTube-Video die **Kapitel-Zeitstempel** für die Beschreibung mitliefern (erste Zeile `0:00`, mind. 3 Kapitel, jedes ≥ 10 s), aus `timing.json` berechnet, Teaser-Länge dazuaddiert, ca. 1 s vor dem ersten Wort.
