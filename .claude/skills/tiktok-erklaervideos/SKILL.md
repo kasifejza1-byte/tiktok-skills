@@ -85,6 +85,10 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-13 (Zeitstempel / Kapitel)
+- Frage: „wie macht man timelabs auf youtube videos“ (= Zeitstempel/Kapitel)
+- Neue Regel: Zu jedem langen YouTube-Video die **Kapitel-Zeitstempel** für die Beschreibung mitliefern (erste Zeile `0:00`, mind. 3 Kapitel, jedes ≥ 10 s), aus `timing.json` berechnet, Teaser-Länge dazuaddiert, ca. 1 s vor dem ersten Wort.
+
 ### 2026-12-13 (Thumbnail)
 - Feedback: „mach mir ein thumbnail ganz schnell was sehr verlockend ist anzu klicken“
 - Neue Regel **YouTube-Thumbnail**: im Canvas selbst zeichnen (0 Credits), 1280×720. Max. 2–3 Wörter: großes Angst-/Frage-Wort in Rot mit dicker dunkler Kontur („ABSTURZ?“) + grüne Antwort-Pille („FAST UNMÖGLICH“) = Spannung + Neugier. Figur mit starker Emotion (Schock, Schweiß) groß links, Hauptobjekt groß, Gewitter/Blitze, roter Schein hinter der Figur. Text nie am Rand abschneiden.
