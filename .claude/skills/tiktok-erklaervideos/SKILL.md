@@ -85,6 +85,10 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-13 (Krimi-Ideen aus Büchern)
+- Feedback: „Hast du noch andere eher kriminelle Ideen? Am liebsten wär mir von einem Buch“
+- Neue Regel: Krimi-/True-Crime-Themen auf Basis bekannter **Bücher** sind gewünscht. Handlung in eigenen Worten nacherzählen (keine Zitate, keine Buchcover/Logos), echte Fakten vom Erfundenen trennen, Quelle „Buch: Titel (Autor, Jahr)“ in der Kopfzeile. Bei echten Fällen keine reißerischen Gewaltdetails, Opfer respektvoll. Bester Bogen: Story + überraschender echter Hintergrund (Twist).
+
 ### 2026-12-13 (kein Teaser mehr)
 - Feedback: „bitte ohne intro weil das hat mir vorhin nicht gefallen also der teaser“
 - Geänderte Regel: **Kein Cold Open / Teaser** mehr vor langen Videos (die Teaser-Regel unten gilt nicht mehr). Das Video startet sofort mit dem Hook-Satz von Kapitel 1.
