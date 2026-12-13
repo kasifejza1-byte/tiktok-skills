@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-13 (YouTube-Analyse Kerosin, Wunsch: 10-Minuten-Video)
+- Feedback: User schickt YouTube-Video „Warum fliegen Flugzeuge mit Kerosin und nicht mit Benzin?“ (14 min) zur Analyse, dann: „kannst du mir ein ähnliches video erstellen? gut animiert und interessant“ und danach „ich will ein 10 minuten video“.
+- Hinweis: YouTube blockt Cloud-Abrufe (Google-„Roboter“-Seite), auch mit Freigabe von www.youtube.com. Immer das Transkript vom User einfügen lassen.
+- Gelernt aus dem Video (für alle Formate): Hook mit Zahl + Widerspruch („Vier Liter. Jede Sekunde. … kein Tropfen Benzin“), alle 30–60 s eine neue offene Frage („Es wird noch seltsamer“, „Warum dann nicht Diesel?“), jedes Kapitel endet mit Teaser, Alltagsvergleiche (Nudeln auf dem Everest, Pfütze, Winterdiesel), echte Fälle als Beweis, am Ende schließt sich der Bogen zum Anfang + Kommentar-Frage.
+- Neue Regel: **Langformat (ca. 10 min) ist erlaubt**, wenn der User es will. Aufbau in Kapiteln wie im Referenzvideo. Credits vorher schätzen (Stimme ca. 0,55 Credits pro Zeichen, 10 min ≈ 9.000 Zeichen ≈ 5.000 Credits) und dem User sagen.
+- Stand: ElevenLabs hatte nur noch 273 Credits, nichts erzeugt.
+
 ### 2026-12-03 (Rauchen: ohne Neonbilder)
 - Feedback: „Mach mir das Video ohne diesen Neonbildern.“ (zum Rauchen-Video im Neon-Stil)
 - Geänderte Regel: **Standard ist der Strichmännchen-Stil** (`handy-lib.js`, alles im Canvas gezeichnet, Wort-für-Wort-Untertitel gelb). Neon-/KI-Bilder nur noch, wenn der User es ausdrücklich will (z. B. „so wie das Beispielvideo“, „anatomisch“, „Anime“). Der User hat das jetzt zum zweiten Mal gesagt (siehe 2026-11-28 Holding).
