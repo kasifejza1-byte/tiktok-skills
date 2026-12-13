@@ -4,3 +4,6 @@ videos/*/voice.wav
 videos/*/music_long.wav
 __pycache__/
 videos/flugangst/flugangst.mp4
+videos/*/*.mp4
+videos/*/teaser/*.mp4
+videos/*/teaser/*.wav

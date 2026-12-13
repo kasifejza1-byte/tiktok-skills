@@ -89,6 +89,7 @@ _Neueste Einträge oben._
 - Feedback: „ich habe bei vielen Videos jetzt gesehen, dass sie die Höhepunkte vom Video gleich am Anfang des Videos machen.“
 - Neue Regel für **lange YouTube-Videos**: Vor Kapitel 1 kommt ein **Teaser/Cold Open (ca. 20–30 s)** mit den 3–5 stärksten Momenten des Videos (schnelle Schnitte, Original-Stimme + Animation aus dem Video, Zahlen groß, dramatischer Musik-Akzent). Jeder Clip endet offen, das Ergebnis wird nicht verraten. Danach kurzer Titel-Knall und dann „von vorne“.
 - Umsetzung möglichst ohne neue Credits: Clips aus dem fertigen Video schneiden (Bild + Ton), nur bei Bedarf einen kurzen Überleitungssatz neu vertonen.
+- User wählte Variante B (mit neu gesprochenem Einstieg, 64 Credits). Umsetzung `videos/flugangst/teaser/`: Hook-Frage (Gewitter, Blitz, rotes „?“) → 3 Clips (Atlantik ohne Antrieb, Flügel biegt sich, „sie gehen aus!“), jeweils vor der Auflösung geschnitten, mit weißem Blitz-Übergang → Titelkarte „FLUGANGST?“ → Originalvideo. Gesamt 10:20. Render: `PAGE=teaser.html WJ=teaser/words.json node render_t.js part …`.
 
 ### 2026-12-13 (YouTube-Langvideo: Flugangst, 10 min, 16:9)
 - Feedback: „Für YouTube, ja, aber mach mir 'n Video für Leute, die Flugangst haben … dass ein Flugzeug abstürzt [fast unmöglich ist]. Warum, wieso … animiere mir sehr gut mit fließenden Videos, Animationen.“ Credits wurden aufgeladen.
