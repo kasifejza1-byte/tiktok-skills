@@ -85,6 +85,14 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-14 (News-Short: Explosion Barič)
+- Feedback: „Erstelle mir ein short mit den meisten neuen Infos. Zeige wie so eine Explosion möglich war. 1 min short“
+- Neue Regel **Aktuelle Unglücks-News**: Ereignis selbst per Websuche finden (hier: Sprengstoff-Fabrik Prva Iskra, Barič bei Belgrad, 12.12.2026), nur belegte Fakten, bei abweichenden Zahlen die vorsichtige nehmen („mindestens 13“), Ursache offen lassen (Unfall oder Sabotage, keine Spekulation über Täter). Opfer respektvoll: Kerze statt rotem Alarm, Zeile „In Gedenken an die Opfer“.
+- „Wie war das möglich?“ = **Mechanismus zeigen**: Was die Fabrik macht (TNT aus alter Munition/Minen wiederverwertet) → wo es begann (Trockengebäude laut Direktor) → **Kettenreaktion** (Druckwelle + Hitze zünden Sprengstoff nebenan, Domino-Bild) → Folgen (Fenster/Türen, 6.000 evakuiert, Zahlen) → Ursache offen → Pointe „Sprengstoff verzeiht keinen einzigen Fehler“ → Frage UNFALL / SABOTAGE.
+- Umsetzung: Strichmännchen-Stil, alles im Canvas (`boom` Feuerball + Druckwellen-Ring + Rauch, `shake`, `flash`, `bld` Gebäude mit Trümmer-Zustand, `tnt`, `shell`, `mine`, Dominosteine, Waage). **Knall-Geräusche selbst mit ffmpeg erzeugt** (braunes Rauschen, Tiefpass 180 Hz, Ausblenden, 0 Credits), Musik aus `koks` per Crossfade verlängert. Kosten nur Stimme (561 Credits).
+- Websuche: Nachrichtenseiten (ABC, CBC usw.) sind in der Cloud gesperrt, die Suchergebnisse reichen aber für die Fakten.
+- Video: `videos/explosion-baric/explosion-baric.mp4` (69 s). Titel: „Sprengstoff-Fabrik explodiert immer wieder – wie war das möglich? 💥 #shorts“.
+
 ### 2026-12-14 (Technik-Erklärvideo: V12-Motor)
 - Feedback: „erstelle mir wie ein v12 motor aufgebaut ist und funkinoert. stelle das so klar wie möglich zum verstehen“ + „langes video ja für youtube“
 - Neue Regel: Bei **Aufbau-/Funktions-Erklärungen** das Ding Schritt für Schritt „zusammenbauen“ (ein Teil → Prinzip → Zusammenspiel → Warum besonders → Wo im Alltag → Zusammenfassung als Checkliste → Frage in die Kommentare). Kein Vorwissen voraussetzen, Vergleiche aus dem Alltag (Dose, Spritze, Fahrrad-Pedal).
