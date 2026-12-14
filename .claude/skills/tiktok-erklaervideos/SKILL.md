@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-14 (Technik-Erklärvideo: V12-Motor)
+- Feedback: „erstelle mir wie ein v12 motor aufgebaut ist und funkinoert. stelle das so klar wie möglich zum verstehen“ + „langes video ja für youtube“
+- Neue Regel: Bei **Aufbau-/Funktions-Erklärungen** das Ding Schritt für Schritt „zusammenbauen“ (ein Teil → Prinzip → Zusammenspiel → Warum besonders → Wo im Alltag → Zusammenfassung als Checkliste → Frage in die Kommentare). Kein Vorwissen voraussetzen, Vergleiche aus dem Alltag (Dose, Spritze, Fahrrad-Pedal).
+- Grafik: **Mechanik selbst im Canvas animieren, mit echter Kinematik** (Kolben/Pleuel/Kurbel berechnet, Ventile + Gasfarben je Takt, Zündfunke), Beschriftungen mit Linien, Blueprint-Raster als Hintergrund. Animation an die Sprache koppeln (`crankPath`: Bewegung startet genau beim gesagten Takt). Keine KI-Bilder nötig → nur Stimme + Musik kosten Credits.
+- Umgesetzt: `videos/v12-motor/` (6:26, 8 Kapitel, 38 Szenen, `engine.js` mit `cylinder`, `vPair`, `inline6`, `crankDial`, `torquePlot`, `popWave`, `camValve`, `bikeCrank`, `blockFront`, Münztest). Kosten ca. 3.270 Credits Stimme + 450 Musik; Wort-Zeiten kamen komplett aus dem TTS-Alignment.
+
 ### 2026-12-13 (Krimi-Ideen aus Büchern)
 - Feedback: „Hast du noch andere eher kriminelle Ideen? Am liebsten wär mir von einem Buch“
 - Neue Regel: Krimi-/True-Crime-Themen auf Basis bekannter **Bücher** sind gewünscht. Handlung in eigenen Worten nacherzählen (keine Zitate, keine Buchcover/Logos), echte Fakten vom Erfundenen trennen, Quelle „Buch: Titel (Autor, Jahr)“ in der Kopfzeile. Bei echten Fällen keine reißerischen Gewaltdetails, Opfer respektvoll. Bester Bogen: Story + überraschender echter Hintergrund (Twist).
