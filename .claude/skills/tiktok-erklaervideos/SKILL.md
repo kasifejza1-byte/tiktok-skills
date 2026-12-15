@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-15 (Werbevideo Skela Gerüstbau)
+- Feedback: „Mach mir ein schönes 3d video als Werbung für 15 sekunden“ (Foto einer Baustelle von Skela Gerüstbau OG, Schalchen).
+- Neue Regel **Werbevideos für Firmen**: 15 s, 9:16, ein KI-Video `kling-3-pro` (15 s, 1080p, 4 Shots im Prompt, Ton aus, „No text, no logos“) + Sprecher Daniel + kräftige Musik (Musik ×0,30, lauter als bei Erklärvideos). Schrift und Logo **nie von der KI**, sondern selbst als Overlay (Anton, gelbe Schlüsselwörter, Abschlusskarte mit Logo, Slogan, Adresse). Nur echte Firmendaten verwenden (z. B. aus dem WKO-Eintrag), nichts erfinden (keine Telefonnummer raten).
+- Kosten vorher schätzen und fragen: Kling 15 s ≈ 5.100 Credits (Schätzung zeigte ca. 10.200).
+- Vorlage: `videos/skela-werbung/` (`overlay.html`, `render.js` legt das Overlay auf `kling.mp4`, `mix.sh`).
+
 ### 2026-11-29 (Skills wiederhergestellt)
 - Feedback: „Wieso Leon? Wir haben doch Daniel?“ und „Mach meine skills wieder !!!!!“
 - Ursache: Jede Sitzung hat ihren Skill auf einem eigenen Branch gespeichert, `main` war veraltet. Diese Sitzung startete mit der alten Version (Leon).

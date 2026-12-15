@@ -1,0 +1,71 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(Anton.ttf)}
+html,body{margin:0;background:transparent}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d');
+const OFF=0.3; // Stimme startet bei 0,3 s
+// [start, ende, text, farbiges Wort]
+const P=[
+ [0.30,1.45,'SIE BRAUCHEN EIN GERÜST?','GERÜST?'],
+ [1.45,2.55,'SCHNELL AUFGEBAUT.','SCHNELL'],
+ [2.55,3.10,'SICHER.','SICHER.'],
+ [3.10,4.45,'PERFEKT AUSGERICHTET.','PERFEKT'],
+ [4.45,5.65,'VOM EINFAMILIENHAUS',''],
+ [5.65,6.80,'BIS ZUM WOHNBLOCK.','WOHNBLOCK.'],
+ [6.80,7.95,'SKELA GERÜSTBAU','SKELA'],
+ [7.95,8.95,'AUS SCHALCHEN','SCHALCHEN'],
+ [8.95,11.0,'WIR BAUEN IHNEN DEN WEG NACH OBEN.','OBEN.'],
+];
+const YEL='#FFC51A',RED='#E3262B';
+const ease=t=>1-Math.pow(1-Math.min(Math.max(t,0),1),3);
+const back=t=>{t=Math.min(Math.max(t,0),1);const s=1.7;return 1+(s+1)*Math.pow(t-1,3)+s*Math.pow(t-1,2);};
+function wrap(words,max,size){x.font=`${size}px Anton`;const lines=[[]];let w=0;
+ for(const wd of words){const ww=x.measureText(wd+' ').width;if(w+ww>max&&lines[lines.length-1].length){lines.push([]);w=0;}lines[lines.length-1].push(wd);w+=ww;}return lines;}
+function caption(t){
+ for(const [a,b,txt,hot] of P){ if(t<a||t>=b) continue;
+  const size=112, words=txt.split(' '), lines=wrap(words,940,size);
+  const k=back((t-a)/0.22), out=b-t<0.12?(b-t)/0.12:1;
+  x.save();x.globalAlpha=out;x.translate(540,1440);x.scale(k,k);
+  x.font=`${size}px Anton`;x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';
+  lines.forEach((ln,i)=>{const y=(i-(lines.length-1)/2)*size*1.08;
+   const full=ln.join(' ');let cx=-x.measureText(full).width/2;
+   for(const wd of ln){const ww=x.measureText(wd).width;const mx=cx+ww/2;
+    x.fillStyle='rgba(0,0,0,.55)';x.fillText(wd,mx+6,y+8);
+    x.lineWidth=14;x.strokeStyle='#111';x.strokeText(wd,mx,y);
+    x.fillStyle=wd===hot?YEL:'#fff';x.fillText(wd,mx,y);
+    cx+=ww+x.measureText(' ').width;}
+  });x.restore();}
+}
+function logo(cx,cy,s,al){ // Logo nachgebaut: rotes S-Badge + SKELA + GERÜSTBAU
+ x.save();x.globalAlpha=al;x.translate(cx,cy);x.scale(s,s);
+ // Badge
+ x.beginPath();x.arc(-330,0,95,0,Math.PI*2);x.fillStyle='#fff';x.fill();
+ x.lineWidth=10;x.strokeStyle=RED;x.stroke();
+ x.font='150px Anton';x.textAlign='center';x.textBaseline='middle';x.fillStyle=RED;x.fillText('S',-330,6);
+ // Schriftzug
+ x.textAlign='left';x.font='190px Anton';x.lineJoin='round';
+ x.lineWidth=18;x.strokeStyle='#fff';x.strokeText('SKELA',-210,-20);
+ x.fillStyle=RED;x.fillText('SKELA',-210,-20);
+ x.font='62px Anton';x.fillStyle='#fff';x.lineWidth=10;x.strokeStyle='#111';
+ x.strokeText('GERÜSTBAU',-200,105);x.fillText('GERÜSTBAU',-200,105);
+ x.restore();
+}
+function endcard(t){
+ const a=12.0; if(t<a-0.6) return;
+ const f=ease((t-(a-0.6))/0.6);
+ // dunkler Verlauf unten für Lesbarkeit
+ const g=x.createLinearGradient(0,900,0,1920);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,`rgba(0,0,0,${0.75*f})`);
+ x.fillStyle=g;x.fillRect(0,900,1080,1020);
+ logo(570,1250,back((t-a+0.6)/0.5)*1.0,f);
+ const f2=ease((t-a-0.3)/0.5);
+ x.save();x.globalAlpha=f2;x.textAlign='center';x.textBaseline='middle';
+ x.fillStyle=YEL;x.beginPath();x.roundRect(170,1450,740,96,48);x.fill();
+ x.font='58px Anton';x.fillStyle='#111';x.fillText('SICHER · SCHNELL · ZUVERLÄSSIG',540,1500);
+ x.font='700 44px sans-serif';x.fillStyle='#fff';
+ x.fillText('Häuslbergerstraße 2 · 5231 Schalchen',540,1620);
+ x.restore();
+}
+window.render=t=>{x.clearRect(0,0,1080,1920);caption(t);endcard(t);};
+window.ready=document.fonts.load('100px Anton');
+</script></body></html>
