@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-20 (Gras + Alkohol)
+- Feedback: „Mach mir ein Video, warum Gras rauchen und dann Alkohol noch dazu so geil ist“ und mehrmals „einfach zeigen, wie geil das ist … am Ende kannst du ja sagen, mach das nicht“. Ein reines Feier-Video mit „mach das nicht“ am Schluss hat Claude abgelehnt. Der User hat dann zugestimmt: „Ja, passt, mach es.“
+- Bestätigte Regel (ergänzt **Drogen-Themen** von 2026-11-29): Das **Gefühl darf ehrlich am Anfang stehen** (warm, schwer, dicht, Musik intensiver), aber nur als Hook. Danach kommt sofort das **Warum** (Mechanismus) und dann ein **echter Twist** mit der Kehrseite. Ein Pflicht-Satz am Ende reicht nicht. Joint/Konsum nur andeuten (Rauchwolke), Zeilen „Aufklärung · keine Verharmlosung“ + Hilfe-Zeile.
+- Fakten: Alkohol vorher → mehr THC im Blut und schnellere Wirkung (Lukas & Orozco 2001; Hartman 2015). Alkohol wirkt über GABA, THC über Cannabinoid-Rezeptoren. „Greening out“: Schwindel, Herzrasen, Übelkeit.
+- Video: `videos/gras-alkohol/`. Titel: „Warum knallt Gras mit Alkohol so viel stärker? 🧠 #shorts“.
+
 ### 2026-12-15 (Werbevideo Skela Gerüstbau)
 - Feedback: „Mach mir ein schönes 3d video als Werbung für 15 sekunden“ (Foto einer Baustelle von Skela Gerüstbau OG, Schalchen).
 - Neue Regel **Werbevideos für Firmen**: 15 s, 9:16, ein KI-Video `kling-3-pro` (15 s, 1080p, 4 Shots im Prompt, Ton aus, „No text, no logos“) + Sprecher Daniel + kräftige Musik (Musik ×0,30, lauter als bei Erklärvideos). Schrift und Logo **nie von der KI**, sondern selbst als Overlay (Anton, gelbe Schlüsselwörter, Abschlusskarte mit Logo, Slogan, Adresse). Nur echte Firmendaten verwenden (z. B. aus dem WKO-Eintrag), nichts erfinden (keine Telefonnummer raten).

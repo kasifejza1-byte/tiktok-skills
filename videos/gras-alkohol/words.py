@@ -1,0 +1,12 @@
+# Wort-Zeiten aus dem TTS-Alignment (ElevenLabs) -> words.json; Stimme mit atempo=1.1
+import json
+SPEED=1.1
+RAW="""Ein 0 .151|paar .209 .325|Bier, .36 .72|dann .836 .998|ein 1.033 1.115|Zug. 1.161 1.602|Plötzlich 1.881 2.368|wird 2.426 2.554|alles 2.601 2.775|warm, 2.844 3.332|schwer 3.483 3.947|und 4.226 4.389|dicht. 4.458 5.05|Die 5.259 5.387|Musik 5.422 5.724|klingt 5.759 5.991|krasser 6.014 6.351|als 6.385 6.513|je 6.583 6.653|zuvor. 6.722 7.314|Warum 7.43 7.721|knallt 7.79 8.162|das 8.185 8.348|so? 8.371 8.789|Erstens: 8.905 9.636|Alkohol 9.915 10.484|öffnet 10.6 10.971|die 10.995 11.076|Tür. 11.134 11.61|Mit 11.889 12.04|Alkohol 12.098 12.539|im 12.597 12.655|Blut 12.713 13.003|landet 13.084 13.375|mehr 13.444 13.595|THC 13.665 14.095|darin, 14.153 14.698|und 14.907 15.035|es 15.093 15.151|wirkt 15.232 15.487|schneller. 15.522 16.01|Zweitens: 16.219 16.95|Beide 17.275 17.635|bremsen 17.693 18.111|dein 18.158 18.32|Gehirn, 18.378 18.773|nur 18.808 19.052|an 19.11 19.214|verschiedenen 19.284 19.864|Stellen. 19.922 20.375|Zusammen 20.398 20.816|fühlt 20.874 21.118|sich 21.141 21.281|alles 21.339 21.525|doppelt 21.571 21.85|an. 21.919 22.21|Aber 22.535 22.732|genau 22.767 23.069|hier 23.138 23.382|ist 23.452 23.614|der 23.649 23.777|Haken. 23.835 24.299|Diesen 24.369 24.624|Verstärker 24.671 25.309|kannst 25.635 25.925|du 25.948 26.006|nicht 26.064 26.227|dosieren. 26.25 26.796|Er 26.865 26.993|kippt 27.051 27.388|ohne 27.504 27.701|Vorwarnung. 27.759 28.386|Dann 28.514 28.711|dreht 28.746 28.978|sich 29.024 29.164|alles, 29.222 29.64|dein 29.756 29.93|Herz 29.988 30.243|rast, 30.325 30.859|dir 30.975 31.114|wird 31.149 31.288|übel. 31.37 31.857|Das 32.101 32.275|nennt 32.333 32.484|man 32.542 32.682|Greening 32.751 33.123|out. 33.192 33.564|Eins 33.715 34.005|plus 34.052 34.272|eins 34.353 34.632|ist 34.678 34.829|hier 34.853 34.992|nicht 35.027 35.189|zwei. 35.213 35.665|Das 35.781 35.944|ist 35.99 36.095|kein 36.13 36.304|Upgrade. 36.35 36.908|Das 37.024 37.186|ist 37.244 37.337|ein 37.384 37.465|Doppelknall. 37.523 38.452"""
+rep={"Eins":"1","eins":"1","zwei.":"2.","plus":"+"}
+out=[]
+for it in RAW.split("|"):
+    w,s,e=it.split();out.append({"w":rep.get(w,w),"s":round(float(s)/SPEED,3),"e":round(float(e)/SPEED,3)})
+for i in range(len(out)-1): out[i]["e"]=max(out[i]["e"],min(out[i+1]["s"],out[i]["e"]+0.35))
+out[-1]["e"]+=0.5
+json.dump(out,open("words.json","w"),ensure_ascii=False)
+for i,w in enumerate(out): print(i,w["w"],w["s"])
