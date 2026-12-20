@@ -151,3 +151,6 @@ function s9(t){bg();stars(t);flash(t,34.15,'#E5484D');x.save();shake(t,[34.15],3
   txt('Hilfe: drugcom.de · Sucht & Drogen Hotline 01806 313031',W/2,1150,26,'#B9C4DD',600);x.restore();
   if(t>35.6){const f=popA(t,35.65);const pul=1+0.05*Math.sin(t*7);x.save();x.globalAlpha=f.a;x.translate(W/2,1320);x.scale(f.sc*pul,f.sc*pul);rr(-220,-62,440,124,62);x.fillStyle=RED;x.fill();txt('+ Folgen',0,4,56,WHITE,900);x.restore();}}
 SCENES=[[0,4.75,s1],[4.75,6.7,s2],[6.7,8.05,s3],[8.05,14.72,s4],[14.72,20.42,s5],[20.42,25.88,s6],[25.88,30.55,s7],[30.55,33.6,s8],[33.6,99,s9]];
+// Neue Zeit (langsamer, mit Pausen) -> alte Animationszeit. Knoten an jedem Wortanfang (tmap.js aus pauses.py).
+function mapT(t){const K=TMAP;if(t<=K[0][0])return t*K[0][1]/(K[0][0]||1);for(let i=1;i<K.length;i++){if(t<K[i][0]){const [a,b]=K[i-1],[c,d]=K[i];return b+(t-a)*(d-b)/(c-a);}}const [a,b]=K[K.length-1];return b+(t-a);}
+const _render=render;window.render=t=>_render(mapT(t));
