@@ -91,6 +91,157 @@ _Neueste Einträge oben._
 - Kosten vorher schätzen und fragen: Kling 15 s ≈ 5.100 Credits (Schätzung zeigte ca. 10.200).
 - Vorlage: `videos/skela-werbung/` (`overlay.html`, `render.js` legt das Overlay auf `kling.mp4`, `mix.sh`).
 
+### 2026-12-14 (News-Short: Explosion Barič)
+- Feedback: „Erstelle mir ein short mit den meisten neuen Infos. Zeige wie so eine Explosion möglich war. 1 min short“
+- Neue Regel **Aktuelle Unglücks-News**: Ereignis selbst per Websuche finden (hier: Sprengstoff-Fabrik Prva Iskra, Barič bei Belgrad, 12.12.2026), nur belegte Fakten, bei abweichenden Zahlen die vorsichtige nehmen („mindestens 13“), Ursache offen lassen (Unfall oder Sabotage, keine Spekulation über Täter). Opfer respektvoll: Kerze statt rotem Alarm, Zeile „In Gedenken an die Opfer“.
+- „Wie war das möglich?“ = **Mechanismus zeigen**: Was die Fabrik macht (TNT aus alter Munition/Minen wiederverwertet) → wo es begann (Trockengebäude laut Direktor) → **Kettenreaktion** (Druckwelle + Hitze zünden Sprengstoff nebenan, Domino-Bild) → Folgen (Fenster/Türen, 6.000 evakuiert, Zahlen) → Ursache offen → Pointe „Sprengstoff verzeiht keinen einzigen Fehler“ → Frage UNFALL / SABOTAGE.
+- Umsetzung: Strichmännchen-Stil, alles im Canvas (`boom` Feuerball + Druckwellen-Ring + Rauch, `shake`, `flash`, `bld` Gebäude mit Trümmer-Zustand, `tnt`, `shell`, `mine`, Dominosteine, Waage). **Knall-Geräusche selbst mit ffmpeg erzeugt** (braunes Rauschen, Tiefpass 180 Hz, Ausblenden, 0 Credits), Musik aus `koks` per Crossfade verlängert. Kosten nur Stimme (561 Credits).
+- Websuche: Nachrichtenseiten (ABC, CBC usw.) sind in der Cloud gesperrt, die Suchergebnisse reichen aber für die Fakten.
+- Video: `videos/explosion-baric/explosion-baric.mp4` (69 s). Titel: „Sprengstoff-Fabrik explodiert immer wieder – wie war das möglich? 💥 #shorts“.
+
+### 2026-12-14 (Technik-Erklärvideo: V12-Motor)
+- Feedback: „erstelle mir wie ein v12 motor aufgebaut ist und funkinoert. stelle das so klar wie möglich zum verstehen“ + „langes video ja für youtube“
+- Neue Regel: Bei **Aufbau-/Funktions-Erklärungen** das Ding Schritt für Schritt „zusammenbauen“ (ein Teil → Prinzip → Zusammenspiel → Warum besonders → Wo im Alltag → Zusammenfassung als Checkliste → Frage in die Kommentare). Kein Vorwissen voraussetzen, Vergleiche aus dem Alltag (Dose, Spritze, Fahrrad-Pedal).
+- Grafik: **Mechanik selbst im Canvas animieren, mit echter Kinematik** (Kolben/Pleuel/Kurbel berechnet, Ventile + Gasfarben je Takt, Zündfunke), Beschriftungen mit Linien, Blueprint-Raster als Hintergrund. Animation an die Sprache koppeln (`crankPath`: Bewegung startet genau beim gesagten Takt). Keine KI-Bilder nötig → nur Stimme + Musik kosten Credits.
+- Umgesetzt: `videos/v12-motor/` (6:26, 8 Kapitel, 38 Szenen, `engine.js` mit `cylinder`, `vPair`, `inline6`, `crankDial`, `torquePlot`, `popWave`, `camValve`, `bikeCrank`, `blockFront`, Münztest). Kosten ca. 3.270 Credits Stimme + 450 Musik; Wort-Zeiten kamen komplett aus dem TTS-Alignment.
+
+### 2026-12-13 (Krimi-Ideen aus Büchern)
+- Feedback: „Hast du noch andere eher kriminelle Ideen? Am liebsten wär mir von einem Buch“
+- Neue Regel: Krimi-/True-Crime-Themen auf Basis bekannter **Bücher** sind gewünscht. Handlung in eigenen Worten nacherzählen (keine Zitate, keine Buchcover/Logos), echte Fakten vom Erfundenen trennen, Quelle „Buch: Titel (Autor, Jahr)“ in der Kopfzeile. Bei echten Fällen keine reißerischen Gewaltdetails, Opfer respektvoll. Bester Bogen: Story + überraschender echter Hintergrund (Twist).
+- Nachtrag: „Nein ich will das du von einem buch aus den Inhalt nimmst und ein video machst.“ → Keine Ideenliste, sondern **selbst ein Buch wählen und direkt das Video machen**. Gewählt: „Der Graf von Monte Christo“ (Dumas, gemeinfrei) + echter Fall Pierre Picaud. Video: `videos/monte-christo/`.
+- Umgesetzt: `videos/monte-christo/` (8:29, 10 Kapitel, 58 Szenen, kein Teaser, Daniel, neue dunkle Kostüm-Drama-Musik). Neu: **Figuren mit Kostüm** über `person(who,…)` in `world.js` (edmond/kapitaen, graf mit Zylinder+Umhang, mercedes, fernand, danglars, caderousse, villefort, faria, soldat, picaud …), Orte (Hafen, Festung, Zelle, Mittelmeer-Karte, Paris, Gericht, Telegraf) und Jahres-Pill oben in der Kopfzeile statt Zeitleiste. Aufbau Buch-Krimi: Hook (Ende anteasern) → Figuren einzeln vorstellen (Name + Motiv als Pills) → Verrat → Gefängnis → Flucht → Rache an jedem Täter einzeln → Zweifel/Moral → **echter Fall dahinter** als Twist → Frage „Verzeihen oder Rache?“ in die Kommentare. Kosten ca. 4.300 Credits Stimme + 450 Musik; Wort-Zeiten: TTS-Alignment wo vorhanden, sonst Scribe (0 Credits).
+
+### 2026-12-13 (kein Teaser mehr)
+- Feedback: „bitte ohne intro weil das hat mir vorhin nicht gefallen also der teaser“
+- Geänderte Regel: **Kein Cold Open / Teaser** mehr vor langen Videos (die Teaser-Regel unten gilt nicht mehr). Das Video startet sofort mit dem Hook-Satz von Kapitel 1.
+- Nächstes Video: „Was passiert, wenn alle Menschen auf einmal verschwinden?“ (`videos/ohne-menschen/`).
+- Umgesetzt: `videos/ohne-menschen/` (9:20, 10 Kapitel, 56 Szenen, Strichmännchen-Stil, Daniel, neue Ambient-Musik). Neu: **Zeitleiste oben in der Kopfzeile** (JETZT → 1 STD → … → ∞), Punkt wandert je Kapitel mit. Bausteine in `world.js` (Stadt/Hochhaus mit Licht/Bewuchs/Rost, Tiere `quad()` = Hund/Wolf/Kuh/Reh/Elch/Wildschwein/Pferd, Atomkraftwerk, Haus-Zerfall, Brücke, Pyramide, Mond, Raumsonde, Gesteinsschichten). Tipp: TTS-Ergebnis liefert teils schon Wort-Zeiten, sonst Scribe (0 Credits).
+
+### 2026-12-13 (verrückte Ideen)
+- Feedback: „Nein, ich brauche so verrückte Ideen.“ (auf normale Themenvorschläge für 10-min-Videos)
+- Neue Regel: Bei Ideen für lange YouTube-Videos **verrückte, absurde Was-wäre-wenn- und Extrem-Themen** vorschlagen (z. B. „Was wäre, wenn die Erde aufhört sich zu drehen?“), nicht brave Alltagsthemen. Trotzdem mit echter Wissenschaft erklärt und ehrlich eingeordnet.
+
+### 2026-12-13 (Zeitstempel / Kapitel)
+- Frage: „wie macht man timelabs auf youtube videos“ (= Zeitstempel/Kapitel)
+- Neue Regel: Zu jedem langen YouTube-Video die **Kapitel-Zeitstempel** für die Beschreibung mitliefern (erste Zeile `0:00`, mind. 3 Kapitel, jedes ≥ 10 s), aus `timing.json` berechnet, Teaser-Länge dazuaddiert, ca. 1 s vor dem ersten Wort.
+
+### 2026-12-13 (Thumbnail)
+- Feedback: „mach mir ein thumbnail ganz schnell was sehr verlockend ist anzu klicken“
+- Neue Regel **YouTube-Thumbnail**: im Canvas selbst zeichnen (0 Credits), 1280×720. Max. 2–3 Wörter: großes Angst-/Frage-Wort in Rot mit dicker dunkler Kontur („ABSTURZ?“) + grüne Antwort-Pille („FAST UNMÖGLICH“) = Spannung + Neugier. Figur mit starker Emotion (Schock, Schweiß) groß links, Hauptobjekt groß, Gewitter/Blitze, roter Schein hinter der Figur. Text nie am Rand abschneiden.
+- Vorlage: `videos/flugangst/teaser/thumb.js` + `thumb.html` → `thumbnail.jpg`.
+
+### 2026-12-13 (Highlights an den Anfang / Cold Open) – ÜBERHOLT, siehe „kein Teaser mehr“
+- Feedback: „ich habe bei vielen Videos jetzt gesehen, dass sie die Höhepunkte vom Video gleich am Anfang des Videos machen.“
+- Neue Regel für **lange YouTube-Videos**: Vor Kapitel 1 kommt ein **Teaser/Cold Open (ca. 20–30 s)** mit den 3–5 stärksten Momenten des Videos (schnelle Schnitte, Original-Stimme + Animation aus dem Video, Zahlen groß, dramatischer Musik-Akzent). Jeder Clip endet offen, das Ergebnis wird nicht verraten. Danach kurzer Titel-Knall und dann „von vorne“.
+- Umsetzung möglichst ohne neue Credits: Clips aus dem fertigen Video schneiden (Bild + Ton), nur bei Bedarf einen kurzen Überleitungssatz neu vertonen.
+- User wählte Variante B (mit neu gesprochenem Einstieg, 64 Credits). Umsetzung `videos/flugangst/teaser/`: Hook-Frage (Gewitter, Blitz, rotes „?“) → 3 Clips (Atlantik ohne Antrieb, Flügel biegt sich, „sie gehen aus!“), jeweils vor der Auflösung geschnitten, mit weißem Blitz-Übergang → Titelkarte „FLUGANGST?“ → Originalvideo. Gesamt 10:20. Render: `PAGE=teaser.html WJ=teaser/words.json node render_t.js part …`.
+
+### 2026-12-13 (YouTube-Langvideo: Flugangst, 10 min, 16:9)
+- Feedback: „Für YouTube, ja, aber mach mir 'n Video für Leute, die Flugangst haben … dass ein Flugzeug abstürzt [fast unmöglich ist]. Warum, wieso … animiere mir sehr gut mit fließenden Videos, Animationen.“ Credits wurden aufgeladen.
+- Neue Regel **YouTube-Langformat**: 16:9 (1920×1080), ca. 10 min, 10 Kapitel à ~150 Wörter. Stimme pro Kapitel einzeln erzeugen (je ~400–650 Credits, gesamt ca. 5.300), Scribe pro Kapitel (0 Credits), Kapitel mit 1,4 s Pause zusammensetzen (`videos/flugangst/words.py`). Kapitel-Banner + Flugzeug-Wischer zwischen Kapiteln, Kopfzeile „KAPITEL x · TITEL“ + Quelle oben links.
+- **Szenen an Stichwörtern statt Zeiten**: `SCENELIST=[['stichwort', szene], …]`, im Code `q('wörter')` → Startzeit des gesprochenen Worts. So kann die Animation vor der Stimme gebaut werden (vorläufiges Timing mit `est.py`) und passt danach automatisch.
+- Flüssig: jede Szene langsamer Zoom (1 → 1,035), 0,45 s Überblendung, alles bewegt sich dauernd (Wolken-Parallaxe, Globus dreht, Zähler, Kamerafahrt am Zeitstrahl).
+- Untertitel im Querformat: ganze Phrase (bis 8 Wörter) unten in dunkler Box, aktuelles Wort gelb.
+- Bei Angst-Themen: beruhigend, ehrlich („fast unmöglich“, nicht „unmöglich“), keine Absturzbilder, echte Fälle nur mit gutem Ausgang (Azoren 2001, Hudson 2009). Musik ruhig/warm (Piano, eigens erzeugt, ca. 450 Credits).
+- Rendern parallel in 4 Teilen (`node render.js part von bis datei`), ca. 6 min für 10 min Video.
+- Video: `videos/flugangst/` (9:56 min). Titel-Vorschlag: „Flugangst? Warum ein Absturz fast unmöglich ist ✈️ (einfach erklärt)“.
+
+### 2026-12-13 (YouTube-Analyse Kerosin, Wunsch: 10-Minuten-Video)
+- Feedback: User schickt YouTube-Video „Warum fliegen Flugzeuge mit Kerosin und nicht mit Benzin?“ (14 min) zur Analyse, dann: „kannst du mir ein ähnliches video erstellen? gut animiert und interessant“ und danach „ich will ein 10 minuten video“.
+- Hinweis: YouTube blockt Cloud-Abrufe (Google-„Roboter“-Seite), auch mit Freigabe von www.youtube.com. Immer das Transkript vom User einfügen lassen.
+- Gelernt aus dem Video (für alle Formate): Hook mit Zahl + Widerspruch („Vier Liter. Jede Sekunde. … kein Tropfen Benzin“), alle 30–60 s eine neue offene Frage („Es wird noch seltsamer“, „Warum dann nicht Diesel?“), jedes Kapitel endet mit Teaser, Alltagsvergleiche (Nudeln auf dem Everest, Pfütze, Winterdiesel), echte Fälle als Beweis, am Ende schließt sich der Bogen zum Anfang + Kommentar-Frage.
+- Neue Regel: **Langformat (ca. 10 min) ist erlaubt**, wenn der User es will. Aufbau in Kapiteln wie im Referenzvideo. Credits vorher schätzen (Stimme ca. 0,55 Credits pro Zeichen, 10 min ≈ 9.000 Zeichen ≈ 5.000 Credits) und dem User sagen.
+- Stand: ElevenLabs hatte nur noch 273 Credits, nichts erzeugt.
+
+### 2026-12-03 (Rauchen: ohne Neonbilder)
+- Feedback: „Mach mir das Video ohne diesen Neonbildern.“ (zum Rauchen-Video im Neon-Stil)
+- Geänderte Regel: **Standard ist der Strichmännchen-Stil** (`handy-lib.js`, alles im Canvas gezeichnet, Wort-für-Wort-Untertitel gelb). Neon-/KI-Bilder nur noch, wenn der User es ausdrücklich will (z. B. „so wie das Beispielvideo“, „anatomisch“, „Anime“). Der User hat das jetzt zum zweiten Mal gesagt (siehe 2026-11-28 Holding).
+- Umsetzung: gleiche Stimme/Musik/Zeiten, nur `scenes.js` neu (0 Credits). Bausteine in `videos/rauchen/scenes.js`: `cig` (Zigarette mit Glut), `puff` (Rauch), `smoker`, `brain`, Körper-Umriss mit Lunge/Herz/Gehirn und gestrichelter Nikotin-Spur (`body`), `fire`, Feuerwehrmann mit Helm, Gitter „GEFANGEN“, Stimmungs-Sägezahn.
+- Video: `videos/rauchen/rauchen.mp4` (65 s, Strichmännchen). Neon-Version als Bonus in `videos/rauchen/neon/`.
+
+### 2026-12-03 (Warum rauchen so viele trotzdem?)
+- Feedback: „Wenn rauchen so tödlich ist warum gibt es dann soviel menschen die trotzdem rauchen? Mach mir ein vidoe“
+- Umsetzung: Neon + anatomisch (wie Energy/Koks). Hook „Rauchen tötet“ + Box 127.000 Tote/Jahr, „Sind die alle dumm?“ → rot durchgestrichen → „Gehirn ausgetrickst“. Zigarette mit Glut im Canvas (ohne Marke), Weg LUNGE → BLUT → HERZ → GEHIRN auf `koks/img/A.png`, Stoppuhr SEKUNDE 00 → 10 → STUNDE 2, Balken „Nikotin halbiert nach 2 h“, Andockstellen 4 → 8 + „MEHR!“, **Stimmungs-Sägezahn** (sinkt = Entzug, Zigarette nur zurück auf NORMAL, nie darüber), Karten „10 SEK vs. 20–30 J.“, 9 von 10 Figuren „VOR 18“, 100 Punkte mit 5 grünen, „DUMM“ durchgestrichen → Gitter „GEFANGEN“, Pointe „Feuerwehrmann, der selbst das Feuer legt“, Ende 2 Buttons (ICH RAUCHE / 💪 GESCHAFFT) + Hilfe-Zeile Rauchfrei-Telefon 0800 8 31 31 31.
+- Hinweis: Das 🚬-Emoji wird im Canvas nicht dargestellt, nur Text verwenden. Musik aus `koks` per Crossfade auf 96 s verlängert (alle Musikstücke sind nur 58 s lang).
+- Fakten: DKFZ ca. 127.000 Tote/Jahr in DE, Nikotin nach ca. 10 s im Gehirn, Halbwertszeit ca. 2 h, mehr Nikotin-Rezeptoren bei Rauchern, CDC: fast 9 von 10 beginnen vor 18, ohne Hilfe ca. 3–5 % Erfolg pro Versuch.
+- Video: `videos/rauchen/rauchen.mp4` (65 s, 6 neue Bilder + 3 aus `koks`). Titel: „Rauchen tötet – warum rauchen trotzdem so viele? 🚬🧠 #shorts“.
+
+### 2026-12-02 (Was wäre wenn: Loch durch die Erde)
+- Feedback: „Mach mir ein video mit was wäre wenn“ → 4 Vorschläge (A Loch durch die Erde, B Erde hört auf zu drehen, C Sonne geht aus, D 1 Woche nichts essen) → Auswahl „A“.
+- Regel bestätigt: Bei „was wäre wenn“ ohne Thema 4 neue Themen anbieten, die es noch nicht gibt (schon gemacht: IQ 1000, ohne Schlaf, Mond weg, alle springen, Internet weg, Loch durch die Erde).
+- Umsetzung: Neon, ehrlich zuerst („Das geht nicht“ → „MÖGLICH?“ rot durchgestrichen, Kola-Bohrung 12 km / 180 °C / < 0,1 % des Weges), dann „Gedankenexperiment“. **Erd-Querschnitt im Canvas** (Kruste/Mantel/Kern, Tunnel, Leuchtpunkt bewegt sich wie ein Pendel `y = −R·cos(π·u)`), Stoppuhr-Pill MINUTE 00 → 19 → 38, Boxen 30.000 km/h und 5.000 °C, Pfeile von allen Seiten = „Schwerkraft = 0“, Pointe „größtes Jojo der Welt“, Ende „Wohin springst du?“. 5 neue Bilder, Musik aus `mond-weg`.
+- Fakten: Fallzeit ≈ 38 min mit echter Dichte (Klotz 2015), Mitte nach ≈ 19 min, Höchsttempo ≈ 9–10 km/s (> 30.000 km/h), Kern ca. 5.000–6.000 °C, Antipode von Deutschland = Pazifik bei Neuseeland.
+- Video: `videos/loch-erde/loch-erde.mp4` (52,5 s). Titel: „Was wäre, wenn du durch ein Loch quer durch die Erde springst? 🌍 #shorts“.
+
+### 2026-12-01 (News-Video: Spritpreisbremse Österreich)
+- Feedback: User schickt eine News-Meldung (Spritpreisbremse abgeschwächt, 12 → 1,5 Cent, Diesel in Klagenfurt über 2 €, 50 Liter ≈ 10 € mehr) und schreibt: „Kannst du mir ein Video dazu machen. Hol dir mehr Infos aus dem Internet, wenn du brauchst.“
+- Neue Regel **News-Videos**: Meldung im Internet prüfen und ergänzen (Quellen in der Quellenzeile mit Datum). Kein Mythos-Hook, sondern Betroffenheit („Seit Dienstag tankst du … teurer“), dann Warum (Mechanismus als Balken im Canvas), konkrete Zahl mit Beispiel (Preisschild zählt hoch), **praktischer Tipp** (was der Zuschauer jetzt tun kann), Metapher als Pointe, am Ende Frage + Antwort-Pills.
+- Fakten (Stand 1.12.2026): Okt./Nov. Entlastung ca. 12,2 Cent (MöSt −6,7 Cent + Margenkürzung 3,5 Cent, inkl. USt). Ab Dezember nur noch MöSt −1,5 Cent, Margenbegrenzung weg. Klagenfurt: Diesel 1,904 → 2,099 € an einem Tag (≈ +19,5 Cent, × 50 L ≈ 10 €). Österreich: Erhöhung nur 1× täglich um 12 Uhr, Senken jederzeit → Tipp „vormittags, kurz vor 12 tanken“.
+- Video: `videos/spritpreis/spritpreis.mp4` (44,5 s, 5 neue Neon-Bilder, Musik aus `internet-weg`). Titel: „Tanken in Österreich plötzlich 10 € teurer – warum? ⛽ #shorts“.
+
+### 2026-12-01 (Tier-Experiment: Mäuse-Paradies „Universe 25“)
+- Feedback: „Kannst du mir ein experiment von Tier Wissenschaftler video machen?“ → 4 Vorschläge (A Universe 25, B Rat Park, C Harlow-Affen, D Schimpanse Ayumu) → Auswahl „A“.
+- Neue Regel **Tier-Experiment-Videos**: Hook mit Jahr + Schock („1968 … Paradies. Am Ende starben alle aus.“), Mythos „Wer alles hat, ist glücklich?“ rot durchgestrichen, dann Aufbau (Checkliste ✓ Futter/Wasser/Nester), Forscher nur als Silhouette, **Kurve im Canvas** (Zähler zählt hoch, Platz-Linie gestrichelt, Farbe Cyan → Orange → Rot bei „kippt“), Verhalten in Einzelbildern, Box „2.200 → 0“, Grund als Tags (FUTTER ✓ / AUFGABE ✗), ehrlich „Mäuse ≠ Menschen“, Ende mit Frage + JA/NEIN-Buttons.
+- Hinweis: Bilder kamen wieder als 16:9. Lösung ohne neue Credits: scharfes Bild breit in der Mitte (y≈900), unscharfe Kopie als Hintergrund (`drawImg` in `videos/maeuse-paradies/scenes.js`).
+- Fakten: Calhoun, NIMH, Start 1968 mit 4 Pärchen, Verdopplung ca. alle 55 Tage, Höchststand ca. 2.200 (Tag ~560), Platz für 3.840, „die Schönen“ (beautiful ones), Kolonie starb aus. Kurve als „vereinfacht“ markiert. Musik aus `ohne-schlaf` wiederverwendet.
+- Video: `videos/maeuse-paradies/maeuse-paradies.mp4` (58 s). Titel: „Mäuse bekamen das perfekte Paradies – und starben aus 🐭 #shorts“.
+
+### 2026-11-30 (Was wäre wenn: Internet 1 Woche weg)
+- Feedback: „So schlag mei ein Thema vor für das nächste video“ → 4 Vorschläge (A Nasse Haare/Erkältung, B Handy in Reis, C Internet 1 Woche weg, D Dilemma Paketbote) → Auswahl „C“.
+- Regel bestätigt: Bei „schlag ein Thema vor“ 3–4 Varianten (A–D) aus verschiedenen Formaten anbieten (Mythos, Was-wäre-wenn, Dilemma), mit Empfehlung. Was-wäre-wenn ist beim User gerade beliebt.
+- Umsetzung: Neon, ehrliche Einordnung zuerst („ganz ausfallen kann es kaum, unzählige Wege“ → im Canvas gezeichnetes Netz um die Erde, eine Leitung wird rot, Pulse nehmen Umweg), echtes Beispiel als Beweis (fehlerhaftes Update Juli 2024, ca. 8,5 Mio. Windows-Geräte, Flüge/OPs), dann 7 Kalender-Kacheln „TAG 1–7“ und Stoppuhr-Pill (JETZT → STUNDE 1 → TAG 1 → TAG 3 → TAG 7), warmer Twist (Nachbarn reden wieder), Pointe „Nervensystem der Welt“, am Ende 4 Antwort-Pills (Karte/Navi/Chats/TikTok) + „Schreib's in die Kommentare“. 10 neue Bilder, Erde aus `alle-springen`, Musik aus `ohne-schlaf` wiederverwendet.
+- Video: `videos/internet-weg/internet-weg.mp4` (51,6 s). Titel: „Was wäre, wenn das Internet 1 Woche weltweit ausfällt? 🌐 #shorts“.
+
+### 2026-11-29 (Dilemma-Video: Trauzeuge weiß von der Affäre)
+- Feedback: User gibt wieder eine Dilemma-Geschichte vor (Trauzeuge erfährt beim JGA von einer einmaligen Affäre des Bräutigams, Hochzeit in 2 Wochen) mit Frage an die Community; dazu „mach wieder ein Video“.
+- Umsetzung nach der Dilemma-Regel (siehe Kommode): du-Perspektive, Zitate des Bräutigams als **weiße Sprechblasen**, Folgen-Karten pro Option („SAGEN? Hochzeit platzt + Freundschaft weg“, „SCHWEIGEN? Du lächelst – und weißt es“), dazu ein **dritter Weg** („⏳ Frist: Er sagt es ihr selbst … oder du tust es“). Ende: **drei** pulsierende Buttons (🗣️ SAGEN / 🤐 SCHWEIGEN / ⏳ FRIST). Drei Optionen bringen mehr Kommentare als zwei. Piano-Musik aus `kommode` wiederverwendet. Zeile „Fiktive Geschichte · alle Figuren erfunden“.
+- Video: `videos/trauzeuge/trauzeuge.mp4` (48,7 s). Titel: „Dein bester Freund hat seine Verlobte betrogen – sagst du es ihr? 💍 #shorts“.
+
+### 2026-11-29 (Was wäre wenn: alle Menschen springen gleichzeitig)
+- Feedback: „Mach mir C von vorher“ (alle Menschen springen gleichzeitig).
+- Umsetzung: Neon, Mythos-Bruch „ERDBEBEN?“ rot durchgestrichen, Boxen „2 × Berlin“, „500 Mio. t“, „12 Billionen ×“, Erde mit winzigem Punkt „Alle Menschen“ (Erde-Bild aus `mond-weg` wiederverwendet), großer Countdown 3-2-1 mit Blitz und Bild-Ruck beim „Sprung!“, Atom-Zeichnung mit Maßstab „Erde bewegt sich < 1/1000 Atom“, Tags „✗ Kein Erdbeben / ✗ Kein Tsunami“, Pointe „Jeder Schritt bewegt die Erde“. Musik aus `geburtstag` wiederverwendet.
+- Rechnung (in der Quellenzeile): 8,2 Mrd. × ca. 62 kg ≈ 5·10¹¹ kg; Erde 6·10²⁴ kg (≈ 12 Billionen ×); Sprung 0,5 m → Erde ≈ 4·10⁻¹⁴ m (Atom ≈ 10⁻¹⁰ m); 4 Menschen/m² → ≈ 2.000 km² ≈ 2× Berlin.
+- Video: `videos/alle-springen/alle-springen.mp4` (44,5 s). Titel: „Was wäre, wenn alle 8 Milliarden Menschen gleichzeitig springen? 🌍 #shorts“.
+
+### 2026-11-29 (Was wäre wenn: Mond verschwindet)
+- Feedback: „Hast noch so ein Video was wäre wenn“ → Auswahl „A“ (Mond verschwindet).
+- Umsetzung: Neon-Weltraum, Zeit-Pill (JETZT → SEKUNDE 1 → NACHT 1 → TAG 1 → WOCHEN → MIO. JAHRE). Im Canvas gezeichnet: Mond zerfällt in Staub über der Erde (Erde = 1 KI-Bild 1:1, rund ausgeschnitten), Nacht-Bild per Helligkeitsfilter dunkel/hell („MIT MOND“ / „OHNE MOND“, Box „100 × heller“), Flutberg schrumpft auf 33 % mit Balken, Sonne zieht noch, Erdachse 23,4° stabil wie ein Kreisel, dann kippt sie wild (Gradzahl live). Musik aus `iq-1000` wiederverwendet.
+- Fakten: Sonnen-Gezeitenkraft ≈ 46 % der Mondkraft → Gezeiten etwa ein Drittel. Vollmond ≈ 100× heller als Sternenlicht. Korallen-Massenlaichen nach Mondzyklus. Achsen-Stabilisierung durch den Mond (Laskar 1993), als „könnte“ formuliert.
+- Video: `videos/mond-weg/mond-weg.mp4` (46,5 s). Titel: „Was wäre, wenn der Mond verschwindet? 🌙 #shorts“.
+
+### 2026-11-29 (Was wäre wenn: 1 Woche ohne Schlaf)
+- Feedback: „Kannst du mir einen Clip erstellen mit Was wäre wenn?“ → Auswahl aus 4 Themen: „B“ (1 Woche nicht schlafen).
+- Umsetzung: anatomischer Neon-Stil mit Stoppuhr-Pill (STUNDE 17 → 24 → TAG 2/3/4 → TAG 11), Promille-Boxen (17 h ≈ 0,5 ‰, 24 h ≈ 1,0 ‰; Dawson & Reid 1997), Gehirn dunkelt per Filter ab, orange Müll-Partikel häufen sich (Glymph-System, Xie 2013), **Sekundenschlaf = Bild wird mehrmals kurz schwarz**, Halluzination = Farbversatz/Flackern, echter Fall Randy Gardner 1964 (264 h, danach 14 h Schlaf) nur als Silhouette ohne Gesicht, Pointe „Schlaf ist die Müllabfuhr fürs Gehirn“, Frage „Wie lange warst du schon mal wach?“. Musik aus dem Koks-Video wiederverwendet.
+- Regel: Bei echten Personen kein Gesicht/keine Ähnlichkeit erzeugen, nur Silhouette. Bei gefährlichen Selbstversuchen „Bitte nicht nachmachen“ in die Quellenzeile.
+- Video: `videos/ohne-schlaf/ohne-schlaf.mp4` (55,5 s). Titel: „Was wäre, wenn du 1 Woche nicht schläfst? 😵 #shorts“.
+
+### 2026-11-29 (Dilemma-Video: Geld in der Kommode)
+- Feedback: User gibt eine Geschichte vor (Kommode für 40 € gekauft, dahinter 3.500 € und ein Ehering der verstorbenen Oma der Verkäuferin, Käufer pleite) und schreibt: „Erstelle mir dazu ein Video. Die Nutzer sollen dann kommentieren, was die machen würden.“
+- Neue Regel **Dilemma-/Kommentar-Videos**: Story mit „Stell dir vor: Du …“ (du-Perspektive), Spannung durch Fund und Zählerbox (0 → 3.500 €), persönlicher Druck (pleite), der falsche Gedanke („Gehört mir“) wird rot durchgestrichen, kurze ehrliche Rechtslage (Karten ✓ Kommode gekauft / ✗ Umschlag gehört den Erben, Box „§ 246 StGB Unterschlagung“), emotionaler Haken (Ring, 50 Jahre getragen), „Niemand weiß es. Nur du.“ und am Ende **zwei pulsierende Antwort-Buttons** („💰 BEHALTEN“ / „💍 ZURÜCKGEBEN“) + „Schreib's in die Kommentare 👇“. Kleine Zeile „Fiktive Geschichte · keine Rechtsberatung“.
+- Rechtliches immer prüfen und richtigstellen: Wer Möbel kauft, kauft nicht automatisch den versteckten Inhalt mit, der gehört den Erben.
+- Musik: warmes, leicht spannendes Piano (neu erzeugt).
+- Video: `videos/kommode/kommode.mp4` (48,5 s, 9 Neon-Bilder). Titel: „3.500 € in der gekauften Kommode gefunden – behalten oder zurückgeben? 🤔 #shorts“.
+
+### 2026-11-29 (Energy-Drinks, anatomisch)
+- Feedback: „Mach C. Animiere es anatomisch!“ (Auswahl aus Alkohol / Nikotin / Energy-Drinks / Schlafmangel)
+- Hinweis: Ein MDMA-Video wurde vorher von einem Sicherheitsfilter gestoppt und nicht fortgesetzt, auch nicht mit anderen Bildern. Bei Drogen-Themen lieber legale Alltags-Stoffe (Koffein, Zucker, Alkohol, Nikotin) im gleichen Format anbieten.
+- Umsetzung: Mythos-Hook („Energy-Drinks geben dir Energie.“ → Wort ENERGIE wird rot durchgestrichen), Stoppuhr-Pill (MINUTE 00 → STUNDE 5), Dose + 18 Zuckerwürfel im Canvas gezeichnet (keine Marke), Weg MUND → MAGEN → DARM → LEBER → HERZ → GEHIRN auf dem Anatomie-Körper (`koks/img/A.png` wiederverwendet), Blutzucker-Kurve steigt/fällt, Adenosin-Synapse (grau = Müdigkeit, Koffein blockiert), Balken „Koffein nach 5 h = 50 %“, Akku mit abgezogenem „100 %“-Klebeband als Pointe. Musik aus dem Koks-Video wiederverwendet.
+- Fakten: große Dose (500 ml) ca. 160 mg Koffein und ca. 55 g Zucker ≈ 18 Würfel (WHO-Empfehlung freier Zucker max. ca. 50 g/Tag). Koffein-Halbwertszeit ca. 5 h (EFSA). „Zucker-Crash“ vorsichtig formuliert („viele fühlen sich schlapp“).
+- Video: `videos/energy/energy.mp4` (56,5 s). Titel: „Energy-Drinks geben dir Energie? ❌ #shorts“.
+
+### 2026-11-29 (Koks v2: anatomischer + Musik durchgehend)
+- Feedback: „Kannst du das ein bisschen anatomischer machen, dass man auch die Wege sieht, wo das reingeht und wo das hingeht und wie das die Wirkung ist und wie man sich fühlt? … Und man soll im Hintergrund andauernd eine Musik hören, die soll aber nicht stören.“
+- Neue Regel **Weg durch den Körper**: Bei Körper-/Stoff-Themen den Weg zeigen. Ein durchsichtiger Anatomie-Körper (Vorderansicht, KI-Bild) bekommt im Canvas eine leuchtende Spur mit Stationen-Pills (z. B. NASE → VENE → HERZ → LUNGE → HERZ PUMPT → HALSSCHLAGADER → GEHIRN), synchron zum Sprechtext. Danach Nahaufnahmen: Eintrittsort (Nasenschleimhaut mit Teilchen ins Blut), Wirkort (Gehirn-Längsschnitt mit pulsierendem Belohnungszentrum), Gefühl (realistisches Gesicht mit leuchtendem Gehirn), Nebenwirkung (anatomisches Herz). Prompt-Anfang: „Anatomical medical illustration, vertical 9:16, glowing holographic style: …“. Overlays in Bild-Koordinaten (720×1280 × 1,5), Bausteine `shot`, `glowDot`, `tag`, `ptAlong` in `videos/koks/scenes.js`.
+- Geänderte Regel **Musik**: Sie läuft **durchgehend** und bleibt hörbar, wird also beim Sprechen nicht fast stumm gedreht. Ein Musik-Prompt mit „constant, steady, no drops, no silence“ und der Mix aus `videos/koks/mix.sh` (Musik loudnorm −20, ×0,30, sanftes Ducking ratio 2) ergeben Musik ca. 15 dB unter der Stimme.
+- Video v2: `videos/koks/koks.mp4` (57 s). Die alte Version liegt unter `v1/`.
+
+### 2026-11-29 (Drogen-Aufklärung: Koks)
+- Feedback: „Erstelle mir ein Video über Koks. Warum es so süchtig macht und wie gut man sich fühlt … am Anfang sofort dieses Gefühl zeigen, wie geil es ist“. Nach Hinweis von Claude Auswahl: „B“ (Zeitstrahl „Was passiert in der ersten Stunde nach Koks?“).
+- Neue Regel **Drogen-Themen**: nur als Aufklärung, nie als Werbung. Der Rausch darf kurz gezeigt werden (goldener Schimmer), aber nur als Falle, auf die sofort die Rechnung folgt (Herz, Absturz, Sucht). Kein Pulver, keine Konsumszenen, keine Anleitung. Kleine Zeilen „Aufklärung · keine Verharmlosung“ und am Ende eine Hilfe-Zeile (drugcom.de · Sucht & Drogen Hotline 01806 313031). Grund: Verherrlichung löscht TikTok, und der Account wäre in Gefahr.
+- Fakten: Durch die Nase wirkt Koks nach wenigen Minuten (deshalb „erste Stunde“ statt „60 Sekunden“). Dopamin-Wiederaufnahme wird blockiert. Herzinfarkt-Risiko in der 1. Stunde ca. 24× (Mittleman 1999). Weniger D2-Rezeptoren bei Dauerkonsum (Volkow).
+- Format **Zeitstrahl**: Stoppuhr-Pill oben („MINUTE 03 → 10 → 40“, zählt hoch, Farbe Cyan → Gold → Rot), Synapse im Canvas gezeichnet (Kugeln fallen/werden zurückgepumpt → rotes X → „STAU“), Andockstellen verschwinden („8/8 → 4/8“), Bild wird grau (`ctx.filter grayscale`).
+- Video v1: `videos/koks/v1/` (48 s). Titel: „Was passiert in deinem Gehirn in der ersten Stunde nach Koks? 🧠 #shorts“.
+
 ### 2026-11-29 (Skills wiederhergestellt)
 - Feedback: „Wieso Leon? Wir haben doch Daniel?“ und „Mach meine skills wieder !!!!!“
 - Ursache: Jede Sitzung hat ihren Skill auf einem eigenen Branch gespeichert, `main` war veraltet. Diese Sitzung startete mit der alten Version (Leon).
@@ -158,7 +309,7 @@ _Neueste Einträge oben._
 
 ### 2026-11-28 (Neon-Stil nach Beispielvideo)
 - Feedback: User schickt ein Beispielvideo (95 s, Querformat, Thema Langsamgeher/Gehirn): „und so solltest es du mir machen“. Antworten: Hochformat 9:16, neues Thema selbst wählen, ca. 18 Bilder okay.
-- Neue Regel **Neon-Stil** (Standard, wenn der User „so wie das Video“ will):
+- Neue Regel **Neon-Stil** (nur wenn der User „so wie das Video“ will; Standard ist Strichmännchen, geändert 2026-12-03, siehe Feedback):
   - **Bilder:** leuchtende Neon-Digital-Illustrationen (dunkles Marineblau/Schwarz, Cyan, Gold, Rot leuchtend, Partikel), KEINE feste Figur nötig. Prompt-Anfang: „Glowing neon digital illustration, vertical 9:16: …, dark navy background, cyan and gold neon glow, particles, cinematic, centered. No text, no letters.“ `gpt-image-2.5-sunburst`, 9:16, ohne Referenz (ca. 190 Credits/Bild).
   - **Schnitt:** alle **1,5–3 s ein neues Bild**, passend zum gerade gesprochenen Wort/Satz; langsamer Zoom rein/raus, kurzer **Glitch-Übergang** (Streifen-Versatz + Blitz) bei jedem Wechsel, leichte **Scanlines, Filmkorn, Vignette**.
   - **Untertitel:** **EIN großes Wort in der Bildmitte** (Schrift **Anton**, Großbuchstaben, 3D-Schatten, dunkle Kontur, Glow). Normale Wörter weiß-silber, Schlüsselwörter farbig (rot = falsch/warm, cyan = kühl/richtig, gelb = wichtig).
