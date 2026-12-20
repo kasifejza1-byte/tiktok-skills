@@ -89,9 +89,11 @@ _Neueste Einträge oben._
 - Feedback: „Mach mir ein Video, warum Gras rauchen und dann Alkohol noch dazu so geil ist“ und mehrmals „einfach zeigen, wie geil das ist … am Ende kannst du ja sagen, mach das nicht“. Ein reines Feier-Video mit „mach das nicht“ am Schluss hat Claude abgelehnt. Der User hat dann zugestimmt: „Ja, passt, mach es.“
 - Bestätigte Regel (ergänzt **Drogen-Themen** von 2026-11-29): Das **Gefühl darf ehrlich am Anfang stehen** (warm, schwer, dicht, Musik intensiver), aber nur als Hook. Danach kommt sofort das **Warum** (Mechanismus) und dann ein **echter Twist** mit der Kehrseite. Ein Pflicht-Satz am Ende reicht nicht. Joint/Konsum nur andeuten (Rauchwolke), Zeilen „Aufklärung · keine Verharmlosung“ + Hilfe-Zeile.
 - Fakten: Alkohol vorher → mehr THC im Blut und schnellere Wirkung (Lukas & Orozco 2001; Hartman 2015). Alkohol wirkt über GABA, THC über Cannabinoid-Rezeptoren. „Greening out“: Schwindel, Herzrasen, Übelkeit.
-- Video: `videos/gras-alkohol/`. Titel: „Warum knallt Gras mit Alkohol so viel stärker? 🧠 #shorts“.
+- Video: `videos/gras-alkohol/`. Titel: „Warum wirkt Gras mit Alkohol so viel stärker? 🧠 #shorts“.
 - Feedback danach: „Mach mir eine interessante Hintergrundmusik. Rede ein bisschen langsamer, weil du redest irgendwie alles so in einer Wurst durch … zwischen den Absätzen ein bisschen Pause. Ganz kurze Pause.“
 - Geänderte Regel **Sprechtempo und Pausen**: Stimme **nicht mehr beschleunigen** (Faktor 1,0 statt 1,1). Nach jedem Satz eine **kurze Pause (ca. 0,25 s extra)**, zwischen Abschnitten (Hook → Warum → Grund 1 → Grund 2 → Haken → Pointe) **ca. 0,5 s extra**. Umsetzung ohne neue Credits: Stimme an den Satzlücken schneiden und Stille einfügen (`videos/gras-alkohol/pauses.py`), Animation läuft über eine Zeit-Umrechnung (`TMAP`) mit.
+- Feedback danach: „Sag nicht mehr, warum knallt es so, tu das weg, formulier es anders. Und THC, du musst schon THC sagen … Und welche Stimme ist das? Ich will die Daniel-Stimme.“
+- Regel: Umgangssprachliche Drogen-Wörter wie „knallt“ in Fragen vermeiden, neutral formulieren („Aber was passiert da eigentlich?“). Abkürzungen deutsch buchstabiert ins TTS schreiben, damit sie klar kommen: THC = „Te Ha Zeh“ (nicht „Te Ha Ce“). Stimme war schon Daniel – Podcast Host. Ohne Beschleunigung klingt sie etwas anders, das dem User beim Ändern des Tempos kurz sagen.
 - Neue Regel **Musik**: Jedes Video bekommt eine **eigene, passende, interessante Musik** (nicht einfach alte wiederverwenden), außer der User will Credits sparen.
 
 ### 2026-12-15 (Werbevideo Skela Gerüstbau)

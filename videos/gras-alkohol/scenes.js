@@ -72,7 +72,7 @@ function s2(t){bg();tint('#F2913D',0.13);tint('#C9B6E8',0.06);head(1);ground();
   pp('KRASSER',W/2,430,t,5.47,YEL,56);}
 // 3) Warum?
 function s3(t){bg();ground();head(1);const st=stick(W/2,GROUND,1.2,{mood:'think',handR:[W/2+40,GROUND-370]});
-  bigT('WARUM KNALLT',400,t,6.76,WHITE,96);bigT('DAS SO?',520,t,7.44,YEL,110);
+  bigT('WAS PASSIERT DA',400,t,6.76,WHITE,92);bigT('EIGENTLICH?',520,t,7.5,YEL,110);
   for(let i=0;i<3;i++){const a=popA(t,7.6+i*0.12);if(a.a>0){x.save();x.globalAlpha=a.a;txt('?',W/2+160+i*60,GROUND-500-i*50,70+i*14,YEL,900);x.restore();}}}
 // 4) Erstens: Alkohol öffnet die Tür → mehr THC im Blut, schneller
 function s4(t){bg();head(1,'GRUND 1');pp('1  ERSTENS',W/2,300,t,8.1,YEL,44);
@@ -154,3 +154,5 @@ SCENES=[[0,4.75,s1],[4.75,6.7,s2],[6.7,8.05,s3],[8.05,14.72,s4],[14.72,20.42,s5]
 // Neue Zeit (langsamer, mit Pausen) -> alte Animationszeit. Knoten an jedem Wortanfang (tmap.js aus pauses.py).
 function mapT(t){const K=TMAP;if(t<=K[0][0])return t*K[0][1]/(K[0][0]||1);for(let i=1;i<K.length;i++){if(t<K[i][0]){const [a,b]=K[i-1],[c,d]=K[i];return b+(t-a)*(d-b)/(c-a);}}const [a,b]=K[K.length-1];return b+(t-a);}
 const _render=render;window.render=t=>_render(mapT(t));
+// words.json ist in Endzeit -> für die Untertitel in Animationszeit umrechnen
+const _setWords=window.setWords;window.setWords=w=>_setWords(w.map(o=>({w:o.w,s:mapT(o.s),e:mapT(o.e)})));
