@@ -85,6 +85,15 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-30 (3D-Video: So wird ein Auto gebaut)
+- Feedback: „Machen wir ein 3D-Video, wie man zum Beispiel ein Auto baut. Also zeige es, animiere es, wie man ein Auto baut.“
+- Neue Regel **3D-Aufbau-Videos**: Sagt der User „3D“ und „zeig, wie man X baut“, dann **echtes 3D selbst bauen (Three.js)**, kein KI-Video und keine Strichmännchen. Vorteil: Teile passen exakt, alles läuft synchron zur Stimme, nur Stimme/Musik/Geräusche kosten Credits (hier ca. 875).
+- Aufbau: Explosionsansicht ab Bild 1 (alle Teile schweben, Zähler) → Teile fliegen zusammen → „Wie geht das?“ → Schritte in echter Reihenfolge mit **Schritt-Leiste oben** (BLECH → ROBOTER → LACK → HOCHZEIT → MONTAGE) → Überraschungs-Begriff als Höhepunkt (die „Hochzeit“ heißt wirklich so) → schnelle Montage, ein Teil pro gesprochenem Wort → Start → Frage an die Zuschauer (Auto wechselt die Farbe).
+- Technik: `videos/auto-bau/`. `car.js` = Automodell (eine Karosseriefläche, Panels per Shader ausgeschnitten, alle Teile einzeln beweglich, für andere Auto-Videos wiederverwendbar: `makeCar(farbe)`), `scenes.js` = Fabrik, Presse, Roboter mit echter Gelenk-Berechnung, Lackier-Bogen, Hebebühne, Fließband. `mix.py` legt Geräusche genau auf die Animation. `render.js full` rendert 12 Teile, 4 gleichzeitig.
+- Hochformat-Tipp: Auto schräg von vorne zeigen und Kamera weit genug weg, sonst sind Front und Heck abgeschnitten.
+- Fakten (geprüft per Websuche): ca. 10.000 Teile (zählt man jede Schraube, bis 30.000), Schweißpunkte je nach Quelle 3.000–7.000 → „rund 5.000“, Produktionszeit ca. 15–30 Std. → „etwa ein Tag“, Taktzeit 42–75 s → „fast jede Minute“, Serienlack 80–160 µm (dickes Haar ≈ 100 µm).
+- Video: `videos/auto-bau/auto-bau.mp4` (62,6 s). Titel: „So wird ein Auto gebaut – in nur einem Tag 🚗 #shorts“.
+
 ### 2026-12-20 (Gras + Alkohol)
 - Feedback: „Mach mir ein Video, warum Gras rauchen und dann Alkohol noch dazu so geil ist“ und mehrmals „einfach zeigen, wie geil das ist … am Ende kannst du ja sagen, mach das nicht“. Ein reines Feier-Video mit „mach das nicht“ am Schluss hat Claude abgelehnt. Der User hat dann zugestimmt: „Ja, passt, mach es.“
 - Bestätigte Regel (ergänzt **Drogen-Themen** von 2026-11-29): Das **Gefühl darf ehrlich am Anfang stehen** (warm, schwer, dicht, Musik intensiver), aber nur als Hook. Danach kommt sofort das **Warum** (Mechanismus) und dann ein **echter Twist** mit der Kehrseite. Ein Pflicht-Satz am Ende reicht nicht. Joint/Konsum nur andeuten (Rauchwolke), Zeilen „Aufklärung · keine Verharmlosung“ + Hilfe-Zeile.
