@@ -93,6 +93,8 @@ _Neueste Einträge oben._
 - Hochformat-Tipp: Auto schräg von vorne zeigen und Kamera weit genug weg, sonst sind Front und Heck abgeschnitten.
 - Fakten (geprüft per Websuche): ca. 10.000 Teile (zählt man jede Schraube, bis 30.000), Schweißpunkte je nach Quelle 3.000–7.000 → „rund 5.000“, Produktionszeit ca. 15–30 Std. → „etwa ein Tag“, Taktzeit 42–75 s → „fast jede Minute“, Serienlack 80–160 µm (dickes Haar ≈ 100 µm).
 - Video: `videos/auto-bau/auto-bau.mp4` (62,6 s). Titel: „So wird ein Auto gebaut – in nur einem Tag 🚗 #shorts“.
+- Feedback danach: „Für tiktok brauch ich es“
+- Neue Regel: Zu jedem Video **immer auch den TikTok-Text** mitliefern (kurze Beschreibung mit Frage + ca. 5 Hashtags), nicht nur den YouTube-Titel mit #shorts. Dazu an den Schalter „KI-generiert“ erinnern (Stimme ist KI).
 
 ### 2026-12-20 (Gras + Alkohol)
 - Feedback: „Mach mir ein Video, warum Gras rauchen und dann Alkohol noch dazu so geil ist“ und mehrmals „einfach zeigen, wie geil das ist … am Ende kannst du ja sagen, mach das nicht“. Ein reines Feier-Video mit „mach das nicht“ am Schluss hat Claude abgelehnt. Der User hat dann zugestimmt: „Ja, passt, mach es.“
