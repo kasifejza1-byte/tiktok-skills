@@ -184,7 +184,7 @@ function scene(t){
    C.uni.uCol.value.copy(c(i-1)).lerp(c(i),eio(f));}
   look([5.4,2.7,lerp(11.6,10.8,k(t,57.65,4))],[0,.85,0],32);
   fx.push(()=>{big('WELCHE FARBE',W/2,430,150,k(t,58.0,.3),WHITE);big('NIMMST DU?',W/2,590,150,k(t,58.4,.3),YEL);cols.forEach((q,j)=>{const X=162+j*108,a=j===i%8;const p=bo(k(t,58.5+j*.05,.25));x.fillStyle='#'+q.toString(16).padStart(6,'0');x.beginPath();x.arc(X,1330,(a?46:34)*p,0,7);x.fill();x.lineWidth=a?8:4;x.strokeStyle=a?'#fff':'rgba(255,255,255,.55)';x.stroke();});
-   if(t>60.3){pill('💬 Schreib’s in die Kommentare',W/2,1545,k(t,60.35,.3),{size:42});pill('+ Folgen',W/2,1650,k(t,60.65,.3),{size:40,col:'#fff'});}});
+   if(t>60.8){pill('💬 Schreib’s in die Kommentare',W/2,1545,k(t,60.82,.3),{size:42});pill('+ Folgen',W/2,1650,k(t,61.1,.3),{size:40,col:'#fff'});}});
  }}
 const CUTS=[7.7,14.15,20.7,27.35,43.05,49.3,52.95,57.65];
 const bl=document.createElement('canvas');bl.width=135;bl.height=240;const bx=bl.getContext('2d');
