@@ -92,6 +92,7 @@ _Neueste Einträge oben._
 - Technik: `videos/flugzeug-bau/`. `plane.js` = Flugzeug (`makePlane()`, Flügel biegbar, Rumpf aufschneidbar, Lack-Wisch), Frachter (`makeBeluga()`); `scenes.js` = Halle, Himmel, Wolken, Landebahn, Weltkugel mit Flugrouten (`land.js`). Für andere Flugzeug-/Reise-Videos wiederverwendbar. `sheet.sh` macht schnelle Kontaktbögen.
 - Geräusche immer gegen die Stimme messen (Effekte mindestens ca. 6 dB leiser), sonst übertönen sie wichtige Wörter.
 - Fakten (Airbus / Fachpresse): A320 ≈ 340.000 Teile, ca. 1 Jahr vom ersten Teil bis zur Auslieferung (Endmontage ca. 1 Monat); A350-Bruchlasttest: 1,5-fache Last, Flügelspitzen über 5 m nach oben; Beluga fliegt Flügel und Rumpfteile zwischen den Werken.
+- Feedback danach: „Oke super hast du noch so ideen“ → Stil und Aufbau **bestätigt**, 3D-Bau-Videos weiter als Reihe von Einzelvideos (ohne Nummern) anbieten.
 - Video: `videos/flugzeug-bau/flugzeug-bau.mp4` (64,6 s, ca. 880 Credits). Titel: „So wird ein Flugzeug gebaut – aus 340.000 Teilen ✈️ #shorts“.
 
 ### 2026-12-31 (3D-Auto-Video kam gut an)
