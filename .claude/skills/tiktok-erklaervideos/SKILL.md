@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-31 (langes 3D-Video: Rakete, 3–5 Minuten)
+- Feedback: „Mach mal ein video wie eine Rakete gebaut wird. Aber kannst du es ca 3 -5 Minuten machen ?“
+- Neue Regel: 3D-„So wird … gebaut“-Videos dürfen auf Wunsch **3–5 Minuten** lang sein (weiter Hochformat, Daniel, Tempo 1,0). Aufbau: 8 Kapitel mit Schritt-Leiste (6 Punkte), ein roter Faden als Bild (hier: Rakete = fliegende Getränkedose), alle 20–30 s eine neue offene Frage, am Ende Kreis schließen + Frage an die Zuschauer. Zwei Musikstücke (Bau → Start) mit Überblendung.
+- Noch offen: ob dem User das lange Format gefällt.
+- Technik: `videos/rakete-bau/` – `rocket.js` (Modell), `_head.js` + `_tail.js` = `scenes.js` (Szenen als Liste `SC` mit Startzeit; `VO` schiebt das 3D-Bild unter den Titel), `words.py` (8 Kapitel → `voice.mp3`), `mix.py` (alle Geräusche selbst berechnet, 0 Credits). Rendern in 48 Teilen, CRF 22, damit die Datei unter 100 MB bleibt. Kosten: ca. 2.600 Credits.
+- Fakten (Vorbild Falcon 9, ohne Logo): 70 m, 549 t, ≈ 90 % Treibstoff, Wand ≈ 5 mm bei 3,7 m, Pumpe 36.000/min, > 2 t Treibstoff/s, Orbit nach ≈ 9 min mit ≈ 28.000 km/h, eine Stufe flog über 35-mal (Stand August 2026).
+
 ### 2026-12-31 (3D-Video: So wird ein Flugzeug gebaut)
 - Feedback: Aus den vier Ideen (Tunnel, Wolkenkratzer, Flugzeug, Handy) hat der User gewählt: „Ok c“ (Flugzeug).
 - Aufbau: Explosionsansicht mit 900 schwebenden Kleinteilen + Zähler (340.000) → alles fliegt zusammen und **hebt ab** → RUMPF → TRANSPORT (Beluga „schluckt“ Flügel) → FLÜGEL (Abstand zählt in mm herunter, „SITZT!“) → TEST (Flügel biegt sich, Bus als Größenvergleich, „HÄLT!“) → MONTAGE (ein Teil pro Wort) → Start → 12 Monate leuchten auf → Weltkugel mit Frage „Wohin zuerst?“.
