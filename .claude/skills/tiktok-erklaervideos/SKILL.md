@@ -85,6 +85,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-31 (YouTube Short: Tresor)
+- Feedback: „Hast du noch idee für Youtube short“, Auswahl aus 6 Ideen: „Tresor ja passst ca wieder 1 minute“
+- Neue Regel: YouTube Shorts im 3D-Stil dauern **ca. 1 Minute**. Das lange Format (3–5 min, Rakete) nur, wenn der User es ausdrücklich will.
+- Neue Regel: Neben „So wird … gebaut“ ist auch **„Was steckt drin?“** (Blick ins Innere eines Alltagsgeräts) ein passendes 3D-Thema.
+
 ### 2026-12-31 (langes 3D-Video: Rakete, 3–5 Minuten)
 - Feedback: „Mach mal ein video wie eine Rakete gebaut wird. Aber kannst du es ca 3 -5 Minuten machen ?“
 - Neue Regel: 3D-„So wird … gebaut“-Videos dürfen auf Wunsch **3–5 Minuten** lang sein (weiter Hochformat, Daniel, Tempo 1,0). Aufbau: 8 Kapitel mit Schritt-Leiste (6 Punkte), ein roter Faden als Bild (hier: Rakete = fliegende Getränkedose), alle 20–30 s eine neue offene Frage, am Ende Kreis schließen + Frage an die Zuschauer. Zwei Musikstücke (Bau → Start) mit Überblendung.
