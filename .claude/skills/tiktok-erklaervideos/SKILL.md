@@ -85,6 +85,10 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-31 (3D-Auto-Video kam gut an)
+- Feedback: „Ja, erstell mir noch so ein Video oder sag mir mal, welche Ideen hast du? Weil das Video war gut, hat ein paar Aufrufe generiert.“
+- Bestätigte Regel: **3D-Aufbau-Videos** („So wird X gebaut“, siehe `videos/auto-bau/`) funktionieren und dürfen öfter kommen. Bei der Frage nach neuen Ideen dieses Format zuerst vorschlagen.
+
 ### 2026-12-30 (3D-Video: So wird ein Auto gebaut)
 - Feedback: „Machen wir ein 3D-Video, wie man zum Beispiel ein Auto baut. Also zeige es, animiere es, wie man ein Auto baut.“
 - Neue Regel **3D-Aufbau-Videos**: Sagt der User „3D“ und „zeig, wie man X baut“, dann **echtes 3D selbst bauen (Three.js)**, kein KI-Video und keine Strichmännchen. Vorteil: Teile passen exakt, alles läuft synchron zur Stimme, nur Stimme/Musik/Geräusche kosten Credits (hier ca. 875).
