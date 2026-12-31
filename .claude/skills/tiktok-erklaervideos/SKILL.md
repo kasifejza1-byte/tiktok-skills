@@ -89,6 +89,9 @@ _Neueste Einträge oben._
 - Feedback: „Hast du noch idee für Youtube short“, Auswahl aus 6 Ideen: „Tresor ja passst ca wieder 1 minute“
 - Neue Regel: YouTube Shorts im 3D-Stil dauern **ca. 1 Minute**. Das lange Format (3–5 min, Rakete) nur, wenn der User es ausdrücklich will.
 - Neue Regel: Neben „So wird … gebaut“ ist auch **„Was steckt drin?“** (Blick ins Innere eines Alltagsgeräts) ein passendes 3D-Thema.
+- Video: `videos/tresor/` (68,6 s). `lock.js` = Tresor, Zahlenschloss mit 3 Scheiben, Glasplatte. **Neu: Szenen-Startzeiten hängen an den gesprochenen Wörtern** (`at('Klack!')` in `scenes.js` und `mix.py`), nichts mehr von Hand eintragen. Für neue Videos übernehmen.
+- Fakten: je Zahl eine Scheibe mit Kerbe, Riegel fällt in die Lücke; 100³ = 1 Mio. Möglichkeiten × 10 s ≈ 116 Tage; Glasplatte (Relocker) nur „in manchen Tresoren“. Keine Anleitung zum Knacken zeigen.
+- Wort-Zeiten fehlen manchmal im Status der Sprach-Erzeugung → dann `creative_transcribe_audio` (0 Credits).
 
 ### 2026-12-31 (langes 3D-Video: Rakete, 3–5 Minuten)
 - Feedback: „Mach mal ein video wie eine Rakete gebaut wird. Aber kannst du es ca 3 -5 Minuten machen ?“
