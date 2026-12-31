@@ -85,6 +85,15 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2026-12-31 (3D-Video: So wird ein Flugzeug gebaut)
+- Feedback: Aus den vier Ideen (Tunnel, Wolkenkratzer, Flugzeug, Handy) hat der User gewählt: „Ok c“ (Flugzeug).
+- Aufbau: Explosionsansicht mit 900 schwebenden Kleinteilen + Zähler (340.000) → alles fliegt zusammen und **hebt ab** → RUMPF → TRANSPORT (Beluga „schluckt“ Flügel) → FLÜGEL (Abstand zählt in mm herunter, „SITZT!“) → TEST (Flügel biegt sich, Bus als Größenvergleich, „HÄLT!“) → MONTAGE (ein Teil pro Wort) → Start → 12 Monate leuchten auf → Weltkugel mit Frage „Wohin zuerst?“.
+- Regel: Zu jeder großen Zahl einen **Größenvergleich im gleichen Maßstab** zeigen (5 m neben einem Doppeldeckerbus).
+- Technik: `videos/flugzeug-bau/`. `plane.js` = Flugzeug (`makePlane()`, Flügel biegbar, Rumpf aufschneidbar, Lack-Wisch), Frachter (`makeBeluga()`); `scenes.js` = Halle, Himmel, Wolken, Landebahn, Weltkugel mit Flugrouten (`land.js`). Für andere Flugzeug-/Reise-Videos wiederverwendbar. `sheet.sh` macht schnelle Kontaktbögen.
+- Geräusche immer gegen die Stimme messen (Effekte mindestens ca. 6 dB leiser), sonst übertönen sie wichtige Wörter.
+- Fakten (Airbus / Fachpresse): A320 ≈ 340.000 Teile, ca. 1 Jahr vom ersten Teil bis zur Auslieferung (Endmontage ca. 1 Monat); A350-Bruchlasttest: 1,5-fache Last, Flügelspitzen über 5 m nach oben; Beluga fliegt Flügel und Rumpfteile zwischen den Werken.
+- Video: `videos/flugzeug-bau/flugzeug-bau.mp4` (64,6 s, ca. 880 Credits). Titel: „So wird ein Flugzeug gebaut – aus 340.000 Teilen ✈️ #shorts“.
+
 ### 2026-12-31 (3D-Auto-Video kam gut an)
 - Feedback: „Ja, erstell mir noch so ein Video oder sag mir mal, welche Ideen hast du? Weil das Video war gut, hat ein paar Aufrufe generiert.“
 - Bestätigte Regel: **3D-Aufbau-Videos** („So wird X gebaut“, siehe `videos/auto-bau/`) funktionieren und dürfen öfter kommen. Bei der Frage nach neuen Ideen dieses Format zuerst vorschlagen.
