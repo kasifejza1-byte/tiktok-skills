@@ -88,6 +88,9 @@ _Neueste Einträge oben._
 ### 2027-01-01 (YouTube Short: Flugzeugtür)
 - Feedback: „Was hast du noch für ideen“, Auswahl aus 8 Ideen (A–H): „H“ (Kann man die Flugzeugtür im Flug aufmachen?)
 - Neue Regel: Ideen als kurze Liste mit Buchstaben + Top 3 anbieten, der User antwortet nur mit dem Buchstaben. Danach direkt produzieren, ohne weitere Rückfrage.
+- Video: `videos/flugzeugtuer/` (66,4 s, 3D, Daniel ohne Beschleunigung, ca. 1.885 Credits). Aufbau: Frage → „gar nichts“ → Luftdruck (Luftballon, 10 Tonnen = 2 Elefanten) → Gegenfrage → Trick (Tür größer als ihr Loch, Badewannen-Stöpsel, Querschnitt) → Ausnahme mit echtem Fall (Südkorea 2023) → „die Luft selbst“ → Kommentar-Frage.
+- Wiederverwendbar aus `cabin.js`: Kabine, Tür, bewegliche Figur (`makeMan().pose`), Elefant, Badewanne mit Ente, Querschnitt, 3D-Pfeile. `big()` passt zu breite Titel jetzt selbst an.
+- Bei Sicherheitsthemen: vorsichtig formulieren („viele Türen“), keine Anleitung, echte Fälle ohne Firmennamen und ohne Logo.
 - Offene Ideen: Aufzug, Airbag, Geldautomat, Achterbahn, Tunnel unter dem Meer, Wolkenkratzer, Loch durch die Erde.
 
 ### 2026-12-31 (YouTube Short: Tresor)
