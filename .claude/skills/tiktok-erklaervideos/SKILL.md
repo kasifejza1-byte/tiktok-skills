@@ -88,6 +88,9 @@ _Neueste Einträge oben._
 ### 2027-01-01 (YouTube Short: beide Triebwerke aus)
 - Feedback: „Hast du noch Ideen solche“, Auswahl aus 12 Ideen (A–L): „B“ (Was passiert, wenn im Flugzeug beide Triebwerke ausfallen?)
 - Regel: „solche“ Ideen = Angst-/Nervenkitzel-Fragen und „Was steckt da drin?“ in 3D, ca. 1 Minute. Nach dem Buchstaben direkt produzieren.
+- Video: `videos/segelflug/` (70 s, 3D, Daniel ohne Beschleunigung, ca. 1.960 Credits). Aufbau: Schreck („beide aus“) → leise → „wie ein Stein?“ → „Nein, Segelflieger“ → Flügel tragen, Schwerkraft schiebt → Fahrrad bergab → 1 km runter = über 10 km weit → Notpropeller → echter Fall 2001 (Atlantik, 306 überlebten) → „ruhiger?“.
+- Wiederverwendbar aus `extra.js`: Segelflieger, Fahrrad mit Fahrer, Hang, Notpropeller, Flügel-Querschnitt mit Luftströmung, Globus mit Flugroute, Meer mit Insel; in `scenes.js`: jubelnde Menschen, Tankanzeige, Kraftpfeile.
+- Angst-Themen enden immer beruhigend und mit einem echten Fall, der gut ausging.
 - Offene Ideen: Aufzugseil, Looping, Blitz ins Flugzeug, Airbag, Geldautomat, Ampel, Koffer am Flughafen, Schiff aus Stahl, Tunnel unter dem Meer, Wolkenkratzer im Sturm, Loch durch die Erde.
 
 ### 2027-01-01 (YouTube Short: Flugzeugtür)
