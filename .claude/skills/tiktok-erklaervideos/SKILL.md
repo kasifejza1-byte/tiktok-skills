@@ -85,9 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-01 (wieder ohne Theo)
+- Feedback: „Ja hast du noch eine idee aber ohne theo und soll den andern Videos ähneln“
+- Geänderte Regel: **Theo ist nicht der Standard.** Neue Videos ohne Theo, im Stil der bisherigen 3D-Videos (Auto, Flugzeug, Rakete, Tresor, Flugzeugtür, Triebwerke): ein großes Objekt von innen und außen zeigen, Teile fliegen auseinander oder setzen sich zusammen, direkter Hook, große Titel, Wort-für-Wort-Untertitel. Theo nur, wenn der User ihn ausdrücklich will.
+
 ### 2027-01-01 (Abheben von anderen KI-Videos: Figur „Theo“)
 - Feedback: „Es machen ja viele leute ki Videos das weißt du“ und „Mach mal ein Videos was meine Videos hervorheben gegenüber die andern“
-- Neue Regel: Die 3D-Videos sollen sich klar von typischen KI-Videos abheben. Mittel: feste Hauptfigur **Theo** (gelber Pulli, blaue Hose, schwarze Haare, freundliches Gesicht mit großen Augen), die das Thema **selbst erlebt oder testet**, ein Running Gag (Tomatensaft), geprüfte Fakten und eigens gebaute Szenen statt KI-Clips.
+- Neue Regel: Die 3D-Videos sollen sich klar von typischen KI-Videos abheben. Mittel (Theo überholt, siehe Eintrag „wieder ohne Theo“): feste Hauptfigur **Theo** (gelber Pulli, blaue Hose, schwarze Haare, freundliches Gesicht mit großen Augen), die das Thema **selbst erlebt oder testet**, ein Running Gag (Tomatensaft), geprüfte Fakten und eigens gebaute Szenen statt KI-Clips.
 - Neue Regel: Am Ende fragen „Was soll Theo als Nächstes testen?“. Gute Kommentar-Wünsche werden zu neuen Videos. Weiterhin keine Nummerierung, jedes Video steht allein.
 - Erstes Theo-Video: `videos/theo-blitz/` (Blitz trifft Flugzeug). Theo ist ein Vorschlag von Claude; ob er bleibt, entscheidet der User.
 - Video: `videos/theo-blitz/` (68 s, 3D, Daniel ohne Beschleunigung, ca. 1.850 Credits). Aufbau: „Das ist Theo“ → Gewitter → Zack → „gegrillt?“ → Nein → Käfig-Test → Strom bleibt außen → Flugzeug → Metallnetz → Tank → 1× im Jahr → Saft verschüttet → „Was soll Theo testen?“.
