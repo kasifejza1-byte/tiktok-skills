@@ -85,6 +85,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-01 (YouTube Short: Flugzeugtür)
+- Feedback: „Was hast du noch für ideen“, Auswahl aus 8 Ideen (A–H): „H“ (Kann man die Flugzeugtür im Flug aufmachen?)
+- Neue Regel: Ideen als kurze Liste mit Buchstaben + Top 3 anbieten, der User antwortet nur mit dem Buchstaben. Danach direkt produzieren, ohne weitere Rückfrage.
+- Offene Ideen: Aufzug, Airbag, Geldautomat, Achterbahn, Tunnel unter dem Meer, Wolkenkratzer, Loch durch die Erde.
+
 ### 2026-12-31 (YouTube Short: Tresor)
 - Feedback: „Hast du noch idee für Youtube short“, Auswahl aus 6 Ideen: „Tresor ja passst ca wieder 1 minute“
 - Neue Regel: YouTube Shorts im 3D-Stil dauern **ca. 1 Minute**. Das lange Format (3–5 min, Rakete) nur, wenn der User es ausdrücklich will.
