@@ -90,6 +90,9 @@ _Neueste Einträge oben._
 - Neue Regel: Die 3D-Videos sollen sich klar von typischen KI-Videos abheben. Mittel: feste Hauptfigur **Theo** (gelber Pulli, blaue Hose, schwarze Haare, freundliches Gesicht mit großen Augen), die das Thema **selbst erlebt oder testet**, ein Running Gag (Tomatensaft), geprüfte Fakten und eigens gebaute Szenen statt KI-Clips.
 - Neue Regel: Am Ende fragen „Was soll Theo als Nächstes testen?“. Gute Kommentar-Wünsche werden zu neuen Videos. Weiterhin keine Nummerierung, jedes Video steht allein.
 - Erstes Theo-Video: `videos/theo-blitz/` (Blitz trifft Flugzeug). Theo ist ein Vorschlag von Claude; ob er bleibt, entscheidet der User.
+- Video: `videos/theo-blitz/` (68 s, 3D, Daniel ohne Beschleunigung, ca. 1.850 Credits). Aufbau: „Das ist Theo“ → Gewitter → Zack → „gegrillt?“ → Nein → Käfig-Test → Strom bleibt außen → Flugzeug → Metallnetz → Tank → 1× im Jahr → Saft verschüttet → „Was soll Theo testen?“.
+- Theo steckt in `theo.js` (`makeTheo().userData.pose({smile,mouth,brow,look,blink,hair,hL,hR,…})`), dazu Saftglas, Käfig, Spule, Hebel, Hüllen-Schichten; in `scenes.js`: `bolt` (Blitz), `rain`, `storm`, `kabine` (Sitzreihe), `labor`.
+- Theo nie mit dunkel gefärbter Haut als „verbrannt“ zeigen, nur Rußflecken, Rauch und abstehende Haare. Bei gefährlichen Tests immer „Nicht nachmachen!“ einblenden.
 
 ### 2027-01-01 (YouTube Short: beide Triebwerke aus)
 - Feedback: „Hast du noch Ideen solche“, Auswahl aus 12 Ideen (A–L): „B“ (Was passiert, wenn im Flugzeug beide Triebwerke ausfallen?)
