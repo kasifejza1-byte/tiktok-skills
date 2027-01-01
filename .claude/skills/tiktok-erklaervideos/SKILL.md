@@ -89,6 +89,8 @@ _Neueste Einträge oben._
 - Feedback: „Ja hast du noch eine idee aber ohne theo und soll den andern Videos ähneln“
 - Geänderte Regel: **Theo ist nicht der Standard.** Neue Videos ohne Theo, im Stil der bisherigen 3D-Videos (Auto, Flugzeug, Rakete, Tresor, Flugzeugtür, Triebwerke): ein großes Objekt von innen und außen zeigen, Teile fliegen auseinander oder setzen sich zusammen, direkter Hook, große Titel, Wort-für-Wort-Untertitel. Theo nur, wenn der User ihn ausdrücklich will.
 - Auswahl zuerst „E“ (Tunnel unter dem Meer), dann geändert: „Nein sorry mach mir wie funktioniert ein der Turbo vom auto“ → Video `videos/turbo/`. Noch offen: Meerestunnel, Aufzugseil, Wolkenkratzer, Geldautomat, Schiff aus Stahl, Looping, Airbag, Ampel, Koffer am Flughafen, Loch durch die Erde.
+- Video: `videos/turbo/` (69 s, 3D, Daniel ohne Beschleunigung, ca. 1.870 Credits). Aufbau: Gas geben → „Das ist der Turbo“ → woher die Kraft? Abgas → mehr Luft = mehr Kraft → aufgeschnitten: zwei Räder, eine Welle → 150.000 Umdrehungen gegen 6.000 → Problem heiße Luft → Kühler → Wumms → Turboloch → „mit oder ohne?“.
+- Wiederverwendbar aus `turbo.js`: Turbolader zum Aufschneiden (`cut`), Zylinder im Schnitt, Kühler, rollende Straße; in `scenes.js`: farbige Teilchen-Ströme (`strom`, `gemisch`). Autos aus `auto-bau/car.js`.
 
 ### 2027-01-01 (Abheben von anderen KI-Videos: Figur „Theo“)
 - Feedback: „Es machen ja viele leute ki Videos das weißt du“ und „Mach mal ein Videos was meine Videos hervorheben gegenüber die andern“
