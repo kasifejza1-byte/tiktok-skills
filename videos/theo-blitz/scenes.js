@@ -140,7 +140,7 @@ SC=[
  F(()=>{T(t,c.macht,99,'THEO MACHT DEN TEST',430,190,YEL);if((Math.floor(t*10)%5)<2)bolt([p2(V(-1.55,2.62,-1.4)),p2(V(-.7,3.0,-1.4))],Math.floor(t*10),.7,.5,{br:1});});}],
 // 10 Käfig
 [c.setzt-.05,(t,u)=>{kaefig(t,true,{smile:.9,brow:.4,look:[-.6*k(t,c.kaef,.3),.3]});dy=70;zo=1.25;look([lerp(1.6,.6,eio(k(t,c.setzt,2.4))),1.9,lerp(7.6,6.6,eio(k(t,c.setzt,2.4)))],[-.45,1.32,0],32);
- F(()=>{T(t,c.setzt,c.kaef-.05,'ER SETZT SICH IN …',430,170);T(t,c.kaef-.05,99,'EINEN METALLKÄFIG',430,180,YEL);label('Käfig aus Metall',V(1.17,1.4,0),-110,300,k(t,c.kaef+.2,.3),WHITE);pill('Nicht nachmachen!',W/2,1420,k(t,c.kaef+.6,.25),{size:46,col:'#ff5a46',fg:'#fff'});});}],
+ F(()=>{T(t,c.setzt,c.kaef-.05,'ER SETZT SICH IN …',430,170);T(t,c.kaef-.05,99,'EINEN METALLKÄFIG',430,180,YEL);pill('Nicht nachmachen!',W/2,1420,k(t,c.kaef+.6,.25),{size:46,col:'#ff5a46',fg:'#fff'});});}],
 // 11 Strom an
 [c.strom-.05,(t,u)=>{const on=t>=c.an-.03;const f=on?.5+.5*rnd(Math.floor(t*18)):0;kaefig(t,true,{smile:.5,brow:1,blink:0,look:[-.8,.9]});sun.intensity=on?1.1+f:1.5;hemi.intensity=.5;dy=70;zo=1.25;const q=on?.02*Math.sin(t*70)*Math.exp(-(t-c.an)*2):0;look([.6+q,1.9+q,6.6],[-.45,1.32,0],32);
  F(()=>{if(on){const s=Math.floor(t*16),m=CT();bolt([TIP(),[lerp(TIP()[0],m[0],.5),m[1]-120],m],s,.6+.4*f,1.3,{br:3});bolt([TIP(),m],s+5,f,.7,{br:1});bars(t,.9);glow(...m,190,'rgba(170,205,255,.9)',f);flash(.8*tuch(t,c.an)-.1);}T(t,c.strom,c.an-.03,'STROM …',430,230);T(t,c.an-.03,99,'AN! ⚡',440,290,YEL);pill('Nicht nachmachen!',W/2,1420,1,{size:46,col:'#ff5a46',fg:'#fff'});});}],
