@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-01 (Abheben von anderen KI-Videos: Figur „Theo“)
+- Feedback: „Es machen ja viele leute ki Videos das weißt du“ und „Mach mal ein Videos was meine Videos hervorheben gegenüber die andern“
+- Neue Regel: Die 3D-Videos sollen sich klar von typischen KI-Videos abheben. Mittel: feste Hauptfigur **Theo** (gelber Pulli, blaue Hose, schwarze Haare, freundliches Gesicht mit großen Augen), die das Thema **selbst erlebt oder testet**, ein Running Gag (Tomatensaft), geprüfte Fakten und eigens gebaute Szenen statt KI-Clips.
+- Neue Regel: Am Ende fragen „Was soll Theo als Nächstes testen?“. Gute Kommentar-Wünsche werden zu neuen Videos. Weiterhin keine Nummerierung, jedes Video steht allein.
+- Erstes Theo-Video: `videos/theo-blitz/` (Blitz trifft Flugzeug). Theo ist ein Vorschlag von Claude; ob er bleibt, entscheidet der User.
+
 ### 2027-01-01 (YouTube Short: beide Triebwerke aus)
 - Feedback: „Hast du noch Ideen solche“, Auswahl aus 12 Ideen (A–L): „B“ (Was passiert, wenn im Flugzeug beide Triebwerke ausfallen?)
 - Regel: „solche“ Ideen = Angst-/Nervenkitzel-Fragen und „Was steckt da drin?“ in 3D, ca. 1 Minute. Nach dem Buchstaben direkt produzieren.
