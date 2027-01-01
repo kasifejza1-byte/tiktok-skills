@@ -88,7 +88,7 @@ _Neueste Einträge oben._
 ### 2027-01-01 (wieder ohne Theo)
 - Feedback: „Ja hast du noch eine idee aber ohne theo und soll den andern Videos ähneln“
 - Geänderte Regel: **Theo ist nicht der Standard.** Neue Videos ohne Theo, im Stil der bisherigen 3D-Videos (Auto, Flugzeug, Rakete, Tresor, Flugzeugtür, Triebwerke): ein großes Objekt von innen und außen zeigen, Teile fliegen auseinander oder setzen sich zusammen, direkter Hook, große Titel, Wort-für-Wort-Untertitel. Theo nur, wenn der User ihn ausdrücklich will.
-- Auswahl des Users: „E“ = Wie baut man einen Tunnel unter dem Meer? (`videos/meerestunnel/`). Noch offen: Aufzugseil, Wolkenkratzer, Geldautomat, Schiff aus Stahl, Looping, Airbag, Ampel, Koffer am Flughafen, Loch durch die Erde.
+- Auswahl zuerst „E“ (Tunnel unter dem Meer), dann geändert: „Nein sorry mach mir wie funktioniert ein der Turbo vom auto“ → Video `videos/turbo/`. Noch offen: Meerestunnel, Aufzugseil, Wolkenkratzer, Geldautomat, Schiff aus Stahl, Looping, Airbag, Ampel, Koffer am Flughafen, Loch durch die Erde.
 
 ### 2027-01-01 (Abheben von anderen KI-Videos: Figur „Theo“)
 - Feedback: „Es machen ja viele leute ki Videos das weißt du“ und „Mach mal ein Videos was meine Videos hervorheben gegenüber die andern“
