@@ -85,6 +85,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-01 (YouTube Short: beide Triebwerke aus)
+- Feedback: „Hast du noch Ideen solche“, Auswahl aus 12 Ideen (A–L): „B“ (Was passiert, wenn im Flugzeug beide Triebwerke ausfallen?)
+- Regel: „solche“ Ideen = Angst-/Nervenkitzel-Fragen und „Was steckt da drin?“ in 3D, ca. 1 Minute. Nach dem Buchstaben direkt produzieren.
+- Offene Ideen: Aufzugseil, Looping, Blitz ins Flugzeug, Airbag, Geldautomat, Ampel, Koffer am Flughafen, Schiff aus Stahl, Tunnel unter dem Meer, Wolkenkratzer im Sturm, Loch durch die Erde.
+
 ### 2027-01-01 (YouTube Short: Flugzeugtür)
 - Feedback: „Was hast du noch für ideen“, Auswahl aus 8 Ideen (A–H): „H“ (Kann man die Flugzeugtür im Flug aufmachen?)
 - Neue Regel: Ideen als kurze Liste mit Buchstaben + Top 3 anbieten, der User antwortet nur mit dem Buchstaben. Danach direkt produzieren, ohne weitere Rückfrage.
