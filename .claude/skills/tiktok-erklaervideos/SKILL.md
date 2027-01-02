@@ -87,7 +87,9 @@ _Neueste Einträge oben._
 
 ### 2027-01-02 (Quiz-Videos über Autos)
 - Feedback: „Kannst du ein quiz video machen wo es um Autos geht? Irgendwas interessantes wo leute die Spannung haben das video fertig zusehen und am besten unbedingt das video kommentieren oder like müssen.“
-- Neue Regel **Quiz-Videos**: Ziel sind Zu-Ende-Schauen und Kommentare. Zuschauer legt sich früh auf eine Antwort fest (A/B/C), die Auflösung kommt erst am Ende, die Antwort überrascht. Keine erfundenen Zahlen wie „nur 1 % schafft das“.
+- Feedback danach: „du sollst jetzt nicht jedes video so machen mit den quiz“
+- **Quiz ist NICHT der Standard.** Nur machen, wenn der User ausdrücklich ein Quiz will. Alle anderen Videos bleiben wie bisher.
+- Nur für **Quiz-Videos** gilt: Ziel sind Zu-Ende-Schauen und Kommentare. Zuschauer legt sich früh auf eine Antwort fest (A/B/C), die Auflösung kommt erst am Ende, die Antwort überrascht. Keine erfundenen Zahlen wie „nur 1 % schafft das“.
 - Ideen angeboten (A–D), Auswahl steht noch aus.
 
 ### 2027-01-02 (Lob + Airbag)
