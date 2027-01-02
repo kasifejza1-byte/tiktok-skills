@@ -105,7 +105,7 @@ function konfetti(t,a){const q=t-a;if(q<0||q>1.5)return;const cs=[YEL,GR,CY,'#ff
 
 // Antwort-Knöpfe: r null = offen, sonst richtige Antwort
 function knopf(t,p,r=null,a='WAHR',b='FALSCH'){[[a,242,GR,true],[b,838,RO,false]].forEach(([s,X,col,v],i)=>{const on=r===null||r===v,u=r===v?1.18+.05*Math.sin(t*9):r===null?1+.03*Math.sin(t*5+i*2):.82;x.save();if(!on)x.globalAlpha=.35;x.translate(X,1330);x.scale(u,u);pill(s,0,0,p-i*.15,{size:62,col,fg:'#fff'});x.restore();});}
-const frage=(t,i,s,a,e,b,size=200)=>{T(t,a,a+.95,'FRAGE '+(i+1),450,250,YEL);T(t,a+.95,99,s,430,size);knopf(t,k(t,a+1.0,.3));uhr(t,e,b);rand(.5*k(t,b-.9,.9),'rgba(255,60,40,.55)');};
+const frage=(t,i,s,a,e,b,size=200)=>{T(t,a,a+.95,'FRAGE '+(i+1),475,210,YEL);T(t,a+.95,99,s,430,size);knopf(t,k(t,a+1.0,.3));uhr(t,e,b);rand(.5*k(t,b-.9,.9),'rgba(255,60,40,.55)');};
 const antwort=(t,r,a)=>{rand(.45*Math.exp(-(t-a)*1.5),r?'rgba(40,230,130,.8)':'rgba(255,60,40,.8)');big(r?'WAHR! ✅':'FALSCH! ❌',W/2,470,235,k(t,a,.2),r?GR:RO);knopf(t,1,r);konfetti(t,a);};
 /* ---------- Bühnen ---------- */
 function tuer(t,s=7.5,z=0){inside(t);pull(t,s);dy=90;look([lerp(1.9,2.35,z),lerp(1.65,1.85,z),lerp(3.3,4.4,z)],[.08,1.14,.2],42);}
