@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Aufzug: Was passiert, wenn das Seil reißt?)
+- Feedback: „Ok a“ (Auswahl aus den neuen Ideen ohne Flug und Auto)
+- Regel: „Was passiert, wenn …?“-Themen aus dem Alltag sind erwünscht. Angst-Hook („Du stehst im Aufzug, und plötzlich reißt ein Seil!“), danach sofort beruhigen und die Technik zeigen. Keine Verletzten.
+- Ehrlich bleiben: „Normalerweise nicht“ statt „nie“, und am Ende ein nützlicher Tipp (Notruf drücken, Tür nicht aufdrücken).
+- Video: `videos/aufzug/` (67,2 s, 3D, Daniel ohne Beschleunigung). Titel: „Aufzug: Was passiert, wenn das Seil reißt? 🛗 #shorts“.
+- Wiederverwendbar in `lift.js`: Schacht, Kabine mit Notruftafel, reißende Seile, Gegengewicht, Begrenzer-Rad, Fangkeile, Puffer, Holzplattform von 1854, Axt. Falle: Partikel (`pts`) und Wiese (`field`) in `scene()` immer ausblenden, sonst steht eine weiße Kugel im Bild.
+
 ### 2027-01-02 (andere Ideen gewünscht)
 - Feedback: „Nein etwas anderes“ (auf die Liste Schleudersitz, Landung bei Nebel, Blackbox, ABS, Differential, Atemluft im Flugzeug)
 - Neue Regel: Diese sechs Ideen nicht noch einmal vorschlagen, außer der User fragt danach. Abgelehnte Ideen nie wiederholen, sondern frische Themen bringen, auch außerhalb von Flug und Auto.
