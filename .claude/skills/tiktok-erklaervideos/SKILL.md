@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Auflösung: Flugzeug auf dem Laufband)
+- Feedback: „A“ (Auflösung des Quiz als eigenes Video gewählt)
+- Regel: Bleibt in einem Quiz eine Frage offen, danach die **Auflösung als eigenes Einzelvideo** anbieten. Es muss auch ohne das Quiz verständlich sein (Frage und Antwort in den ersten 3 Sekunden, kein „Teil 2“).
+- Video: `videos/laufband/` (63,6 s, 3D). Ablauf: Ja! → Auto als Gegenbeispiel → Räder ohne Antrieb → Triebwerke → Rollschuhe am Seil → Räder doppelt so schnell → Abheben → echter Test 2008 → „Hattest du recht?“
+- Wiederverwendbar: `band.js` mit `makeBand(Länge)`, `makeKlein` (Propellerflugzeug), `makeSkates` (Rollschuhe); in `scenes.js` `flieg`, `start` (Abheben), `auto`, `skater`, `test`.
+
 ### 2027-01-02 (Quiz „Wahr oder falsch?“)
 - Feedback: „Ok jz wieder so ein quiz wo Leute kommentieren müssen oder liken“
 - Regel: Quiz-Videos kommen gut an, aber weiterhin nur auf Wunsch. Jedes Quiz hat **eine Streitfrage ohne Auflösung am Ende (→ Kommentar)** und einen **ehrlichen Like-Grund („die ersten vier richtig? Dann lass ein Like da“)**. Nicht zweimal hintereinander dasselbe Quiz-Format.
