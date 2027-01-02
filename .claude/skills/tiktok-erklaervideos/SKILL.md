@@ -85,6 +85,10 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Tsunami, echter Look)
+- Feedback: „Ok Tsunami video aber mach es echter das video . Also die Animationen sollen echter wirken“
+- Neue Regel: **3D-Videos sollen echter aussehen**, nicht wie Spielzeug: echtes Licht (Himmel, Sonne, Dunst, Spiegelungen), echte Oberflächen (Wasser mit Wellen, Schaum und Gischt, Sand, Fels), natürliche Farben, glaubwürdige Größen, ruhige Kamera wie bei einer Drohne oder Doku. Comic-Elemente (Emojis, Konfetti, bunte Knöpfe) nur noch sparsam.
+
 ### 2027-01-02 (Auflösung: Flugzeug auf dem Laufband)
 - Feedback: „A“ (Auflösung des Quiz als eigenes Video gewählt)
 - Regel: Bleibt in einem Quiz eine Frage offen, danach die **Auflösung als eigenes Einzelvideo** anbieten. Es muss auch ohne das Quiz verständlich sein (Frage und Antwort in den ersten 3 Sekunden, kein „Teil 2“).
