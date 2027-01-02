@@ -90,6 +90,9 @@ _Neueste Einträge oben._
 - Neue Regel: Ideen bevorzugt aus den Bereichen **Flugzeug und Auto** vorschlagen (3D-Technikvideo, ca. 1 Minute, ohne Theo). Andere Themen nur, wenn der User danach fragt.
 - Vorgeschlagen: Landung/Bremsen Flugzeug, Blackbox, Kondensstreifen, Toilette im Flugzeug, ABS/Vollbremsung, Differential in der Kurve, Hybrid/E-Auto lädt beim Bremsen, Schleudersitz.
 - Auswahl des Users: „G“ = Wie lädt ein E-Auto beim Bremsen seinen Akku? → `videos/rekuperation/`. Noch offen: Flugzeug-Landung/Bremsen, Blackbox, Flugzeug-Toilette, Schleudersitz, ABS/Vollbremsung, Differential.
+- Video: `videos/rekuperation/` (69 s, 3D, Daniel ohne Beschleunigung, ca. 2.060 Credits). Aufbau: bremsen und Akku wird voller → Verbrenner: Scheibe heiß, Energie weg → Motor aufgeschnitten: Spulen + Magnet → Strom rein = fahren → Trick: andersherum = Kraftwerk → Fahrrad-Dynamo → Strom zurück in den Akku → 30 % (ADAC, Stadt) → Akku voll/Berg → Vollbremsung → „E-Auto oder Verbrenner?“.
+- Wiederverwendbar: `ev.js` (E-Motor mit leuchtenden Spulen, Scheibenbremse mit Glühen, Akku mit Füllstand, Fahrrad mit Dynamo, Berg mit Haus), in `scenes.js` `roentgen` (E-Auto ohne Karosserie), `akku` (Akku-Anzeige).
+- Kosten sparen: Transkription erst starten, wenn die Stimme fertig ist (sonst ca. 165 Credits statt 0).
 
 ### 2027-01-02 (Automatikgetriebe)
 - Auswahl des Users: „B“ = Wie funktioniert ein Automatikgetriebe? → `videos/automatik/`, gleicher Stil wie Turbo und Airbag. Noch offen: ABS/Vollbremsung, Aufzugseil, Meerestunnel, Wolkenkratzer, Geldautomat, Schiff aus Stahl.
