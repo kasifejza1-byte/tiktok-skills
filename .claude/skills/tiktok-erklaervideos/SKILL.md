@@ -85,6 +85,12 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Flugzeug-Toilette)
+- Auswahl des Users: „D“ = Was passiert, wenn du im Flugzeug die Toilette spülst? → `videos/toilette/`. Noch offen: Schleudersitz, Landung bei Nebel, Blackbox, ABS/Vollbremsung, Differential.
+- Video: `videos/toilette/` (65 s, 3D, Daniel ohne Beschleunigung, ca. 1.900 Credits). Aufbau: Knopf → Knall → „Fällt es raus? Nein!“ → zu Hause viel Wasser, im Flugzeug zu schwer → Luft macht die Arbeit (draußen dünn, drinnen Druck) → Toilette aufgeschnitten, Klappe auf, Sog → Rohre nach hinten in den Tank → am Boden Pumpe, bis ca. 5.000 m → festgesaugt? Test mit Puppe → Lastwagen pumpt leer → blaues Eis → „Gehst du oder hältst du durch?“.
+- Regel bei Klo-Themen: sauber und lustig zeigen (nur Klopapier, Luft, Wasser), nichts Ekliges.
+- Wiederverwendbar: `klo.js` (Vakuum-Toilette zum Aufschneiden, WC-Kabine, Klo zu Hause, Tank mit Pumpe, Servicewagen, blaues Eis), in `scenes.js` `glas` (durchsichtiges Flugzeug mit Rohren), `sitz` (Puppe sitzt/steht auf), `sog` (Luftteilchen durch Schüssel und Rohr).
+
 ### 2027-01-02 (Themen: Flug oder Auto)
 - Feedback: „Hast du wieder etwas aber was mit Flug oder auro“ (= Auto)
 - Neue Regel: Ideen bevorzugt aus den Bereichen **Flugzeug und Auto** vorschlagen (3D-Technikvideo, ca. 1 Minute, ohne Theo). Andere Themen nur, wenn der User danach fragt.
