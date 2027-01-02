@@ -85,6 +85,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Quiz-Videos über Autos)
+- Feedback: „Kannst du ein quiz video machen wo es um Autos geht? Irgendwas interessantes wo leute die Spannung haben das video fertig zusehen und am besten unbedingt das video kommentieren oder like müssen.“
+- Neue Regel **Quiz-Videos**: Ziel sind Zu-Ende-Schauen und Kommentare. Zuschauer legt sich früh auf eine Antwort fest (A/B/C), die Auflösung kommt erst am Ende, die Antwort überrascht. Keine erfundenen Zahlen wie „nur 1 % schafft das“.
+- Ideen angeboten (A–D), Auswahl steht noch aus.
+
 ### 2027-01-02 (Lob + Airbag)
 - Feedback: „Ja C . Und ich muss sagen du machst das gut“
 - Bestätigt: Der aktuelle Ablauf und Stil passen (3D-Technikvideo ca. 1 Minute ohne Theo, aufgeschnittene Modelle, Überraschungszahl, Frage am Ende, danach Ideenliste mit Buchstaben + Empfehlung). So beibehalten.
