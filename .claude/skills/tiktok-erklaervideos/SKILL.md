@@ -89,6 +89,7 @@ _Neueste Einträge oben._
 - Feedback: „Hast du wieder etwas aber was mit Flug oder auro“ (= Auto)
 - Neue Regel: Ideen bevorzugt aus den Bereichen **Flugzeug und Auto** vorschlagen (3D-Technikvideo, ca. 1 Minute, ohne Theo). Andere Themen nur, wenn der User danach fragt.
 - Vorgeschlagen: Landung/Bremsen Flugzeug, Blackbox, Kondensstreifen, Toilette im Flugzeug, ABS/Vollbremsung, Differential in der Kurve, Hybrid/E-Auto lädt beim Bremsen, Schleudersitz.
+- Auswahl des Users: „G“ = Wie lädt ein E-Auto beim Bremsen seinen Akku? → `videos/rekuperation/`. Noch offen: Flugzeug-Landung/Bremsen, Blackbox, Flugzeug-Toilette, Schleudersitz, ABS/Vollbremsung, Differential.
 
 ### 2027-01-02 (Automatikgetriebe)
 - Auswahl des Users: „B“ = Wie funktioniert ein Automatikgetriebe? → `videos/automatik/`, gleicher Stil wie Turbo und Airbag. Noch offen: ABS/Vollbremsung, Aufzugseil, Meerestunnel, Wolkenkratzer, Geldautomat, Schiff aus Stahl.
