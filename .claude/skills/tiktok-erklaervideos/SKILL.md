@@ -89,6 +89,9 @@ _Neueste Einträge oben._
 - Feedback: „Ja C . Und ich muss sagen du machst das gut“
 - Bestätigt: Der aktuelle Ablauf und Stil passen (3D-Technikvideo ca. 1 Minute ohne Theo, aufgeschnittene Modelle, Überraschungszahl, Frage am Ende, danach Ideenliste mit Buchstaben + Empfehlung). So beibehalten.
 - Auswahl: C = Wie schnell geht ein Airbag auf? → `videos/airbag/`. Noch offen: Automatikgetriebe, ABS/Vollbremsung, Meerestunnel, Aufzugseil, Wolkenkratzer, Geldautomat, Schiff aus Stahl.
+- Video: `videos/airbag/` (68 s, 3D, Daniel ohne Beschleunigung, ca. 1.870 Credits). Aufbau: Crash ab Bild 1 → kürzer als ein Wimpernschlag → Zeit zurückspulen und anhalten → Millisekunden-Uhr (0 Aufprall, 30 Zündung, 50 voll) → hart wie ein Ball? → Löcher hinten → schlaff → Gurt, Füße, 25 cm Abstand → Rennen gegen das Blinzeln → „Hättest du das gedacht?“.
+- Regel bei Unfall-Themen: nur Crashtest-Puppe im Prüflabor, keine Menschen, kein Blut, keine Verletzungen zeigen.
+- Wiederverwendbar: `crash.js` (Crashtest-Puppe, verformbarer Airbag, zerlegbares Lenkrad, Wand), `car.js` mit `CR` (Front knautscht 0..1), in `scenes.js` `uhr` (Zeitleiste in ms), `auge` (Blinzeln), `staub`.
 
 ### 2027-01-01 (wieder ohne Theo)
 - Feedback: „Ja hast du noch eine idee aber ohne theo und soll den andern Videos ähneln“
