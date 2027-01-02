@@ -90,7 +90,10 @@ _Neueste Einträge oben._
 - Feedback danach: „du sollst jetzt nicht jedes video so machen mit den quiz“
 - **Quiz ist NICHT der Standard.** Nur machen, wenn der User ausdrücklich ein Quiz will. Alle anderen Videos bleiben wie bisher.
 - Nur für **Quiz-Videos** gilt: Ziel sind Zu-Ende-Schauen und Kommentare. Zuschauer legt sich früh auf eine Antwort fest (A/B/C), die Auflösung kommt erst am Ende, die Antwort überrascht. Keine erfundenen Zahlen wie „nur 1 % schafft das“.
-- Ideen angeboten (A–D), Auswahl steht noch aus.
+- Auswahl: C = „Erkennst du das Autoteil?“ → `videos/autoteile-quiz/`. Noch offen: A (Kreuzung, rechts vor links), B (zweites Auto bremst aus 70), D (Auto-Mythen wahr/falsch).
+- Video: `videos/autoteile-quiz/` (68 s, 3D, Daniel ohne Beschleunigung, ca. 1.820 Credits). Aufbau: 5 schnelle Nahaufnahmen als Hook → je Teil: Nahaufnahme, Countdown 3-2-1, Auflösung mit Konfetti, ein Überraschungs-Fakt → Teil 5 (Katalysator) bleibt ungelöst → „Wie viele Punkte hattest du?“.
+- Die Lösung von Teil 5 schreibt der User als **angepinnten Kommentar**. Das beim Liefern immer dazusagen und den Text mitgeben.
+- Wiederverwendbar: `parts.js` (Bremsscheibe mit Sattel, Zündkerze, Nockenwelle mit Ventilen, Wabenkörper), in `scenes.js` `raetsel`, `uhr` (Countdown-Ring), `leiste` (Punkte-Leiste), `konfetti`, `dunkel` (Studio für Nahaufnahmen); in `mix.py` `count` und `loesung`.
 
 ### 2027-01-02 (Lob + Airbag)
 - Feedback: „Ja C . Und ich muss sagen du machst das gut“
