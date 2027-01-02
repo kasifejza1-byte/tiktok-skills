@@ -85,6 +85,14 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Quiz „Wahr oder falsch?“)
+- Feedback: „Ok jz wieder so ein quiz wo Leute kommentieren müssen oder liken“
+- Regel: Quiz-Videos kommen gut an, aber weiterhin nur auf Wunsch. Jedes Quiz hat **eine Streitfrage ohne Auflösung am Ende (→ Kommentar)** und einen **ehrlichen Like-Grund („die ersten vier richtig? Dann lass ein Like da“)**. Nicht zweimal hintereinander dasselbe Quiz-Format.
+- Video: `videos/wahr-falsch/` (71,5 s, 3D). 4 Fragen mit Auflösung (Flugzeugtür, Hochhaus, Aufzug-Sprung, Airbag) aus früheren Videos wiederverwendet, Frage 5 „Flugzeug auf dem Laufband: Hebt es ab?“ bleibt offen. Lösung als **angepinnter Kommentar**: Ja, es hebt ab.
+- Credits gespart: Musik vom Autoteile-Quiz wiederverwendet, nur die Stimme neu (ca. 890).
+- Wiederverwendbar: `band.js` (Riesen-Laufband), in `scenes.js` `frage`, `antwort`, `knopf` (Wahr/Falsch-Knöpfe), `herz` (Like-Herz).
+- Noch offene Quiz-Ideen: Kreuzung rechts vor links, zweites Auto bremst aus 70, Flugzeugteile erkennen.
+
 ### 2027-01-02 (Vulkanausbruch)
 - Feedback: „Vulkan ja“
 - Regel: Naturgewalten sind als Thema erwünscht. Aufbau: du stehst davor → Blick unter die Erde (Schnittbild) → Alltagsvergleich (Sprudelflasche) → großer Knall → überraschende Wahrheit (Glutwolke ist gefährlicher als Lava) → Bezug zu Deutschland (Laacher See) → Frage.
