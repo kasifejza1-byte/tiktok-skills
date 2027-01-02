@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Vulkanausbruch)
+- Feedback: „Vulkan ja“
+- Regel: Naturgewalten sind als Thema erwünscht. Aufbau: du stehst davor → Blick unter die Erde (Schnittbild) → Alltagsvergleich (Sprudelflasche) → großer Knall → überraschende Wahrheit (Glutwolke ist gefährlicher als Lava) → Bezug zu Deutschland (Laacher See) → Frage.
+- Ehrlich bleiben: „meistens weglaufen“, „warnt oft vorher“, „etwa“ bei Zahlen. Niemand wird verletzt.
+- Video: `videos/vulkan/` (64,7 s, 3D). Titel: „Was passiert, wenn ein Vulkan ausbricht? 🌋 #shorts“.
+- Wiederverwendbar in `vulkan.js`: Berg mit Schnittbild, Magmakammer, Lavaströme, Aschesäule, Glutwolke, Sprudelflasche, See mit schlafendem Magma. Testbilder nach Wörtern: `zeiten.py`. Falle: `A.reset()` macht das Flugzeug sichtbar, danach `A.plane.visible=false`.
+
 ### 2027-01-02 (Wolkenkratzer bei Erdbeben)
 - Feedback: „E“ (Auswahl: Warum fällt ein Wolkenkratzer bei Erdbeben nicht um?)
 - Regel: Bei Naturgefahren „meistens nicht“ statt „nie“ sagen, keine Verletzten zeigen und am Ende einen echten Sicherheitstipp geben (stabiler Tisch, nicht rausrennen, kein Aufzug).
