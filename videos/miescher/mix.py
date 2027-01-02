@@ -12,7 +12,7 @@ def thud(): t=T(.4);return np.sin(2*np.pi*(95*t-60*t*t))*np.exp(-t*11)
 def splat(): t=T(.5);return lp(rng.standard_normal(len(t)),14)*np.exp(-t*10)*2.5+np.sin(2*np.pi*(260*t-230*t*t))*np.exp(-t*12)*.7
 def tick(): t=T(.03);return np.sin(2*np.pi*2100*t)*np.exp(-t*190)
 def bell(f): t=T(1.3);return sum(np.sin(2*np.pi*f*m*t)*np.exp(-t*(3.2+m))/m for m in(1,2,3))
-add(at("stimmt"),thud(),.5);add(at("Das"),whoosh(.35),.25)
+add(at("stimmt"),thud(),.38);add(at("Das"),whoosh(.35),.25)
 for w,n in[("1869",1)]:
     a,b=at("Aber")+.1,at(w)+.9
     for i in range(22): add(a+(b-a)*(i/22)**1.0,tick(),.10)
