@@ -85,6 +85,14 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (DNA-Entdecker Miescher)
+- Anlass: „Kennst du Friedrich mischen“ → gemeint war **Friedrich Miescher**, „Der DNA erfunden hat“ (Spracheingabe verdreht Namen). Danach Skript und Video jeweils mit „Ja“ freigegeben.
+- Video: `videos/miescher/` (47 s, Strichmännchen, Daniel ohne Beschleunigung, ca. 1.540 Credits: Stimme 636 + Musik 900). Aufbau: Mythos „Watson und Crick haben die DNA entdeckt“ → falsch → Jahreszahl dreht 1953 → 1869 → „EITER?!“ → Verbände aus der Klinik → Schlossküche → Lupe in die Zelle → „Nuklein“ → +75 Jahre → Erbgut → Aufbau 1953 → Verband wird zur Helix → „Kanntest du Miescher?“.
+- Fakten: entdeckt, nicht „erfunden“. Miescher 1869 in Tübingen (Schlossküche, Eiter aus Verbänden), Avery und Team 1944, Watson & Crick 1953 = Aufbau.
+- Wiederverwendbar aus `scenes.js`: `helix` (Doppelhelix mit Aufbau 0..1), `cell`, `lens` (Lupe), `flask` + `flakes`, `castle`, `kitchen`, `roll`/`basket` (Verbände), `miescher` (Kittel, Schnurrbart). `mix.py` rechnet Geräusche selbst, `render.js full` rendert 4 Teile parallel (ca. 35 s).
+- TTS: DNA als „De-En-A“ schreiben, im Untertitel „DNA“.
+- Noch offen: Feedback des Users zum Video.
+
 ### 2027-01-02 (Themen: Flug oder Auto)
 - Feedback: „Hast du wieder etwas aber was mit Flug oder auro“ (= Auto)
 - Neue Regel: Ideen bevorzugt aus den Bereichen **Flugzeug und Auto** vorschlagen (3D-Technikvideo, ca. 1 Minute, ohne Theo). Andere Themen nur, wenn der User danach fragt.
