@@ -85,6 +85,13 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Wolkenkratzer bei Erdbeben)
+- Feedback: „E“ (Auswahl: Warum fällt ein Wolkenkratzer bei Erdbeben nicht um?)
+- Regel: Bei Naturgefahren „meistens nicht“ statt „nie“ sagen, keine Verletzten zeigen und am Ende einen echten Sicherheitstipp geben (stabiler Tisch, nicht rausrennen, kein Aufzug).
+- Echte Gebäude nur beschreiben („ein Turm in Taiwan“), eigenes vereinfachtes Modell statt Nachbau. Übertriebene Bewegung in der kleinen Zeile oben offen nennen.
+- Video: `videos/hochhaus/` (67,9 s, 3D). Titel: „Warum fällt ein Wolkenkratzer bei Erdbeben nicht um? 🏙️ #shorts“.
+- Wiederverwendbar in `turm.js`: biegsamer Turm, Skyline bei Nacht, Steinhaus mit Rissen, Rahmen mit Streben, Gummilager, goldene Kugel, Zimmer mit Fenster. In `mix.py`: `grollen` (Erdbeben) und `knarz`.
+
 ### 2027-01-02 (Aufzug: Was passiert, wenn das Seil reißt?)
 - Feedback: „Ok a“ (Auswahl aus den neuen Ideen ohne Flug und Auto)
 - Regel: „Was passiert, wenn …?“-Themen aus dem Alltag sind erwünscht. Angst-Hook („Du stehst im Aufzug, und plötzlich reißt ein Seil!“), danach sofort beruhigen und die Technik zeigen. Keine Verletzten.
