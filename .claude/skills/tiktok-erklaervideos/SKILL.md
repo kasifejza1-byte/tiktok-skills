@@ -85,6 +85,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Themen: Flug oder Auto)
+- Feedback: „Hast du wieder etwas aber was mit Flug oder auro“ (= Auto)
+- Neue Regel: Ideen bevorzugt aus den Bereichen **Flugzeug und Auto** vorschlagen (3D-Technikvideo, ca. 1 Minute, ohne Theo). Andere Themen nur, wenn der User danach fragt.
+- Vorgeschlagen: Landung/Bremsen Flugzeug, Blackbox, Kondensstreifen, Toilette im Flugzeug, ABS/Vollbremsung, Differential in der Kurve, Hybrid/E-Auto lädt beim Bremsen, Schleudersitz.
+
 ### 2027-01-02 (Automatikgetriebe)
 - Auswahl des Users: „B“ = Wie funktioniert ein Automatikgetriebe? → `videos/automatik/`, gleicher Stil wie Turbo und Airbag. Noch offen: ABS/Vollbremsung, Aufzugseil, Meerestunnel, Wolkenkratzer, Geldautomat, Schiff aus Stahl.
 - Video: `videos/automatik/` (69 s, 3D, Daniel ohne Beschleunigung, ca. 1.920 Credits). Aufbau: schaltet von allein → wer schaltet? → Getriebe aufschneiden → Wandler = zwei Ventilatoren mit Öl → Ampel/Losrollen → Planetensatz: Ring fest = 1. Gang, alles verbunden = schnell, Planeten fest = rückwärts → Kupplungen mit Öldruck → Computer, 0,2 Sekunden, 8 Gänge → „Automatik oder Schaltung?“.
