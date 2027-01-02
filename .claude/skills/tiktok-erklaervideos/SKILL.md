@@ -87,7 +87,11 @@ _Neueste Einträge oben._
 
 ### 2027-01-02 (Tsunami, echter Look)
 - Feedback: „Ok Tsunami video aber mach es echter das video . Also die Animationen sollen echter wirken“
+- Auswahl: „B meine ich“ (alles in 3D, realistischer, statt KI-Filmszenen für ca. 21.000 Credits). Große Credit-Ausgaben immer erst vorlegen.
 - Neue Regel: **3D-Videos sollen echter aussehen**, nicht wie Spielzeug: echtes Licht (Himmel, Sonne, Dunst, Spiegelungen), echte Oberflächen (Wasser mit Wellen, Schaum und Gischt, Sand, Fels), natürliche Farben, glaubwürdige Größen, ruhige Kamera wie bei einer Drohne oder Doku. Comic-Elemente (Emojis, Konfetti, bunte Knöpfe) nur noch sparsam.
+- Video: `videos/tsunami/` (74,9 s, 24 Bilder/s für Kino-Look). Ablauf: Meer weg → Tsunami → Erdplatten verhaken sich → Erdbeben hebt das Meer an → 800 km/h → Schiff merkt nichts → Küste: vorne gebremst, hinten schiebt nach → über 30 m → letzte Warnung → Flut → zweite Welle größer → sofort nach oben. Keine Menschen in Not zeigen.
+- Wiederverwendbar: `natur.js` = **realistische Naturwelt** (Himmel mit Wolken, Meer mit Spiegelung/Schaum/Gischt, Küste mit Wald, Palmen, Häusern, Booten, Frachtschiff, Querschnitt durch Meer und Gestein). Doku-Schrift: `big`, `pill` (dunkles Glas), `pfeil` in `scenes.js`.
+- Technik: 3D in 720×1280 mit Kantenglättung, hochskaliert auf 1080×1920, leichtes Filmkorn. Rendern dauert deutlich länger als bei den alten Videos. Brechende Wellen und Flut von oben/hinten (Drohne) filmen, von vorne an Land wirkt Schaum wie Fels.
 
 ### 2027-01-02 (Auflösung: Flugzeug auf dem Laufband)
 - Feedback: „A“ (Auflösung des Quiz als eigenes Video gewählt)

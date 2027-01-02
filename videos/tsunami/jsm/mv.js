@@ -1,0 +1,2 @@
+// gleiche Ecken zusammenfassen (weniger Rechenarbeit)
+export function weld(THREE,g){const P=g.attributes.position,M=new Map(),p=[],id=[];for(let i=0;i<P.count;i++){const k=[P.getX(i),P.getY(i),P.getZ(i)].map(a=>a.toFixed(3)).join();if(!M.has(k)){M.set(k,p.length/3);p.push(P.getX(i),P.getY(i),P.getZ(i));}id.push(M.get(k));}const o=new THREE.BufferGeometry();o.setAttribute('position',new THREE.Float32BufferAttribute(p,3));o.setIndex(id);o.computeVertexNormals();return o;}
