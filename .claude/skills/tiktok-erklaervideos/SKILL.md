@@ -85,6 +85,10 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (andere Ideen gewünscht)
+- Feedback: „Nein etwas anderes“ (auf die Liste Schleudersitz, Landung bei Nebel, Blackbox, ABS, Differential, Atemluft im Flugzeug)
+- Neue Regel: Diese sechs Ideen nicht noch einmal vorschlagen, außer der User fragt danach. Abgelehnte Ideen nie wiederholen, sondern frische Themen bringen, auch außerhalb von Flug und Auto.
+
 ### 2027-01-02 (Flugzeug-Toilette)
 - Auswahl des Users: „D“ = Was passiert, wenn du im Flugzeug die Toilette spülst? → `videos/toilette/`. Noch offen: Schleudersitz, Landung bei Nebel, Blackbox, ABS/Vollbremsung, Differential.
 - Video: `videos/toilette/` (65 s, 3D, Daniel ohne Beschleunigung, ca. 1.900 Credits). Aufbau: Knopf → Knall → „Fällt es raus? Nein!“ → zu Hause viel Wasser, im Flugzeug zu schwer → Luft macht die Arbeit (draußen dünn, drinnen Druck) → Toilette aufgeschnitten, Klappe auf, Sog → Rohre nach hinten in den Tank → am Boden Pumpe, bis ca. 5.000 m → festgesaugt? Test mit Puppe → Lastwagen pumpt leer → blaues Eis → „Gehst du oder hältst du durch?“.
