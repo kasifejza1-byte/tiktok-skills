@@ -87,6 +87,8 @@ _Neueste Einträge oben._
 
 ### 2027-01-02 (Automatikgetriebe)
 - Auswahl des Users: „B“ = Wie funktioniert ein Automatikgetriebe? → `videos/automatik/`, gleicher Stil wie Turbo und Airbag. Noch offen: ABS/Vollbremsung, Aufzugseil, Meerestunnel, Wolkenkratzer, Geldautomat, Schiff aus Stahl.
+- Video: `videos/automatik/` (69 s, 3D, Daniel ohne Beschleunigung, ca. 1.920 Credits). Aufbau: schaltet von allein → wer schaltet? → Getriebe aufschneiden → Wandler = zwei Ventilatoren mit Öl → Ampel/Losrollen → Planetensatz: Ring fest = 1. Gang, alles verbunden = schnell, Planeten fest = rückwärts → Kupplungen mit Öldruck → Computer, 0,2 Sekunden, 8 Gänge → „Automatik oder Schaltung?“.
+- Wiederverwendbar: `gear.js` (echt kämmender Planetensatz, Wandler, Ventilator, Lamellenkupplung, Getriebe zum Aufschneiden, Ampel, Wählhebel, Steuergerät), in `scenes.js` `uhr` (Drehzeiger rein/raus), `gang` (Gang-Anzeige).
 
 ### 2027-01-02 (Lob + Airbag)
 - Feedback: „Ja C . Und ich muss sagen du machst das gut“
