@@ -85,6 +85,9 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Automatikgetriebe)
+- Auswahl des Users: „B“ = Wie funktioniert ein Automatikgetriebe? → `videos/automatik/`, gleicher Stil wie Turbo und Airbag. Noch offen: ABS/Vollbremsung, Aufzugseil, Meerestunnel, Wolkenkratzer, Geldautomat, Schiff aus Stahl.
+
 ### 2027-01-02 (Lob + Airbag)
 - Feedback: „Ja C . Und ich muss sagen du machst das gut“
 - Bestätigt: Der aktuelle Ablauf und Stil passen (3D-Technikvideo ca. 1 Minute ohne Theo, aufgeschnittene Modelle, Überraschungszahl, Frage am Ende, danach Ideenliste mit Buchstaben + Empfehlung). So beibehalten.
