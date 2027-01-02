@@ -85,6 +85,11 @@ Ein Thema eignet sich, wenn:
 ## 9. Feedback-Log des Users (hat Vorrang)
 _Neueste Einträge oben._
 
+### 2027-01-02 (Lob + Airbag)
+- Feedback: „Ja C . Und ich muss sagen du machst das gut“
+- Bestätigt: Der aktuelle Ablauf und Stil passen (3D-Technikvideo ca. 1 Minute ohne Theo, aufgeschnittene Modelle, Überraschungszahl, Frage am Ende, danach Ideenliste mit Buchstaben + Empfehlung). So beibehalten.
+- Auswahl: C = Wie schnell geht ein Airbag auf? → `videos/airbag/`. Noch offen: Automatikgetriebe, ABS/Vollbremsung, Meerestunnel, Aufzugseil, Wolkenkratzer, Geldautomat, Schiff aus Stahl.
+
 ### 2027-01-01 (wieder ohne Theo)
 - Feedback: „Ja hast du noch eine idee aber ohne theo und soll den andern Videos ähneln“
 - Geänderte Regel: **Theo ist nicht der Standard.** Neue Videos ohne Theo, im Stil der bisherigen 3D-Videos (Auto, Flugzeug, Rakete, Tresor, Flugzeugtür, Triebwerke): ein großes Objekt von innen und außen zeigen, Teile fliegen auseinander oder setzen sich zusammen, direkter Hook, große Titel, Wort-für-Wort-Untertitel. Theo nur, wenn der User ihn ausdrücklich will.
