@@ -129,6 +129,15 @@ _Neueste Einträge oben._
 - Auswahl des Users: „B“ = Wie funktioniert ein Automatikgetriebe? → `videos/automatik/`, gleicher Stil wie Turbo und Airbag. Noch offen: ABS/Vollbremsung, Aufzugseil, Meerestunnel, Wolkenkratzer, Geldautomat, Schiff aus Stahl.
 - Video: `videos/automatik/` (69 s, 3D, Daniel ohne Beschleunigung, ca. 1.920 Credits). Aufbau: schaltet von allein → wer schaltet? → Getriebe aufschneiden → Wandler = zwei Ventilatoren mit Öl → Ampel/Losrollen → Planetensatz: Ring fest = 1. Gang, alles verbunden = schnell, Planeten fest = rückwärts → Kupplungen mit Öldruck → Computer, 0,2 Sekunden, 8 Gänge → „Automatik oder Schaltung?“.
 - Wiederverwendbar: `gear.js` (echt kämmender Planetensatz, Wandler, Ventilator, Lamellenkupplung, Getriebe zum Aufschneiden, Ampel, Wählhebel, Steuergerät), in `scenes.js` `uhr` (Drehzeiger rein/raus), `gang` (Gang-Anzeige).
+### 2027-01-02 (Quiz-Videos über Autos)
+- Feedback: „Kannst du ein quiz video machen wo es um Autos geht? Irgendwas interessantes wo leute die Spannung haben das video fertig zusehen und am besten unbedingt das video kommentieren oder like müssen.“
+- Feedback danach: „du sollst jetzt nicht jedes video so machen mit den quiz“
+- **Quiz ist NICHT der Standard.** Nur machen, wenn der User ausdrücklich ein Quiz will. Alle anderen Videos bleiben wie bisher.
+- Nur für **Quiz-Videos** gilt: Ziel sind Zu-Ende-Schauen und Kommentare. Zuschauer legt sich früh auf eine Antwort fest (A/B/C), die Auflösung kommt erst am Ende, die Antwort überrascht. Keine erfundenen Zahlen wie „nur 1 % schafft das“.
+- Auswahl: C = „Erkennst du das Autoteil?“ → `videos/autoteile-quiz/`. Noch offen: A (Kreuzung, rechts vor links), B (zweites Auto bremst aus 70), D (Auto-Mythen wahr/falsch).
+- Video: `videos/autoteile-quiz/` (68 s, 3D, Daniel ohne Beschleunigung, ca. 1.820 Credits). Aufbau: 5 schnelle Nahaufnahmen als Hook → je Teil: Nahaufnahme, Countdown 3-2-1, Auflösung mit Konfetti, ein Überraschungs-Fakt → Teil 5 (Katalysator) bleibt ungelöst → „Wie viele Punkte hattest du?“.
+- Die Lösung von Teil 5 schreibt der User als **angepinnten Kommentar**. Das beim Liefern immer dazusagen und den Text mitgeben.
+- Wiederverwendbar: `parts.js` (Bremsscheibe mit Sattel, Zündkerze, Nockenwelle mit Ventilen, Wabenkörper), in `scenes.js` `raetsel`, `uhr` (Countdown-Ring), `leiste` (Punkte-Leiste), `konfetti`, `dunkel` (Studio für Nahaufnahmen); in `mix.py` `count` und `loesung`.
 
 ### 2027-01-02 (Lob + Airbag)
 - Feedback: „Ja C . Und ich muss sagen du machst das gut“
